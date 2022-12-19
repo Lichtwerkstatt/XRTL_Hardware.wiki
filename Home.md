@@ -9,7 +9,7 @@ Currently the following modules are available:
 * [wifi](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/WiFi-module)
 * [socket.io](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/socket.io-module)
 * infoLED
-* input
+* [input](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module)
 * output
 * camera
 * stepper motor

@@ -7,7 +7,7 @@ Several hardware components can be added to a single ESP32, a PCB for connecting
 The firmware is organized in modules that can be dynamically added and removed from the ESP32 using the serial interface. The modules can communicate internally via an event structure and externally via socket.io, organized by a core module handling all module interactions.
 Currently the following modules are available:
 * [wifi](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/WiFi-module)
-* socket.io
+* [socket.io](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/socket.io-module)
 * infoLED
 * input
 * output

@@ -1,5 +1,5 @@
 # Description
-The WiFi module handles the connection of the ESP32 to the WiFi network, making sure a connection is established and try to recover if no connection can be established.
+The WiFi module handles the connection of the ESP32 to the WiFi network, making sure a connection is established and trying to recover if no connection can be established.
 # Settings
 * `ssid` -- SSID of the network the device should try to connect to
 * `password` -- password for the network

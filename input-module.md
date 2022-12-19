@@ -4,11 +4,11 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 
 # Conversions
 Different conversion modules are available and will be applied in the order they are entered. Available conversions:
-* Resistance by voltage divider
-* Thermistor (NTC)
-* Map
-* Offset
-* Multiplication
+* [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)
+* [Thermistor (NTC)](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#thermistor)
+* [Map](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#map)
+* [Offset](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#offset)
+* [Multiplication](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#multiplication)
 ### Resistance by voltage divider
 A simple voltage divider is used to calculate the (variable) resistance connected to the input. Reference for applied voltage as well as a known resistor are needed.
 * `refVoltage` -- voltage in applied to the voltage divider. Unit of measurement must match input value (without conversion: mV)

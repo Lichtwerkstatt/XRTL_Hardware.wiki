@@ -11,6 +11,6 @@ Currently the following modules are available:
 * infoLED
 * [input](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module)
 * output
-* camera
+* [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)
 * stepper motor
 * servo motor

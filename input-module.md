@@ -16,24 +16,24 @@ Different conversion modules are available and will be applied in the order they
 * [Map](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#map)
 * [Offset](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#offset)
 * [Multiplication](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#multiplication)
-### Resistance by voltage divider
+## Resistance by voltage divider
 A simple voltage divider is used to calculate the (variable) resistance connected to the input. Reference for applied voltage as well as a known resistor are needed.
 * `refVoltage` -- voltage in applied to the voltage divider. Unit of measurement must match input value (without conversion: mV)
 * `refResistor` -- resistance of the reference resistor. Unit of measurement determines output unit (example: 10 kΩ -> output in kΩ)
-### Thermistor
+## Thermistor
 A measured resistance of a Thermistor (NTC) is converted into a temperature. Known parameters of the NTC need to be provided.
 * `tempNormal` -- normal temperature at which the normal resistance of the NTC was measured. Unit of measurement must be same as for beta and relative to absolute zero. Output unit is determined by this (use Kelvin or Rankine).
 * `resNormal` -- normal resistance of the NTC at normal temperature. Unit of measurement must be same as for the input resistance.
 * `beta` -- beta value of the NTC. Unit of measurement must match that of the normal temperature.
-### Map
+## Map
 Linear conversion of the input value from a specified input range (inMin,inMax) to a specified output range (outMin,outMax).
 * `inMin` -- minimal value of the input range. Unit of measurement must match inMax and the input value. This value must not be subceeded.
 * `inMax` -- maximal value of the input range. Unit of measurement must match inMin and the input value. This value must not be exceeded.
 * `outMin` -- minimal value of the output range. Unit of measurement must match outMax. This value will not be subceeded for the given input range.
 * `outMax` -- maximal value of the output range. Unit of measurement must match inMax. This value will not be exceeded for the given input range.
-### Offset
+## Offset
 Add a specified offset (positive or negative) to the input value.
 * `offsetValue` -- value added to the input. Positive and negative values possible. Unit of measurement must match input. 
-### Multiplication
+## Multiplication
 Multiply the input with a specified value.
 * `multiplicator` -- value that the input gets multiplied with. Be aware that the unit of measurement will change unless this value is unitless.

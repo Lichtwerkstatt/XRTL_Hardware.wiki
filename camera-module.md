@@ -1,0 +1,23 @@
+# Description
+Only available with ESP32-cam board with OV2640 camera. Manages the camera settings and initialization, sends images to the server via socket.io.
+# Settings
+No permanent settings, camera settings can be adjusted during operation.
+# Command Keys
+* `gray` -- boolean, if true the image will become RGB grayscale
+* `brigthness` -- integer in (-2,2). Adjust brightness slightly
+* `contrast` -- integer in (-2,2). Adjust contrast slightly
+* `stream` -- boolean, camera starts sending pictures if set to true
+* `frame size` -- integer, adjust the frame size to one of the following options:
+<div align="center">
+
+| option  |   name  |frame size |
+| :---:   |   :---: |  :---:    |
+|   5     |   QVGA  |320 x 140  |
+|   6     |   CIF   |400 x 296  |
+|   8     |   VGA   |640 x 480  |
+|   9     |   SVGA  |800 x 600  |
+|  10     |   XGA   |1024 x 768 |
+|  12     |   SXGA  |1280 x 1024|
+|  13     |   UXGA  |1600 x 1200|
+
+</div>

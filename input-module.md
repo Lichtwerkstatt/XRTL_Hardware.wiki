@@ -1,7 +1,14 @@
 # Description
 Uses a specified input pin to continually aquire, convert and check the voltage applied. The input is averaged by default, with 500 to 1000 ms usually sufficient to cancel out noise on the ADC. Voltage values are delivered as double, this datatype is maintained through all conversions. Several conversion options are available, up to 16 conversions can be applied sequentially. The converted input can be checked for boundary violations, which will trigger an internal event that other modules can react on.
 # Settings
-
+* `averageTime` -- time in milliseconds that the input voltage will be averaged for
+* `updateTime` -- update interval in milliseconds in case the converted value is streamed to the server
+* `pin` -- input pin. Caution: ADC2 cannot be used if WiFi is enabled. Be aware of board limitations.
+* `rangeChecking` -- determines whether boundaries for the converted value are checked.
+* `deadMicroSeconds` -- time in microseconds that a range check will _not_ react for once it has been triggered
+* `loBound` -- lower boundary of the value range, any lower value will cause the range check to trigger
+* `hiBound` -- upper boundary of the value range, any higher value will cause the range check to trigger
+* `changeOnly` -- notifies the server if a hiBound trigger changes to a loBound trigger and vice versa
 # Conversions
 Different conversion modules are available and will be applied in the order they are entered. Available conversions:
 * [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)

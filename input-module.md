@@ -9,6 +9,10 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `loBound` -- lower boundary of the value range, any lower value will cause the range check to trigger
 * `hiBound` -- upper boundary of the value range, any higher value will cause the range check to trigger
 * `changeOnly` -- notifies the server if a hiBound trigger changes to a loBound trigger and vice versa
+# Command Keys
+* `averageTime` -- unsigned integer, set the averaging time in milliseconds
+* `updateTime` -- unsinged integer, set the interval between datapoints reported to server when streaming values
+* `stream` -- boolean, start streaming values to the server when true
 # Conversions
 Different conversion modules are available and will be applied in the order they are entered. Available conversions:
 * [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)

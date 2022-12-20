@@ -10,7 +10,7 @@ Currently the following modules are available:
 * [socket.io](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/socket.io-module)
 * infoLED
 * [input](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module)
-* output
+* [output](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/output-module)
 * [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)
 * [stepper motor](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/stepper-module)
 * [servo motor](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/servo-module)

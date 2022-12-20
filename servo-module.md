@@ -10,5 +10,5 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 
 The value range (minAngle,maxAngle) can be chosen freely and adjusted to suit the purpose. For example a symmetric 90° range (-45,45) or a percent range (0,100) can be used.
 # Command Keys
-* `move` -- integer, move the specified amount on the value range relative to the current position
+* `move` -- integer, move the specified amount on the value range starting from the current position
 * `moveTo` -- integer, move to the specified position on the value range (absolute)

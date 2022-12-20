@@ -12,4 +12,4 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 # Command Keys
 * `move` -- integer, move the specified amount on the value range starting from the current position (relative)
 * `moveTo` -- integer, move to the specified position on the value range (absolute)
-* `binaryCtrl` -- boolean, move to lower end of input range if false and to upper end if true
+* `binaryCtrl` -- boolean, move to lower end of value range if false and to upper end if true

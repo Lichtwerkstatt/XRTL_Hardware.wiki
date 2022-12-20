@@ -4,7 +4,7 @@ Manages the state and operation of an output pin and reports changes to the serv
 * `pin` -- pin number that the output will be controlled by
 * `pwm` -- boolean, if false the output will be binary (relay), if true power output can be adjustet on an 8 bit scale (0 to 255)
 * `channel` -- unsigned integer, PWM channel of the ESP32 if pwm is used
-* `frequency` -- unsigned integer, PWM frequency used for power control
+* `frequency` -- unsigned integer, PWM frequency used for power control if pwm is used
 * `guardedModule` -- String, ID of a specific input module that will automatically turn off the output if a boundary violation is detected
 # Command Keys
 * `pwm` -- uint8, adjust powerlevel to the specified value. Output will only be switched on if switch is specified

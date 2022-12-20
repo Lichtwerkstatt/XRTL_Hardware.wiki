@@ -4,12 +4,14 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 * `pin[4]` -- output pins used to control the stepper. For a 28BYJ-48 stepper the following two pin configurations are recommended:
 
 <div align="center">
+
 |pin  | 1<sup>st</sup> | 2<sup>nd</sup> |
 |:---:|      :---:     |      :---:     |
 |[0]  |       19       |        4       |
 |[1]  |       22       |       17       |
 |[2]  |       21       |       16       |
 |[3]  |       23       |       18       |
+
 </div>
 
 # Command Keys

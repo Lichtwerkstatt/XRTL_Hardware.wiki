@@ -13,4 +13,4 @@ Currently the following modules are available:
 * output
 * [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)
 * stepper motor
-* servo motor
+* [servo motor](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/servo-module)

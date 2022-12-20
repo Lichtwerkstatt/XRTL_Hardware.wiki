@@ -3,9 +3,15 @@ Manages the state and operation of an output pin and reports changes to the serv
 # Settings
 * `pin` -- pin number that the output will be controlled by
 * `pwm` -- boolean, if false the output will be binary (relay), if true power output can be adjustet on an 8 bit scale (0 to 255)
-* `channel` -- unsigned integer, PWM channel of the ESP32 if pwm is used
-* `frequency` -- unsigned integer, PWM frequency used for power control if pwm is used
-* `guardedModule` -- String, ID of a specific input module that will automatically turn off the output if a boundary violation is detected
+* `channel` -- unsigned integer, PWM channel of the ESP32 if pwm is used<sup id="a1">[[1]](#f1)</sup>
+* `frequency` -- unsigned integer, PWM frequency in Hz used for power control if pwm is used<sup id="a2">[[2]](#f2)</sup>
+* `guardedModule` -- String, ID of a specific input module that will automatically turn off the output if a boundary violation is detected<sup id="a3">[[3]](#f3)</sup>
+
+<b id="f1">1.</b> PWM channel 0 and 1 must not be used if a camera module is present, otherwhise the camera will not function properly.
+
+<b id="f2">2.</b> Only 1000, 5000, 8000 and 10000 Hz are permitted values. Make sure your output can follow the specified frequency.
+
+<b id="f3">3.</b> Defaults to an empty String, in which case the output will ignore boundary violations of all inputs.
 # Command Keys
 * `pwm` -- uint8, adjust powerlevel to the specified value. Output will only be switched on if switch is specified
 * `switch` -- boolean, switch output on (true) or off (false). If PWM is active and set to 0, there still will be no active current.

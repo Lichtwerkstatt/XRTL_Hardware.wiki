@@ -8,6 +8,4 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 * `minAngle` -- integer, minimum value of the range used to control the servo. Defaults to 0.
 * `maxAngle` -- integer, maximum value of the range used to control the servo. Defaults to 90.
 
-fdasfadsfd [^rangenote]
-
-[^rangenote]: The value range (minAngle,maxAngle) can be chosen freely and adjusted to suit the purpose. For example a symmetric 90° range (-45,45) or a percent range (0,100) can be used.
+The value range (minAngle,maxAngle) can be chosen freely and adjusted to suit the purpose. For example a symmetric 90° range (-45,45) or a percent range (0,100) can be used.

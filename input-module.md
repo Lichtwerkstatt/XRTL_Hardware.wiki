@@ -5,7 +5,7 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `updateTime` -- update interval in milliseconds in case the converted value is streamed to the server
 * `pin` -- input pin. Caution: ADC2 cannot be used if WiFi is enabled. Be aware of board limitations.
 * `rangeChecking` -- determines whether boundaries for the converted value are checked.
-* `deadMicroSeconds` -- time in microseconds that a range check will _not_ react for once it has been triggered
+* `deadMicroSeconds` -- time in microseconds that a range check will **_not_** occur for once it has been triggered
 * `loBound` -- lower boundary of the value range, any lower value will cause the range check to trigger
 * `hiBound` -- upper boundary of the value range, any higher value will cause the range check to trigger
 * `changeOnly` -- notifies the server if a hiBound trigger changes to a loBound trigger and vice versa

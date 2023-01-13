@@ -7,6 +7,9 @@ No permanent settings, camera settings can be adjusted during operation.
 * `brigthness` -- integer in (-2,2). Adjust brightness slightly
 * `contrast` -- integer in (-2,2). Adjust contrast slightly
 * `stream` -- boolean, camera starts sending pictures if set to true
+* `virtualPan` -- integer, increase virtual pan stage if > 0 and decrease if < 0
+* `virtualTilt` -- integer, increase virtual tilt stage if > 0 and decrease if < 0
+* `virtualZoom` -- integer, increase virtual zoom stage if > 0 and decrease if < 0
 * `frameSize` -- integer, adjust the frame size to one of the following options:
 <div align="center">
 

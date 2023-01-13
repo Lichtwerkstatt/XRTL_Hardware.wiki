@@ -7,7 +7,7 @@ No permanent settings, camera settings can be adjusted during operation.
 * `brigthness` -- integer in (-2,2). Adjust brightness slightly
 * `contrast` -- integer in (-2,2). Adjust contrast slightly
 * `stream` -- boolean, camera starts sending pictures if set to true
-* `frame size` -- integer, adjust the frame size to one of the following options:
+* `frameSize` -- integer, adjust the frame size to one of the following options:
 <div align="center">
 
 | option  |   name  |frame size |

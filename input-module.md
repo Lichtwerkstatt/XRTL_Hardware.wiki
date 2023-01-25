@@ -14,7 +14,7 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `updateTime` -- unsinged integer, set the interval between datapoints reported to server when streaming values
 * `stream` -- boolean, start streaming values to the server when true
 # Conversions
-Different conversion modules are available and will be applied in the order they are entered. Available conversions:
+Several conversion modules to convert the voltage to a different value are available. Conversions will be carried out in the order they are entered. Available conversions:
 * [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)
 * [Thermistor (NTC)](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#thermistor)
 * [Map](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#map)

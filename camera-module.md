@@ -5,12 +5,13 @@ No permanent settings, camera settings can be adjusted during operation.
 # Command Keys
 * `gray` -- boolean, if true the image will become RGB grayscale
 * `brigthness` -- integer in (-2,2). Adjust brightness slightly
+* `exposure` -- integer in (0,1200). Adjust brightness setting
 * `contrast` -- integer in (-2,2). Adjust contrast slightly
 * `stream` -- boolean, camera starts sending pictures if set to true
 * `virtualPan` -- integer, increase virtual pan stage if > 0 and decrease if < 0
 * `virtualTilt` -- integer, increase virtual tilt stage if > 0 and decrease if < 0
 * `virtualZoom` -- integer, increase virtual zoom stage if > 0 and decrease if < 0
-* `frameSize` -- integer, adjust the frame size to one of the following options:
+* <code id="f1">frameSize</code> -- integer, adjust the frame size to one of the following options:
 <div align="center">
 
 | option  |   name  |frame size |
@@ -24,3 +25,10 @@ No permanent settings, camera settings can be adjusted during operation.
 |  13     |   UXGA  |1600 x 1200|
 
 </div>
+
+# Status
+* `stream` -- boolean, camera is continuously sending images to the server if true
+* <code id="a1">[frameSize](#f1)</code> -- integer, represents frame size (see above)
+* `gray` -- boolean, images are sent as grayscale if true
+* `exposure` -- integer, current setting for the exposure of the camera
+* `contrast` -- integer, current setting for the contrast of the camera

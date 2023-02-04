@@ -26,3 +26,4 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 * `move` -- integer, move the specified amount on the value range starting from the current position (relative)
 * `moveTo` -- integer, move to the specified position on the value range (absolute)
 * `binaryCtrl` -- boolean, move to lower end of value range if false and to upper end if true
+* `hold` -- boolean, keep motor powered after movements if true

@@ -13,6 +13,11 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `averageTime` -- unsigned integer, set the averaging time in milliseconds
 * `updateTime` -- unsinged integer, set the interval between datapoints reported to server when streaming values
 * `stream` -- boolean, start streaming values to the server when true
+# Status
+* `averageTime` -- unsigned integer, timespan that the voltage values are averaged for in milliseconds 
+* `updateTime` -- unsigned integer, interval between two datapoints being sent to the server
+* `stream` -- boolean, device is currently streaming values to the server if true
+* `inputState` -- boolean, false if the current value subceeds the lower input bound and true if it superceeds the current upper input bound. initilized as true. 
 # Conversions
 Several conversion modules to convert the voltage to a different value are available. Conversions will be carried out in the order they are entered. Available conversions:
 * [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)

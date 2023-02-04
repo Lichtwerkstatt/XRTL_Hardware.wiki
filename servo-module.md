@@ -1,5 +1,5 @@
 # Description
-Uses the PWM controler of the ESP32 to drive a servo motor. Handles initialization and position control.
+Uses the PWM controler of the ESP32 to drive a servo motor. Handles initialization, position control and speed limitation.
 # Settings
 * `pin` -- integer, output pin used for controling the servo.
 * `frequency`-- unsigned integer, frequency of the PWM signal as specified in the servo data sheet. Defaults to 50 Hz.
@@ -7,9 +7,13 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 * `maxDuty` -- unsinged integer, maximal active time during one PWM perion in microseconds as specified in the data sheet. Defaults to 2000 µs.
 * `minAngle` -- integer, minimum value of the range used to control the servo<sup id="a1">[[1]](#f1)</sup>. Defaults to 0.
 * `maxAngle` -- integer, maximum value of the range used to control the servo. Defaults to 90.
+* `maxSpeed` -- float, maximum speed at which the motor moves<sup id = "a2">[[2]](#f2)</sup>
+* `initial` -- integer, position on the value range that the motor will be initialized with.
 
-<b id="f1">1.</b> The value range (minAngle,maxAngle) can be chosen freely and adjusted to suit the purpose. For example a symmetric 90° range (-45,45) or a percent range (0,100) can be used.[↩](#a1)
+<b id="f1">1.</b> The value range (minAngle,maxAngle) can be chosen freely and adjusted to suit the purpose. For example a symmetric 90° range (-45,45) or a percent range (0,100) can be used.[↩](#a1)  
+<b id="f2">2.</b> Speed limit does **not** apply to first initialization, where the motor moves as fast as possible. Unit of measurement is that of the value range per second.[↩](#a2)
 # Command Keys
 * `move` -- integer, move the specified amount on the value range starting from the current position (relative)
 * `moveTo` -- integer, move to the specified position on the value range (absolute)
 * `binaryCtrl` -- boolean, move to lower end of value range if false and to upper end if true
+* `hold` -- boolean, keep motor powered after movement if true

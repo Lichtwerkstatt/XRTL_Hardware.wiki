@@ -16,3 +16,6 @@ Manages the state and operation of an output pin and reports changes to the serv
 * `pwm` -- uint8, adjust powerlevel to the specified value. Output will only be switched on if switch is specified
 * `switch` -- boolean, switch output on (true) or off (false). If PWM is active and set to 0, there still will be no active current.
 * `pulse` -- uint16, turn on output for the specified time in milliseconds. Turns off automatically afterwards.
+# Status
+* `isOn` -- boolean, true if the output is currently turned on. `pwm` still applies, if applicable.
+* `pwm` -- uint8, optional, only present for modules that do have PWM. Current power level of the module, only applied if `isOn` is true.

@@ -6,5 +6,4 @@ Aims to establish and maintain a connection to a specified socket.io server, tri
 * `url` -- url containing further parameters for the socket connection (example: "/socket.io/?EIO=4")
 * `key` -- shared secret used for creation of a JWT token to connect to server
 * `component` -- unique componentId identifying the hardware
-* `alias` -- alternative componentId the ESP32 will also respond to (leave empty if not applicable)
 * `useSSL` -- set to true if server uses SSL connection

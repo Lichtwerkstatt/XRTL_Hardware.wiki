@@ -43,7 +43,7 @@ A valid settings file thus might look like this:
     ...
 }
 ```
-#Input Module
+# Input Module
 Since the input module might contain type conversions that also can be added dynamically, there is another layer of the hierarchy in the settings for this module type. The conversions are stored under the key `conversions` as a JSON array. Conversions are applied to the raw mV value as measured by the ADC in the order they are entered. Additionally, the amount and names of the conversion parameters might change depending on the conversion. For example, the settings of a thermistor read out via a voltage divider with a reference resistor would look like this:
 ```
 {

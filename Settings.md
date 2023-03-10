@@ -20,40 +20,56 @@ Each key value pair in the highest hierarchy of the JSON file represents one mod
 
 All other settings are stored within the same hierarchy, although the number and names of the setting parameters vary based on the module type. If a necessary parameter can not be found within the file, it will be initialized with a default parameter.
 A valid settings file thus might look like this:
-```
+```json
 {
-    "wifi": {
+    "wifi":
+    {
         "type": 1,
         "ssid": "Access point",
         "password": "********",
         ...
-        }
-    "socket": {
+    },
+    "socket":
+    {
         "type": 0,
         "ip": "192.168.178.1",
         "port": "3000",
         ...
-        }
-    "relay": {
+    },
+    "relay":
+    {
         "type": 7,
         "pin": 33,
         "pwm": false,
         ...
-        }
+    },
     ...
 }
 ```
 # Input Module
 Since the input module might contain type conversions that also can be added dynamically, there is another layer of the hierarchy in the settings for this module type. The conversions are stored under the key `conversions` as a JSON array. Conversions are applied to the raw mV value as measured by the ADC in the order they are entered. Additionally, the amount and names of the conversion parameters might change depending on the conversion. For example, the settings of a thermistor read out via a voltage divider with a reference resistor would look like this:
-```
+```json
 {
     "averageTime": 500,
     "updateTime": 1000,
     ...
-    "conversions: {
-        "type": 1            <- voltage divider, convert to resistance
-        "refVoltage": 3300   <- 3300 mV
-        "refResistor": 3     <- 3 kΩ, output now in kΩ
-        [... work in progress ...]
+    "conversions":
+    [
+        {
+            "type": 1,              <- voltage divider, convert to resistance
+            "refVoltage": 3300,     <- 3300 mV
+            "refResistor": 3        <- 3 kΩ, output now in kΩ
+        },
+        {
+            "type": 0,              <- thermistor, convert to K
+            "tempNormal": 298.15,   <- normal temperatur is 25°C = 298.15 K
+            "resNormal": 10         <- 10 kΩ, unit must match previous conversion output
+            "beta": 3750            <- beta value of the thermistor in K, output now in K
+        },
+        {
+            "type": 3,              <- offset
+            "offsetValue": -273.15  <- substract 273.15 K, offset now in °C
+        }
+    ]
 }
 ```

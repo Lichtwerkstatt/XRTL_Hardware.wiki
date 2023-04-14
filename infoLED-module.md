@@ -1,0 +1,18 @@
+# Description
+Based on a Neopixel LED or LED chain a basic feedback element is created, making simple information like connection status or motor states accessible to users by color and sequence of the LEDs.
+
+# Settings
+* `pin` -- integer, pin number that the LED is connected to
+* `pixel` -- integer, number of pixels on the chain
+
+# Command Keys
+* `hold` -- boolean, keep the LEDs on after a timed pattern has expired, turning off hold after expiration will instantly turn off all LEDs
+* `color` -- String, specify the color to be displayed<sup id="a1">[[1]](#f1)</sup>
+* `const` -- integer, all LEDs light up for the specified time (in ms)
+* `pulse` -- integer, all LEDs will be pulsing in intensity for specified time (in ms)
+* `cycle` -- integer, turn on the LEDs successively, all LEDs will be on after the specified time (in ms)
+
+<b id="f1">1.</b> formated as HTML color string (e.g. `#FF00FF` represents magenta). Colors are converted to [HSV color space](https://en.wikipedia.org/wiki/HSL_and_HSV) and the value is discarded to avoid overly bright LEDs.
+
+# Status
+This module does not provide a status.

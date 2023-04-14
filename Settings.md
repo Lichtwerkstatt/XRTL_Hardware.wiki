@@ -68,7 +68,7 @@ Since the input module might contain type conversions that may be added dynamica
         },
         {
             "type": 3,              <- offset
-            "offsetValue": -273.15  <- substract 273.15 K, offset now in °C
+            "offsetValue": -273.15  <- substract 273.15 K, output now in °C
         }
     ]
 }

@@ -1,9 +1,9 @@
 # Description
 Macros allow to script simple tasks like turning motors simultaneously or drive them to certain positions, handling everything on the hardware level. Combined with the command structure of the modules this already allows extensive customization without changes to the codebase (automatization tutorial coming soon).
 ## States
-Every state is a collection of commands, instructions to other (or even this) module. A state is identified and referred to by a string. Once activated, all commands are issued in the specified order, one per main loop cycle of the program. Up to 8 different states are supported.
+Every state is a collection of commands, instructions to other (or even this) module. A state is identified and referred to by a string. Once activated, all commands are executed in the specified order, one per main loop cycle of the program. Up to 8 different states are supported.
 ### State Settings
-* `id` -- String, name of the state that is used both to call (command) and refer (status) to it
+* `id` -- String, name of the state that is used both to call (command) and refer to (status) it
 * `commands` -- up to 16 different commands, executed in the order they are entered
 ## Commands
 A command is one single, specific instruction to a module. The possible keys for the modules can be found on the pages of the individual modules.

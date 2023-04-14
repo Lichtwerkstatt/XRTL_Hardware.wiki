@@ -1,0 +1,30 @@
+# Description
+Macros allow to script simple tasks like turning motors simultaneously or drive them to certain positions, handling everything on the hardware level. Combined with the command structure of the modules this already allows extensive customization without changes to the codebase (automatization tutorial coming soon).
+## States
+Every state is a collection of commands, instructions to other (or even this) module. A state is identified and referred to by a string. Once activated, all commands are issued in the specified order, one per main loop cycle of the program. Up to 8 different states are supported.
+### State Settings
+* `id` -- String, name of the state that is used both to call (command) and refer (status) to it
+* `commands` -- up to 16 different commands, executed in the order they are entered
+## Commands
+A command is one single, specific instruction to a module. The possible keys for the modules can be found on the pages of the individual modules.
+### Command Settings
+* `controlId` -- String, identifier of the module that should receive the command
+* `controlKey` -- String, key of the action the module is supposed to take
+* `controlVal` -- boolean, integer, float, String; value accompanying the key<sup id="a1">[[1]](#f1)
+
+<b id="f1">1.</b> may vary depending on the key. See the specific key of the module to find the permitted types.
+# Settings
+* `controlKey` -- String, key that will be used instead of `xxxx` in the command and status structures to represent states<sup id="a2">[[2]](#f2)</sup>
+* `initState` -- String, specifies the state that the module will be initialized with<sup id="a3">[[3]](#f3)</sup>
+
+<b id="f2">2.</b> The controlKey can be freely chosen and might be anything like `state`, `position`, `cartridge` -- whatever describes it best.
+
+<b id="f3">3.</b> it is assumed that all necessary initialization is taken care of by the individual modules -- this is the resulting state of initialization. **_No commands will be sent on initialization._** If you want a different state after the initialization is finished, use a separate state and activate it via custom event hooks.
+# Command Keys
+* `getStatus` -- boolean, if true send the current status
+* `xxxx` -- String, activate the specified state
+* `pause` -- integer, wait for the specified time (in ms) before continuing to activate the current state
+
+# Status
+* `busy` -- boolean, indicates that the module is currently in the process of activating a state when true
+* `xxxx` -- String, identifier of the current state

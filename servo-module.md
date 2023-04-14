@@ -12,8 +12,10 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 * `infoLED` -- String, ID of a specific led module that will then indicate if a user made changes<sup id="a3">[[3]](#f3)</sup>
 
 <b id="f1">1.</b> The value range (minAngle,maxAngle) can be chosen freely and adjusted to suit the purpose. For example a symmetric 90° range (-45,45) or a percent range (0,100) can be used.[↩](#a1)
+
 <b id="f2">2.</b> Speed limit does **not** apply to first initialization, where the motor moves as fast as possible. Unit of measurement is that of the value range per second.[↩](#a2)
-<b id="f3">3.</b> Defaults to an empty String, in which case no attempts to operate the LED will be made.
+
+<b id="f3">3.</b> Defaults to an empty String, in which case no attempts to operate the LED will be made.[↩](#a3)
 # Command Keys
 * `move` -- integer, move the specified amount on the value range starting from the current position (relative)
 * `moveTo` -- integer, move to the specified position on the value range (absolute)

@@ -11,9 +11,10 @@ The firmware is organized in modules that can be dynamically added and removed f
 Currently the following modules are available:
 * [wifi](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/WiFi-module)
 * [socket.io](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/socket.io-module)
-* infoLED
+* [infoLED](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/infoLED-module)
 * [input](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module)
 * [output](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/output-module)
 * [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)
 * [stepper motor](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/stepper-module)
 * [servo motor](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/servo-module)
+* [macro](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/macro-module)

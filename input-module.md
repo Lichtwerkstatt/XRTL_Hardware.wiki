@@ -17,8 +17,8 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `averageTime` -- unsigned integer, timespan that the voltage values are averaged for in milliseconds 
 * `updateTime` -- unsigned integer, interval between two datapoints being sent to the server
 * `stream` -- boolean, device is currently streaming values to the server if true
-* `inputState` -- boolean, false if the current value subceeds the lower input bound and true if it superceeds the current upper input bound. initilized as true.
-* `inputState` -- float, last (converted) value that has been read, only a float if `isBinary` is _false_
+* `inputState` -- boolean, false if the current value subceeds the lower input bound and true if it superceeds the current upper input bound. initilized as true. Only available if `isBinary` is _true_
+* `inputState` -- float, last (converted) value that has been read. Only available if `isBinary` is _false_
 # Conversions
 Several conversion modules to convert the voltage to a different value are available. Conversions will be carried out in the order they are entered. Available conversions:
 * [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)

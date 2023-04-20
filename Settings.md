@@ -75,32 +75,76 @@ Since the input module might contain type conversions that may be added dynamica
 }
 ```
 # Macro Module
-```
+Another module type that can be appended dynamically is the macro module. States are are stored under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another command, which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse that can switch an infoLED between continous cycle and pulse.
+```json
 {
     "type": 8,
     "initState": "led",
     "controlKey": "state",
     "infoLED": "infoLED",
-    "states": {
-      "led": [
-        {
-          "id": "infoLED",
-          "cycle": 5000
-        },
-        {
-          "id": "macro",
-          "wait": 5000
-        },
-        {
-          "id": "infoLED",
-          "pulse": 1000
-        },
-        {
-          "id": "macro",
-          "wait": 1000
-        }
-      ]
+    "states":                        <- holds states
+    {
+        "off":                       <- no commands
+        [
+            {
+            }
+        ]
+        "cycle":                     <- instruct infoLED to show a cycle pattern
+        [
+            {
+                "id": "infoLED",     <- show cycle with 5 s length
+                "cycle": 5000
+            },
+            {
+                "id": "macro",       <- instruct macro module (this) to wait for 5 s
+                "wait": 5000
+            },
+            {
+                "id": "macro",       <- call this state and restart the cycle
+                "state": "cycle"
+            }
+        ],
+        "pulse":                     <- instruct infoLED to show a pulse pattern
+        [
+            {
+                "id": "infoLED",     <- show pulse pattern with 1 s length
+                "pulse": 1000
+            },
+            {
+                "id": "macro",       <- instruct macro module (this) to wait for 1 s
+                "wait": 1000
+            },
+            {
+                "id": "macro",       <- call this state to restart the pulse
+                "state": "pulse"
+            }
+        ]
     }
-  }
+}
 ```
 # Event Hooks
+Command hooks reacting on internal events also can be added dynamically and are stored under the reserved key `internal`, which holds a JSON array. Each element of the array represents one custom event hook including the `type` of the internal event, the controlId of the module the event is `listen`ing for and the `command` that gets send in case the event occurs. In the following example two custom event hooks get defined which listen for high and low input events of a module and tell the module to send a status to the server if they occur, effectively mirroring the input state to the server. 
+```json
+...,
+"internal":
+    [
+        {
+            "type": 10,             <- if a low input event occurs ...
+            "listen": "input",      <- ... and the issuing module is named "input"
+            "command":
+            {
+                "id": "input",
+                "getStatus": true   <- ... instruct "input" to send its status
+            }
+        },
+        {
+            "type": 11,             <- if a high input event occurs ...
+            "listen": "input",      <- ... and the issuing module is named "input"
+            "command":
+            {
+                "id": "input",
+                "getStatus": true   <- ... instruct "input" to send its status
+            }
+        }
+    ]
+```

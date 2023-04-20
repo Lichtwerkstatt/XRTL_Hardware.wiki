@@ -92,31 +92,31 @@ Another module type that can be appended dynamically is the macro module. States
         "cycle":                     <- instruct infoLED to show a cycle pattern
         [
             {
-                "id": "infoLED",     <- show cycle with 5 s length
-                "cycle": 5000
+                "id": "infoLED",
+                "cycle": 5000        <- show cycle with 5 s length
             },
             {
-                "id": "macro",       <- instruct macro module (this) to wait for 5 s
-                "wait": 5000
+                "id": "macro",
+                "wait": 5000         <- instruct macro module (this) to wait for 5 s
             },
             {
-                "id": "macro",       <- call this state and restart the cycle
-                "state": "cycle"
+                "id": "macro",
+                "state": "cycle"     <- call this state and restart the cycle
             }
         ],
         "pulse":                     <- instruct infoLED to show a pulse pattern
         [
             {
-                "id": "infoLED",     <- show pulse pattern with 1 s length
-                "pulse": 1000
+                "id": "infoLED",
+                "pulse": 1000        <- show pulse pattern with 1 s length
             },
             {
-                "id": "macro",       <- instruct macro module (this) to wait for 1 s
-                "wait": 1000
+                "id": "macro",
+                "wait": 1000         <- instruct macro module (this) to wait for 1 s
             },
             {
-                "id": "macro",       <- call this state to restart the pulse
-                "state": "pulse"
+                "id": "macro",
+                "state": "pulse"     <- call this state to restart the pulse
             }
         ]
     }
@@ -130,7 +130,7 @@ Command hooks reacting on internal events also can be added dynamically and are 
     [
         {
             "type": 10,             <- if a low input event occurs ...
-            "listen": "input",      <- ... and the issuing module is named "input"
+            "listen": "input",      <- ... and the issuing module is named "input" ...
             "command":
             {
                 "id": "input",
@@ -139,7 +139,7 @@ Command hooks reacting on internal events also can be added dynamically and are 
         },
         {
             "type": 11,             <- if a high input event occurs ...
-            "listen": "input",      <- ... and the issuing module is named "input"
+            "listen": "input",      <- ... and the issuing module is named "input" ...
             "command":
             {
                 "id": "input",

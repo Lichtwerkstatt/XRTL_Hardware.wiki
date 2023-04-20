@@ -24,7 +24,10 @@ A command is one single, specific instruction to a module. The possible keys for
 # Command Keys
 * `getStatus` -- boolean, if true send the current status
 * `xxxx` -- String, activate the specified state
-* `pause` -- integer, wait for the specified time (in ms) before continuing to activate the current state
+* `wait` -- integer, wait for the specified time (in ms) before continuing to execute the current state
+* `listen` -- String, set a controlId which the module listens for, interrupting a wait or hold when the module signals _ready_
+* `hold` -- boolean, wait indefinetely if true, continue with execution if false
+* `complete` -- integer, wait for the _ready_ signal of the last controlId or for the specified timeout (in ms), whatever occurs first; 0 means infinite timeout
 
 # Status
 * `busy` -- boolean, indicates that the module is currently in the process of activating a state when true

@@ -5,6 +5,7 @@ Every state is a collection of commands, instructions to other (or even this) mo
 ### State Settings
 * `id` -- String, name of the state that is used both to call (command) and refer to (status) it
 * `commands` -- Command, up to 16 different commands, executed in the order they are entered
+* `infoLED` -- String, controlId of an LED to relay color information to
 ## Commands
 A command is one single, specific instruction to a module. The possible keys for the modules can be found on the pages of the individual modules.
 ### Command Settings

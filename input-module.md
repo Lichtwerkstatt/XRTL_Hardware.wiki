@@ -8,7 +8,7 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `deadMicroSeconds` -- time in microseconds that a range check will **_not_** occur for after it has been triggered
 * `loBound` -- lower boundary of the value range, any lower value will cause the range check to trigger
 * `hiBound` -- upper boundary of the value range, any higher value will cause the range check to trigger
-* `changeOnly` -- notifies the server if a hiBound trigger changes to a loBound trigger and vice versa
+* `isBinary` -- notifies the server if a hiBound trigger changes to a loBound trigger and vice versa, effectively turning it into a binary output
 # Command Keys
 * `averageTime` -- unsigned integer, set the averaging time in milliseconds
 * `updateTime` -- unsinged integer, set the interval between datapoints reported to server when streaming values
@@ -17,7 +17,8 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `averageTime` -- unsigned integer, timespan that the voltage values are averaged for in milliseconds 
 * `updateTime` -- unsigned integer, interval between two datapoints being sent to the server
 * `stream` -- boolean, device is currently streaming values to the server if true
-* `inputState` -- boolean, false if the current value subceeds the lower input bound and true if it superceeds the current upper input bound. initilized as true. 
+* `inputState` -- boolean, false if the current value subceeds the lower input bound and true if it superceeds the current upper input bound. initilized as true.
+* `inputState` -- float, last (converted) value that has been read, only a float if `isBinary` is _false_
 # Conversions
 Several conversion modules to convert the voltage to a different value are available. Conversions will be carried out in the order they are entered. Available conversions:
 * [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)

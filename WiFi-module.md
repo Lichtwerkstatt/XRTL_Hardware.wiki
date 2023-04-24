@@ -10,6 +10,6 @@ The WiFi module handles the connection of the ESP32 to the WiFi network, making 
 # Status
 This module does not provide status information.
 
-#Events
+# Events
 * `wifi disconnected` -- occurs when the WiFi is disconnected from the station
 * `wifi connected` -- occurs when the connection to a station has been established

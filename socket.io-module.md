@@ -17,4 +17,4 @@ This module provides no status information.
 * `time synced` -- occurs when the current system time passes a sanity check and therefore likely synced to an NTP server<a href="#note1" id="note1ref"><sup>[1]</sup></a>
 * `socket authed` -- occurs when the client was successfully authenticated by the server as acknowledged by an `Auth` event
 
-<a id="note1" href="#note1ref"><b>[1]</b></a> the socket client will only be started once this event occured because the time is needed for the authentication
+**1.**<a id="note1" href="#note1ref">↑</a> the socket client will only be started once this event occured because the time is needed for the authentication

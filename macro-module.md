@@ -11,17 +11,17 @@ A command is one single, specific instruction to a module. The possible keys for
 ### Command Settings
 * `controlId` -- String, identifier of the module that should receive the command
 * `controlKey` -- String, key of the action the module is supposed to take
-* `controlVal` -- boolean, integer, float, String; value accompanying the key<sup id="a1">[[1]](#f1)
+* `controlVal` -- boolean, integer, float, String; value accompanying the key<a href="#note1" id="note1ref"><sup>[1]</sup></a>
 
-<b id="f1">1.</b> may vary depending on the key. See the specific key of the module to find the permitted types.
+**1.**<a id="note1" href="#note1ref">↑</a> may vary depending on the key. See the specific key of the module to find the permitted types.
 # Settings
-* `controlKey` -- String, key that will be used instead of `xxxx` in the command and status structures to represent states<sup id="a2">[[2]](#f2)</sup>
-* `initState` -- String, specifies the state that the module will be initialized with<sup id="a3">[[3]](#f3)</sup>
+* `controlKey` -- String, key that will be used instead of `xxxx` in the command and status structures to represent states<a href="#note2" id="note2ref"><sup>[2]</sup></a>
+* `initState` -- String, specifies the state that the module will be initialized with<a href="#note3" id="note3ref"><sup>[3]</sup></a>
 * `states` -- State, collection of up to 8 states that can be activated
 
-<b id="f2">2.</b> The controlKey can be freely chosen and might be anything like `state`, `position`, `cartridge` -- whatever describes it best.
+**2.**<a id="note2" href="#note2ref">↑</a> The controlKey can be freely chosen and might be anything like `state`, `position`, `cartridge` -- whatever describes it best.
 
-<b id="f3">3.</b> it is assumed that all necessary initialization is taken care of by the individual modules -- this is the resulting state of initialization. **_No commands will be sent on initialization._** If you want a different state after the initialization is finished, use a separate state and activate it via custom event hooks.
+**3.**<a id="note3" href="#note3ref">↑</a> it is assumed that all necessary initialization is taken care of by the individual modules -- this is the resulting state of initialization. **_No commands will be sent on initialization._** If you want a different state after the initialization is finished, use a separate state and activate it via custom event hooks.
 # Command Keys
 * `getStatus` -- boolean, if true send the current status
 * `xxxx` -- String, activate the specified state

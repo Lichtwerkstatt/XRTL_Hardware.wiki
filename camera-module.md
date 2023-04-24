@@ -11,7 +11,7 @@ No permanent settings, camera settings can be adjusted during operation.
 * `virtualPan` -- integer, increase virtual pan stage if > 0 and decrease if < 0
 * `virtualTilt` -- integer, increase virtual tilt stage if > 0 and decrease if < 0
 * `virtualZoom` -- integer, increase virtual zoom stage if > 0 and decrease if < 0
-* <code id="f1">frameSize</code> -- integer, adjust the frame size to one of the following options:
+* `frameSize`<a id="frameSize"></a> -- integer, adjust the frame size to one of the following options:
 <div align="center">
 
 | option  |   name  |frame size |
@@ -28,7 +28,7 @@ No permanent settings, camera settings can be adjusted during operation.
 
 # Status
 * `stream` -- boolean, camera is continuously sending images to the server if true
-* <code id="a1">[frameSize](#f1)</code> -- integer, represents frame size (see above)
+* <a href="#frameSize">`frameSize`</a> -- integer, represents frame size (see above)
 * `gray` -- boolean, images are sent as grayscale if true
 * `exposure` -- integer, current setting for the exposure of the camera
 * `contrast` -- integer, current setting for the contrast of the camera

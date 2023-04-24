@@ -21,7 +21,7 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `inputState` -- float, last (converted) value that has been read. Only available if `isBinary` is _false_
 # Events
 * `input trigger low` -- issued when a value (after conversion) lower than `loBound` is measured. Event does not occure if `rangeChecking` is _false_, an input event already occured within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was low before 
-* `input trigger high` -- issued when a value (after conversion) lower than `hiBound` is measured. Event does not occure if `rangeChecking` is _false_, an input event already occured within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was low before
+* `input trigger high` -- issued when a value (after conversion) lower than `hiBound` is measured. Event does not occure if `rangeChecking` is _false_, an input event already occured within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was high before
 # Conversions
 Several conversion modules to convert the voltage to a different value are available. Conversions will be carried out in the order they are entered. Available conversions:
 * [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)

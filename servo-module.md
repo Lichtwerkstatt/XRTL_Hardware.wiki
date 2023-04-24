@@ -25,3 +25,7 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 * `busy` -- boolean, true if the motor is currently moving to a new position
 * `absolute` -- integer, current position of the motor on the value scale
 * `relative` -- float, current position of the motor as percentage of the total range
+
+# Events
+* `busy` -- occurs when the motor starts moving
+* `ready` -- occurs when the motor is done moving

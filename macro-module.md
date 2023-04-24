@@ -33,3 +33,7 @@ A command is one single, specific instruction to a module. The possible keys for
 # Status
 * `busy` -- boolean, indicates that the module is currently in the process of activating a state when true
 * `xxxx` -- String, identifier of the current state
+
+# Events
+* `busy` -- occurs when a state is activating and the module is currently in the process of executing commands or waiting for a timed condition
+* `ready` -- occurs when a state has been successfully executed and the module is waiting for further commands

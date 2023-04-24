@@ -3,15 +3,15 @@ Manages the state and operation of an output pin and reports changes to the serv
 # Settings
 * `pin` -- pin number that the output will be controlled by
 * `pwm` -- boolean, if false the output will be binary (relay), if true power output can be adjustet on an 8 bit scale (0 to 255)
-* `channel` -- unsigned integer, PWM channel of the ESP32 if pwm is used<sup id="a1">[[1]](#f1)</sup>
-* `frequency` -- unsigned integer, PWM frequency in Hz used for power control if pwm is used<sup id="a2">[[2]](#f2)</sup>
-* `infoLED` -- String, ID of a specific led module that will then indicate if a user made changes<sup id="a3">[[3]](#f3)</sup>
+* `channel` -- unsigned integer, PWM channel of the ESP32 if pwm is used<a href="#note1" id="note1ref"><sup>[1]</sup></a>
+* `frequency` -- unsigned integer, PWM frequency in Hz used for power control if pwm is used<a href="#note2" id="note2ref"><sup>[2]</sup></a>
+* `infoLED` -- String, ID of a specific led module that will then indicate if a user made changes<a href="#note3" id="note3ref"><sup>[3]</sup></a>
 
-<b id="f1">1.</b> PWM channel 0 and 1 must not be used if a camera module is present, otherwhise the camera will not function properly.
+**1.**<a href="#note1ref" id="note1">↑</a> PWM channel 0 and 1 must not be used if a camera module is present, otherwhise the camera will not function properly.
 
-<b id="f2">2.</b> Only 1000, 5000, 8000 and 10000 Hz are permitted values. Make sure your output can follow the specified frequency.
+**2.**<a href="#note2ref" id="note2">↑</a> Only 1000, 5000, 8000 and 10000 Hz are permitted values. Make sure your output can follow the specified frequency.
 
-<b id="f3">3.</b> Defaults to an empty String, in which case no attempts to operate the LED will be made.
+**3.**<a href="#note3ref" id="note3">↑</a> Defaults to an empty String, in which case no attempts to operate the LED will be made.
 # Command Keys
 * `pwm` -- uint8, adjust powerlevel to the specified value. Output will only be switched on if switch is specified
 * `switch` -- boolean, switch output on (true) or off (false). If PWM is active and set to 0, there still will be no active current.

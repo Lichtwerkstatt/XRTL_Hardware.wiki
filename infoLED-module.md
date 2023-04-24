@@ -12,7 +12,7 @@ Based on a Neopixel LED or LED chain a basic feedback element is created, making
 * `pulse` -- integer, all LEDs will be pulsing in intensity for specified time (in ms)
 * `cycle` -- integer, turn on the LEDs successively, all LEDs will be on after the specified time (in ms)
 
-<b id="f1">1.</b> formated as HTML color string (e.g. `#FF00FF` represents magenta). Colors are converted to [HSV color space](https://en.wikipedia.org/wiki/HSL_and_HSV) and the value is discarded to avoid overly bright LEDs.
+<b id="f1">1.</b> formated as HTML color string (e.g. `#FF00FF` represents magenta). Colors are converted to [HSV color space](https://en.wikipedia.org/wiki/HSL_and_HSV). Note that the value (brightness) is discarded and replaced with a default to obtain a uniform look and avoid overly bright LEDs
 
 # Status
 This module does not provide a status.

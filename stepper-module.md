@@ -7,7 +7,7 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 * `minimum` -- integer, lower end of the step range. Motor will not go lower than this<a href="#note1" id="note1ref"><sup>[1]</sup></a>
 * `maximum` -- integer, upper end of the step range. Motor will not go higher than this<a href="#note1"><sup>[1]</sup></a>
 * `initial` -- integer, number of steps driven on initialization. Does **_not_** respect step range limits. After initialization, position is set to minimum if this is < 0 and to maximum if this is > 0
-* `infoLED` -- String, ID of a specific led module that will then indicate if a user made changes<a href="#note2" id="note2ref"><sup>[1]</sup></a>
+* `infoLED` -- String, ID of a specific led module that will then indicate if a user made changes<a href="#note2" id="note2ref"><sup>[2]</sup></a>
 * `pin[4]` -- output pins used to control the stepper. For a 28BYJ-48 stepper the following two pin configurations are recommended:
 
 <div align="center">

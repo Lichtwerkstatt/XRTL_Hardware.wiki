@@ -19,3 +19,7 @@ Manages the state and operation of an output pin and reports changes to the serv
 # Status
 * `isOn` -- boolean, true if the output is currently turned on. `pwm` still applies, if applicable.
 * `pwm` -- uint8, optional, only present for modules that do have PWM. Current power level of the module, only applied if `isOn` is true.
+
+# Events
+* `busy` -- occurs when pulse command is issued and the module is waiting for the specified time to pass
+* `ready` -- occurs when a pulse command has been completed

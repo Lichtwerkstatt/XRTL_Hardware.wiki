@@ -5,7 +5,7 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `updateTime` -- update interval in milliseconds in case the converted value is streamed to the server
 * `pin` -- input pin. Caution: ADC2 cannot be used if WiFi is enabled. Be aware of board limitations.
 * `rangeChecking` -- determines whether boundaries for the converted value are checked.
-* `deadMicroSeconds` -- time in microseconds that a range check will **_not_** occur for after it has been triggered
+* `deadMicroSeconds` -- time in microseconds that a range check will **_not_** occur for after an input event has been triggered
 * `loBound` -- lower boundary of the value range, any lower value will cause the range check to trigger
 * `hiBound` -- upper boundary of the value range, any higher value will cause the range check to trigger
 * `isBinary` -- notifies the server if a hiBound trigger changes to a loBound trigger and vice versa, effectively turning it into a binary output
@@ -19,6 +19,9 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 * `stream` -- boolean, device is currently streaming values to the server if true
 * `inputState` -- boolean, false if the current value subceeds the lower input bound and true if it superceeds the current upper input bound. initilized as true. Only available if `isBinary` is _true_
 * `inputState` -- float, last (converted) value that has been read. Only available if `isBinary` is _false_
+# Events
+* `input trigger low` -- issued when a value (after conversion) lower than `loBound` is measured. Event does not occure if `rangeChecking` is _false_, an input event already occured within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was low before 
+* `input trigger high` -- issued when a value (after conversion) lower than `hiBound` is measured. Event does not occure if `rangeChecking` is _false_, an input event already occured within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was low before
 # Conversions
 Several conversion modules to convert the voltage to a different value are available. Conversions will be carried out in the order they are entered. Available conversions:
 * [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)

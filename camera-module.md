@@ -28,7 +28,7 @@ No permanent settings, camera settings can be adjusted during operation.
 
 # Status
 * `stream` -- boolean, camera is continuously sending images to the server if true
-* <a href="#frameSize">`frameSize`</a> -- integer, represents frame size (see above)
+* `frameSize` -- integer, represents frame size (see <a href="#frameSize">↑above</a>)
 * `gray` -- boolean, images are sent as grayscale if true
 * `exposure` -- integer, current setting for the exposure of the camera
 * `contrast` -- integer, current setting for the contrast of the camera

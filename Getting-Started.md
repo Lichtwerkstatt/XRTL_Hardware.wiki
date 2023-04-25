@@ -1,4 +1,13 @@
-* Get the [Flash Download Tool](https://www.espressif.com/en/support/download/other-tools) from espressif
+# Prepare Serial Interface
+Many times USB communication with an ESP32 dev board out of the box is not possible, as the interface chip used on the boards needs specialized drivers. To be able to program the Boards, those drivers must be installed first:
+* Identify the USB interface chip used on your board. It is often located near the USB port and has the type written onto it, for example `SILABS CP2102`
+* Check the manufacturer for drivers ([example](https://www.silabs.com/interface/usb-bridges/classic/device.cp2102?tab=softwareandtools))
+* Download and install the drivers
+* If necessary, reboot the computer and/or reconnect the board
+* Check if interface works as intended, for example using the [Arduino IDE](https://www.arduino.cc/en/software)
+
+# Flash Firmware
+* Get the <a id="downloadTool" href="https://www.espressif.com/en/support/download/other-tools">`Flash Download Tool`</a> from espressif
 * Download the binary file from the [repository](https://github.com/Lichtwerkstatt/XRTL_Hardware/tree/main/firmware/merged_binaries) for your device (most likely: `esp32dev.bin`)
 * Unzip and start the flash tool
 * Select `ESP32` as ChipType and press `OK`
@@ -7,3 +16,28 @@
 * Check `DoNotChgBin`
 * Select correct COM port and set BAUD rate to 460800
 * Click `START` and wait for the upload to finish
+
+# Enter Settings Using Serial Interface
+* Open an Instance to the Serial Interface (for example using the Arduino IDE or platformIO)
+* Send `setup`
+* The board stops all operation and goes into setup mode
+* Follow the instructions to add, delete, swap or edit modules
+* For some modules like `input` and `macro` as well as for `internal events` additional settings are available that only show after `return`ing from the normal settings
+
+# Manually Create and Upload Settings File
+* Download the latest release of [mklittlefs](https://github.com/earlephilhower/mklittlefs)
+* Unzip and transfer the `mklittlefs` executable to the location you want to create the settings file
+* Create a new folder "data" in the same location
+* Create a new text file `data/settings.txt`
+* Open the text file and copy all [settings](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Settings) in JSON format
+* Save the text file and open a `command prompt`
+* Navigate to the location of your `mklittlefs` executable (using `cd`)
+* Copy, paste and execute the command:
+``` 
+mklittlefs -b 4096 -p 256 -s 16384 -c ./data settings.bin
+```
+* If successful, a new file `settings.bin` has been created in the same location
+* Open the `flash download tool` as described <a href="#downloadTool">↑above</a>
+* Press `...` and navigate to the new `settings.bin`
+* Select the binary for upload and use `0x310000` as target offset
+* Upload the file using the same upload settings as <a href="#downloadTool">↑above</a>

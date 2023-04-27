@@ -39,5 +39,5 @@ mklittlefs -b 4096 -p 256 -s 16384 -c ./data settings.bin
 * If successful, a new file `settings.bin` has been created in the same location
 * Open the `flash download tool` as described <a href="#downloadTool">↑above</a>
 * Press `...` and navigate to the new `settings.bin`
-* Select the binary for upload and use `0x310000` as target offset
+* Select the binary for upload and use `0x3D0000` as target offset
 * Upload the file using the same upload settings as <a href="#downloadTool">↑above</a>

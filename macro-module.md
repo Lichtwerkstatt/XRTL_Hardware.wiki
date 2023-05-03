@@ -28,7 +28,9 @@ A command is one single, specific instruction to a module. The possible keys for
 * `wait` -- integer, wait for the specified time (in ms) before continuing to execute the current state
 * `listen` -- String, set a controlId which the module listens for, interrupting a wait or hold when the module signals _ready_
 * `hold` -- boolean, wait indefinetely if true, continue with execution if false
-* `complete` -- integer, wait for the _ready_ signal of the last controlId or for the specified timeout (in ms), whatever occurs first; 0 means infinite timeout
+* `complete` -- integer, wait for the _ready_<a href="#note4" id="note4ref"><sup>[4]</sup></a> signal of the last `controlId` or for the specified timeout (in ms), whatever occurs first; 0 means infinite timeout
+
+**4.**<a id="note4" href="#note4ref">↑</a> while the module is waiting, it will listen for both internal _ready_ events or status events containing the field `"busy":false`. If one of these occur, it will resume normal operation. As a result the controlId that is waited for does not need to be located on the same hardware, but needs to emmit a status containing the busy field in case it is not (i.e. output, servo motor, stepper motor).
 
 # Status
 * `busy` -- boolean, indicates that the module is currently in the process of activating a state when true

@@ -19,10 +19,15 @@ Many times USB communication with an ESP32 dev board out of the box is not possi
 
 # Enter Settings Using Serial Interface
 * Open an Instance to the Serial Interface (for example using the Arduino IDE or platformIO)
-* Send `setup`
+* Send the text `setup` over the serial interface (line must terminate with \n)
 * The board stops all operation and goes into setup mode
 * Follow the instructions to add, delete, swap or edit modules
-* For some modules like `input` and `macro` as well as for `internal events` additional settings are available that only show after `return`ing from the normal settings
+  * Each action comes with a set of available options that are always printed on the serial monitor
+  * Send the letter or number of the setting you wish to access over the serial monitor (line must terminate with \n)
+  * For some modules like `input` and `macro` as well as for `internal events` additional settings are available
+  * After finishing your changes return to the starting menu
+* Follow the prompt to save the changes and restart the device
+* The device restarts and starts sending numerous messages via the serial interface, detailing the function of the modules
 
 # Manually Create and Upload Settings File
 * Download the latest release of [mklittlefs](https://github.com/earlephilhower/mklittlefs)

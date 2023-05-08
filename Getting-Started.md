@@ -37,7 +37,7 @@ Many times USB communication with an ESP32 dev board out of the box is not possi
 mklittlefs -b 4096 -p 256 -s 16384 -c ./data settings.bin
 ```
 * If successful, a new file `settings.bin` has been created in the same location
-* Open the `flash download tool` as described <a href="#downloadTool">↑above</a>
+* Open the `flash download tool` as described in <a href="#downloadTool">↑Flash Firmware</a>
 * Press `...` and navigate to the new `settings.bin`
 * Select the binary for upload and use `0x3D0000` as target offset
-* Upload the file using the same upload settings as <a href="#downloadTool">↑above</a>
+* Upload the file using the same upload settings as in <a href="#downloadTool">↑Flash Firmware</a>

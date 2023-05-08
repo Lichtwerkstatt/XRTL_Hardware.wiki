@@ -16,3 +16,6 @@ Based on a Neopixel LED or LED chain a basic feedback element is created, making
 
 # Status
 This module does not provide a status.
+
+# Events
+This module is passive and does not emit events.

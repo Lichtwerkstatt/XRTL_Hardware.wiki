@@ -34,3 +34,7 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 * `busy` -- boolean, true if the motor is currently moving to a new position
 * `absolute` -- integer, current position of the motor in steps
 * `relative` -- float, current position of the motor as percentage of the total range
+
+# Events
+* `busy` -- emitted when the module is starting to move a motor
+* `ready` -- emmitted when the target position has been reached

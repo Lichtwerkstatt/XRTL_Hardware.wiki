@@ -1,3 +1,14 @@
+# Guides
+- Hardware
+- Firmware
+- Automation
+
+# Communication
+- Protocol
+  - Commands
+  - Status
+- Internal Events
+
 # Modules
 - [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)
 - [info-LED](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/infoLED-module)

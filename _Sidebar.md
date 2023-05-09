@@ -4,10 +4,11 @@
 - Automation
 
 # Communication
+- Module Design
 - Protocol
   - Commands
   - Status
-- Internal Events
+  - Internal Events
 
 # Modules
 - [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)

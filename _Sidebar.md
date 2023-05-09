@@ -1,4 +1,4 @@
-## Modules
+# Modules
 * [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)
 * [info-LED](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/infoLED-module)
 * [input](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module)

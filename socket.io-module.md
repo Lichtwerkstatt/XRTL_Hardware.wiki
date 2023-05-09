@@ -1,5 +1,6 @@
 # Description
 Aims to establish and maintain a connection to a specified socket.io server, tries to recover if a connection attempt is unsuccessful. Handles further steps needed for the socket.io connection, including time synchronization and creation of JWT tokens.
+
 # Settings
 * `ip` -- IP the module will try to connect to (example: "192.168.0.1")
 * `port` -- port of the socket.io server

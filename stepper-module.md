@@ -1,5 +1,6 @@
 # Description
 Manages, drives and tracks the position of a 4 phase stepper motor.
+
 # Settings
 * `accell` -- unsigned integer, accelleration of the motor in steps/s<sup>2</sup>
 * `speed` -- unsigned integer, maximal speed of the motor in steps/s
@@ -30,6 +31,7 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 * `moveTo` -- integer, move to the specified position on the value range (absolute)
 * `binaryCtrl` -- boolean, move to lower end of value range if false and to upper end if true
 * `hold` -- boolean, keep motor powered after movements if true
+
 # Status
 * `busy` -- boolean, true if the motor is currently moving to a new position
 * `absolute` -- integer, current position of the motor in steps

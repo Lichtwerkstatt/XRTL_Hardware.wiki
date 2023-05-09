@@ -1,5 +1,6 @@
 # Description
 Uses the PWM controler of the ESP32 to drive a servo motor. Handles initialization, position control and speed limitation.
+
 # Settings
 * `pin` -- integer, output pin used for controling the servo.
 * `frequency`-- unsigned integer, frequency of the PWM signal as specified in the servo data sheet. Defaults to 50 Hz.
@@ -16,11 +17,13 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 **2.**<a href="#note2ref" id="note2">↑</a> Speed limit does **not** apply to first initialization, where the motor moves as fast as possible. Unit of measurement is that of the value range per second.
 
 **3.**<a href="#note3ref" id="note3">↑</a> Defaults to an empty String, in which case no attempts to operate the LED will be made.
+
 # Command Keys
 * `move` -- integer, move the specified amount on the value range starting from the current position (relative)
 * `moveTo` -- integer, move to the specified position on the value range (absolute)
 * `binaryCtrl` -- boolean, move to lower end of value range if false and to upper end if true
 * `hold` -- boolean, keep motor powered after movement if true
+
 # Status
 * `busy` -- boolean, true if the motor is currently moving to a new position
 * `absolute` -- integer, current position of the motor on the value scale

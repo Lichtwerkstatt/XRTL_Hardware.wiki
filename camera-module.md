@@ -1,7 +1,9 @@
 # Description
 Only available with ESP32-cam board with OV2640 camera. Manages the camera settings and initialization, sends images to the server via socket.io.
+
 # Settings
 No permanent settings, camera settings can be adjusted during operation.
+
 # Command Keys
 * `gray` -- boolean, if true the image will become RGB grayscale
 * `brigthness` -- integer in (-2,2). Adjust brightness slightly

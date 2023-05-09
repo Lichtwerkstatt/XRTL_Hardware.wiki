@@ -1,13 +1,17 @@
 # Description
 Macros allow to script simple tasks like turning motors simultaneously or drive them to certain positions, handling everything on the hardware level. Combined with the command structure of the modules this already allows extensive customization without changes to the codebase (automatization tutorial coming soon).
+
 ## States
 Every state is a collection of commands, instructions to other (or even this) module. A state is identified and referred to by a string. Once activated, all commands are executed in the specified order, one per main loop cycle of the program.
+
 ### State Settings
 * `id` -- String, name of the state that is used both to call (command) and refer to (status) it
 * `commands` -- Command, up to 16 different commands, executed in the order they are entered
 * `infoLED` -- String, controlId of an LED to relay color information to
+
 ## Commands
 A command is one single, specific instruction to a module. The possible keys for the modules can be found on the pages of the individual modules.
+
 ### Command Settings
 * `controlId` -- String, identifier of the module that should receive the command
 * `controlKey` -- String, key of the action the module is supposed to take

@@ -7,6 +7,7 @@ Many times USB communication with an ESP32 dev board out of the box is not possi
 * Check if interface works as intended, for example using the [Arduino IDE](https://www.arduino.cc/en/software)
 
 # Flash Firmware
+[[images/FlashFirmware.png]]
 * Get the <a id="downloadTool" href="https://www.espressif.com/en/support/download/other-tools">`Flash Download Tool`</a> from espressif
 * Download the binary file from the [repository](https://github.com/Lichtwerkstatt/XRTL_Hardware/tree/main/firmware/merged_binaries) for your device (most likely: `esp32dev.bin`)
 * Unzip and start the flash tool

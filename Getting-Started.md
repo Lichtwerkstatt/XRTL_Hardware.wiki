@@ -12,6 +12,7 @@ Many times USB communication with an ESP32 dev board out of the box is not possi
 * Download the binary file from the [repository](https://github.com/Lichtwerkstatt/XRTL_Hardware/tree/main/firmware/merged_binaries) for your device (most likely: `esp32dev.bin`)
 * Unzip and start the flash tool
 * Select `ESP32` as ChipType and press `OK`
+<div align = center> [[images/FlashType.png]]</div>
 * Press `...`, navigate to and select the downloaded binary
 * Select the binary for upload and use `0x0` as target offset
 * Check `DoNotChgBin`

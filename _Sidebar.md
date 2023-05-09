@@ -8,7 +8,7 @@
 - Protocol
   - Commands
   - Status
-  - Internal Events
+  - [Internal Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Internal-Events)
 
 # Modules
 - [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)

@@ -23,8 +23,7 @@ A command is one single, specific instruction to a module. The possible keys for
 * `initState` -- String, specifies the state that the module will be initialized with<a href="#note3" id="note3ref"><sup>[3]</sup></a>
 * `states` -- State, collection of up to 8 states that can be activated
 
-**2.**<a id="note2" href="#note2ref">↑</a> The controlKey can be freely chosen and might be anything like `state`, `position`, `cartridge` -- whatever describes it best.
-
+**2.**<a id="note2" href="#note2ref">↑</a> The controlKey can be freely chosen and might be anything like `state`, `position`, `cartridge` -- whatever describes it best.  
 **3.**<a id="note3" href="#note3ref">↑</a> it is assumed that all necessary initialization is taken care of by the individual modules -- this is the resulting state of initialization. **_No commands will be sent on initialization._** If you want a different state after the initialization is finished, use a separate state and activate it via custom event hooks.
 # Command Keys
 * `getStatus` -- boolean, if true send the current status

@@ -22,8 +22,7 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 
 </div>
 
-**1.**<a id="note1" href="#note1ref">↑</a> The only excemption to this is the initialization of the motor, where the limits are ignored. This can be used to drive the motor against a physical barrier for a quick and dirty "calibration"
-
+**1.**<a id="note1" href="#note1ref">↑</a> The only excemption to this is the initialization of the motor, where the limits are ignored. This can be used to drive the motor against a physical barrier for a quick and dirty "calibration"  
 **2.**<a id="note2" href="#note2ref"><b>↑</b></a> Defaults to an empty String, in which case no attempts to operate the LED will be made.
 
 # Command Keys

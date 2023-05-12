@@ -17,4 +17,4 @@ A module will send a status message whenever a relevant change occurs, when it (
 Binary events are used to stream data from modules that continuously generate data from the module to the server. Because some events use the binary attachment methode of the socket.io protocole, the payload structure is slightly more complex. It contains the `controlId` of the module sending the data, a string `type` specifying the data type and the `data` itself.
 
 ## Error
-In case a module encounters a command, value or situation outside its defined parameters, it will issue a report to the server containing the error type `errnr` and a short description `errmsg`.
+In case a module encounters a command, value or situation outside its defined parameters, it will issue a report to the server containing the error type `errnr` and a short description `errmsg`. Furthermore, every error message starts with [`controlId`] to identify the module throwing the error. Note that some modules may have IDs that are not unique globally if they are not supposed to react on command events (e.g. socket and WiFi modules).

@@ -1,0 +1,168 @@
+\documentclass[tikz]{standalone}
+\usepackage{helvet}
+\usepackage{fontawesome5}
+%\usepackage[condensed]{roboto}
+\renewcommand*\familydefault{\sfdefault} 
+
+\usetikzlibrary{arrows, calc}
+
+\def\isDarkMode{1}
+
+\expandafter\ifnum\isDarkMode=1
+	\definecolor{background}{HTML}{121212}
+	%\definecolor{line}{HTML}{F3F3F3}
+	\colorlet{line}[HTML]{white!87!black}
+	\definecolor{primary}{HTML}{BB86FC}
+	\definecolor{secondary}{HTML}{03DAC5}
+\else
+	\definecolor{background}{HTML}{FFFFFF}
+	\definecolor{line}{HTML}{000000}
+	\definecolor{primary}{HTML}{03DAC5}
+	\definecolor{secondary}{HTML}{FFA500}
+\fi
+
+\def\cogwheelSym#1{
+\begin{scope}
+	\path[use as bounding box] \foreach \angle [remember = \angle as \lastAngle (initially -180)] in {-135,-90,-45,0,45,90,135,180}
+	{
+		 (\lastAngle - 18:4pt) arc(\lastAngle - 18:\angle + 18:4pt) --(\angle + 18:4pt) -- (\angle + 9:5.5pt) -- (\angle - 9:5.5pt) -- (\angle - 18:4pt)
+	} -- cycle;
+	\foreach \angle in {-135,-90,-45,0,45,90,135,180}
+	{
+		\fill[#1] (\angle + 18:4pt) -- (\angle + 9:5.5pt) -- (\angle - 9:5.5pt) -- (\angle - 18:4pt) -- cycle;
+	}
+	\draw[#1, line width = 2pt] circle(3pt);
+\end{scope}
+}
+
+\def\wifiSym#1{
+	\begin{scope}[shift = {(0pt, -3pt)}]
+		\path[use as bounding box] (45:1pt) arc(45:-225:1pt) -- (135:7pt) arc(135:45:7pt) -- cycle;
+		\fill[#1] (0,0) circle(1pt);
+		\draw[#1, line width = 1pt] (45:2.5pt) arc(45:135:2.5pt);
+		\draw[#1, line width = 1pt] (45:4.5pt) arc(45:135:4.5pt);
+		\draw[#1, line width = 1pt] (45:6.5pt) arc(45:135:6.5pt);
+	\end{scope}
+}
+
+\def\inputSym#1{
+	\begin{scope}[shift = {(0, 0.5pt)}]
+		%\draw[line width = 0.05pt];
+		\draw[#1, -stealth] (-4pt, 0pt) -- (0.5pt,0pt);
+		\fill[#1, rounded corners = 0.75pt] (0.5pt, -3.5pt) rectangle(5pt, 3.5pt);	
+	\end{scope}
+}
+
+\def\outputSym#1{
+	\begin{scope}[shift = {(0, 0.5pt)}]
+		\fill[#1,rounded corners = 0.75pt] (-4pt, -3.5pt) rectangle(0.5pt, 3.5pt);
+		\draw[#1, -stealth] (0, 0) -- (5pt, 0pt);
+	\end{scope}
+}
+
+\def\socketSym#1{
+	\begin{scope}[scale = 1.3, shift = {(0,1pt)}, rotate = -90]
+%		\draw[#1] circle(2.5pt);
+%		\fill[#1] (-1.1pt,0) circle(0.5pt);
+%		\fill[#1] (1.1pt,0) circle(0.5pt);
+%		\draw[#1, rounded corners = 1pt] (-3.75pt, -3.75pt) rectangle(3.75pt, 3.75pt);
+%		\draw[#1, rounded corners = 1pt] (-5pt, -5pt) rectangle(5pt, 5pt);
+
+%		\fill[#1, rounded corners = 0.125pt] (0pt, -1.75pt) -- (1.5pt, -1.75pt) arc(-90:90:1.75pt) -- (0pt, 1.75pt) -- cycle;
+%		\draw[#1, line cap = round] (-1.5pt, 0.75pt) -- (0pt, 0.75pt);
+%		\draw[#1, line cap = round] (-1.5pt, -0.75pt) -- (0pt, -0.75pt);
+%		\draw[#1, line cap = round] (3.25pt, 0pt) -- (5pt, 0pt) arc(90:-90:1.25pt);
+
+		\draw[#1, line cap = round, line width = 0.5pt] (-1.75pt, 0.75pt) -- (0pt, 0.75pt);
+		\draw[#1, line cap = round, line width = 0.5pt] (-1.75pt, -0.75pt) -- (0pt, -0.75pt);
+		\draw[#1, line cap = round, line width = 0.75pt] (0pt, -1.4pt) -- (0pt, 1.4pt);
+		\fill[#1, rounded corners = 0.5pt] (0pt, -1.333pt) rectangle(2pt, 1.333pt);
+		\fill[#1] (1.75pt, -0.333pt) rectangle (2.5pt, 0.333pt); 
+		\draw[#1, line width = 0.5pt] (1.75pt, 0pt) -- (3.25pt, 0pt) arc(-90:0:1pt) -- (4.25pt, 1.6pt);
+	\end{scope}
+}
+
+
+\def\macroSym#1#2{
+	\begin{scope}[shift = {(0,0)}]
+		\fill[#1, rounded corners = 1pt] (-3.5pt, -4.5pt) rectangle(3.5pt, 4.5pt);
+		\fill[#2] (-2.25pt, 2.5pt) circle(0.4pt);
+		\draw[#2, line cap = round, line width = 0.6pt] (-1pt, 2.5pt) -- (2.5pt, 2.5pt);
+		\fill[#2] (-2.25pt, 1pt) circle(0.4pt);
+		\draw[#2, line cap = round, line width = 0.6pt] (-1pt, 1pt) -- (2.5pt, 1pt);
+		\fill[#2] (-2.25pt, -0.5pt) circle(0.4pt);
+		\draw[#2, line cap = round, line width = 0.6pt] (-1pt, -0.5pt) -- (2.5pt, -0.5pt);
+		\fill[#2] (-2.25pt, -2pt) circle(0.4pt);
+		\draw[#2, line cap = round, line width = 0.6pt] (-1pt, -2pt) -- (2.5pt, -2pt);
+	\end{scope}
+}
+
+\def\servoSym#1{
+	\begin{scope}[shift = {(0,1pt)}]
+		\fill[#1] (-3.5pt,-0.75pt) -- (-3.5pt, -4.5pt) arc(180:270:0.5pt) -- (3pt, -5pt) arc(-90:0:0.5pt) -- (3.5pt, -0.75pt) -- cycle;
+		\draw[#1, line width = 0.75pt] (-4.5pt, -0.2pt) -- (4.5pt, -0.2pt);
+		\fill[#1] (-3.5pt, 0pt) -- (3.5pt, 0pt) -- (3.5pt, 2pt) arc(0:90:0.5pt) -- (0, 2.5pt) arc(90:180:0.5pt) -- (-0.5pt, 1.5pt) -- (-3pt, 1.5pt) arc(90:180:0.5pt) -- cycle;
+		\draw[#1, line width = 0.75pt] (-2pt, 3.5pt) -- (5pt, 3.5pt);
+		\fill[#1, rounded corners = 0.25pt] (0.75pt, 2.75pt) rectangle(2.25pt, 4.25pt);
+	\end{scope}
+}
+
+\def\ledSym#1{
+	\begin{scope}[shift = {(0,-0.5pt)}]
+		\fill[#1] (-1.5pt, 0) -- (1.5pt,0) -- (1.5pt, 2.5pt) arc(0:180:1.5pt) -- cycle;
+		\draw[#1, line width = 0.75pt] (-2pt, 0) -- (2pt, 0);
+		\draw[#1, line width = 0.5pt] (-0.75pt, 0) -- (-0.75pt, -2pt);
+		\draw[#1, line width = 0.5pt] (0.75pt, 0) -- (0.75pt, -3pt);
+	\end{scope}
+}
+
+\begin{document}
+	\pagecolor{background}
+	\begin{tikzpicture}
+		\begin{scope}[local bounding box = core, shift = {(0,0)}]
+			\cogwheelSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {core};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = WiFi, shift = {(0, -16pt)}]
+			\wifiSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {WiFi};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = input, shift = {(0, -32pt)}]
+			\inputSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {input};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = output, shift = {(0, -48pt)}]
+			\outputSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0){output};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = socket, shift = {(0, -64pt)}]
+			\socketSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {socket};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = macro, shift = {(0, -80pt)}]
+			\macroSym{primary}{line};
+			\node[text = line, anchor = west] at (5pt, 0) {macro};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = stepper, shift = {(0, -96pt)}]
+			\node[text = primary, rotate = 60, scale = 0.6] {\faIcon{shoe-prints}};
+			\node[text = line, anchor = west] at (5pt, 0) {stepper};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = servo, shift = {(0,-112pt)}]
+			\servoSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {servo};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = led, shift = {(0, -128pt)}]
+			\ledSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {led};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+	\end{tikzpicture}
+\end{document}

@@ -8,10 +8,8 @@ Manages the state and operation of an output pin and reports changes to the serv
 * `frequency` -- unsigned integer, PWM frequency in Hz used for power control if pwm is used<a href="#note2" id="note2ref"><sup>[2]</sup></a>
 * `infoLED` -- String, ID of a specific led module that will then indicate if a user made changes<a href="#note3" id="note3ref"><sup>[3]</sup></a>
 
-**1.**<a href="#note1ref" id="note1">↑</a> PWM channel 0 and 1 must not be used if a camera module is present, otherwhise the camera will not function properly.
-
-**2.**<a href="#note2ref" id="note2">↑</a> Only 1000, 5000, 8000 and 10000 Hz are permitted values. Make sure your output can follow the specified frequency.
-
+**1.**<a href="#note1ref" id="note1">↑</a> PWM channel 0 and 1 must not be used if a camera module is present, otherwhise the camera will not function properly.  
+**2.**<a href="#note2ref" id="note2">↑</a> Only 1000, 5000, 8000 and 10000 Hz are permitted values. Make sure your output can follow the specified frequency.  
 **3.**<a href="#note3ref" id="note3">↑</a> Defaults to an empty String, in which case no attempts to operate the LED will be made.
 
 # Command Keys

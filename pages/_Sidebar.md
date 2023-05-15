@@ -10,7 +10,7 @@
   - Status
   - [Internal Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Internal-Events)
 
-# Modules
+# [Modules](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Modules)
 - [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)
 - [info-LED](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/infoLED-module)
 - [input](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module)

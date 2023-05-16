@@ -1,22 +1,16 @@
-\documentclass[tikz]{standalone}
-\usepackage{helvet}
-\usepackage{fontawesome5}
-%\usepackage[condensed]{roboto}
-\renewcommand*\familydefault{\sfdefault} 
-
-\usetikzlibrary{arrows, calc}
-
-\def\isDarkMode{1}
-
 \expandafter\ifnum\isDarkMode=1
-	\definecolor{background}{HTML}{121212}
+	%\definecolor{background}{HTML}{121212}
+	\definecolor{background}{HTML}{0D1117}
 	%\definecolor{line}{HTML}{F3F3F3}
-	\colorlet{line}[HTML]{white!87!black}
+	%\colorlet{line}[HTML]{white!87!black}
+	\definecolor{line}{HTML}{E6EDF3}
 	\definecolor{primary}{HTML}{BB86FC}
 	\definecolor{secondary}{HTML}{03DAC5}
 \else
-	\definecolor{background}{HTML}{FFFFFF}
-	\definecolor{line}{HTML}{000000}
+	%\definecolor{background}{HTML}{FFFFFF}
+	\definecolor{background}{HTML}{F6F8FA}
+	%\definecolor{line}{HTML}{000000}
+	\definecolor{line}{HTML}{1F2328}
 	\definecolor{primary}{HTML}{03DAC5}
 	\definecolor{secondary}{HTML}{FFA500}
 \fi
@@ -97,6 +91,12 @@
 	\end{scope}
 }
 
+\def\stepperSym#1{
+	\begin{scope}[shift = {(0,0)}]
+		\fill[#1] circle(1pt);
+	\end{scope}
+}
+
 \def\servoSym#1{
 	\begin{scope}[shift = {(0,1pt)}]
 		\fill[#1] (-3.5pt,-0.75pt) -- (-3.5pt, -4.5pt) arc(180:270:0.5pt) -- (3pt, -5pt) arc(-90:0:0.5pt) -- (3.5pt, -0.75pt) -- cycle;
@@ -115,54 +115,3 @@
 		\draw[#1, line width = 0.5pt] (0.75pt, 0) -- (0.75pt, -3pt);
 	\end{scope}
 }
-
-\begin{document}
-	\pagecolor{background}
-	\begin{tikzpicture}
-		\begin{scope}[local bounding box = core, shift = {(0,0)}]
-			\cogwheelSym{primary}
-			\node[text = line, anchor = west] at (5pt, 0) {core};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-		\begin{scope}[local bounding box = WiFi, shift = {(0, -16pt)}]
-			\wifiSym{primary}
-			\node[text = line, anchor = west] at (5pt, 0) {WiFi};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-		\begin{scope}[local bounding box = input, shift = {(0, -32pt)}]
-			\inputSym{primary}
-			\node[text = line, anchor = west] at (5pt, 0) {input};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-		\begin{scope}[local bounding box = output, shift = {(0, -48pt)}]
-			\outputSym{primary}
-			\node[text = line, anchor = west] at (5pt, 0){output};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-		\begin{scope}[local bounding box = socket, shift = {(0, -64pt)}]
-			\socketSym{primary}
-			\node[text = line, anchor = west] at (5pt, 0) {socket};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-		\begin{scope}[local bounding box = macro, shift = {(0, -80pt)}]
-			\macroSym{primary}{line};
-			\node[text = line, anchor = west] at (5pt, 0) {macro};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-		\begin{scope}[local bounding box = stepper, shift = {(0, -96pt)}]
-			\node[text = primary, rotate = 60, scale = 0.6] {\faIcon{shoe-prints}};
-			\node[text = line, anchor = west] at (5pt, 0) {stepper};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-		\begin{scope}[local bounding box = servo, shift = {(0,-112pt)}]
-			\servoSym{primary}
-			\node[text = line, anchor = west] at (5pt, 0) {servo};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-		\begin{scope}[local bounding box = led, shift = {(0, -128pt)}]
-			\ledSym{primary}
-			\node[text = line, anchor = west] at (5pt, 0) {led};
-			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
-		\end{scope}
-	\end{tikzpicture}
-\end{document}

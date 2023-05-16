@@ -1,0 +1,68 @@
+\documentclass[tikz]{standalone}
+\usepackage{helvet}
+\usepackage{fontawesome5}
+%\usepackage[condensed]{roboto}
+\renewcommand*\familydefault{\sfdefault}
+
+\usetikzlibrary{arrows, calc}
+
+\def\isDarkMode{0}
+
+\input{../defs.tex}
+
+\begin{document}
+	\pagecolor{background}
+	\begin{tikzpicture}
+		\begin{scope}[local bounding box = core, shift = {(0,0)}]
+			\cogwheelSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {core};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = WiFi, shift = {(0, -16pt)}]
+			\wifiSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {WiFi};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = input, shift = {(0, -32pt)}]
+			\inputSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {input};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = output, shift = {(0, -48pt)}]
+			\outputSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0){output};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = socket, shift = {(0, -64pt)}]
+			\socketSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {socket};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = macro, shift = {(0, -80pt)}]
+			\macroSym{primary};
+			\node[text = line, anchor = west] at (5pt, 0) {macro};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = stepper, shift = {(0, -96pt)}]
+			%\node[text = primary, rotate = 60, scale = 0.6] {\faIcon{shoe-prints}};
+			\stepperSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {stepper};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = servo, shift = {(0,-112pt)}]
+			\servoSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {servo};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = led, shift = {(0, -128pt)}]
+			\ledSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {led};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = camera, shift = {(0, -144pt)}]
+			\cameraSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {camera};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+	\end{tikzpicture}
+\end{document}

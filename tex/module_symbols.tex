@@ -39,7 +39,7 @@
 			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
 		\end{scope}
 		\begin{scope}[local bounding box = macro, shift = {(0, -80pt)}]
-			\macroSym{primary}{line};
+			\macroSym{primary};
 			\node[text = line, anchor = west] at (5pt, 0) {macro};
 			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
 		\end{scope}
@@ -57,6 +57,11 @@
 		\begin{scope}[local bounding box = led, shift = {(0, -128pt)}]
 			\ledSym{primary}
 			\node[text = line, anchor = west] at (5pt, 0) {led};
+			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
+		\end{scope}
+		\begin{scope}[local bounding box = camera, shift = {(0, -144pt)}]
+			\cameraSym{primary}
+			\node[text = line, anchor = west] at (5pt, 0) {camera};
 			\draw[secondary, rounded corners = 2pt] (-7pt, -7pt) rectangle(1.75cm, 7pt);
 		\end{scope}
 	\end{tikzpicture}

@@ -11,6 +11,7 @@ Setting up a specific component poses two particular challenges:
 
 # Modules
 <div align=center>
+
 |                                                                                             |  Name |                                    Description                                               |
 |:-------------------------------------------------------------------------------------------:|:-----:|:---------------------------------------------------------------------------------------------|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" width="100%"> |camera |stream camera images to the server                                                            |
@@ -21,6 +22,7 @@ Setting up a specific component poses two particular challenges:
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/servo.svg" width="100%">  |servo  |manage position, speed and power state of a servo motor                                       |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/socket.svg" width="100%"> |socket |establish connection to the socket server, send and receive events                            |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/stepper.svg" width="100%">|stepper|manage position, speed and power state of a stepper motor                                     |
+
 </div>
 
 # Installing the Hardware

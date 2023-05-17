@@ -10,16 +10,16 @@ Setting up a specific component poses two particular challenges:
 2. configuring the firmware
 
 # Modules
-|    |Name|Description|
+|    |Name|Description|
 |:--:|:--:|    :--   |
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" width="20">|camera|stream camera images to the server|
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/led.svg" width="20">|infoLED|simple display device indicating information like connection status or active movement|
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/input.svg" width="20">|input|read and convert voltages, monitor and relay values|
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/macro.svg" width="20">|macro|group other modules by defining more complex states and executing several instructions at once|
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/output.svg" width="20">|output|switch a voltage to control actuators directly or by PWM|
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/servo.svg" width="20">|servo|manage position, speed and power state of a servo motor|
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/socket.svg" width="20">|socket|establish connection to the socket server, send and receive events|
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/stepper.svg" width="20">|stepper|manage position, speed and power state of a stepper motor|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" width="100%">|camera|stream camera images to the server|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/led.svg" width="100%">|infoLED|simple display device indicating information like connection status or active movement|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/input.svg" width="100%">|input|read and convert voltages, monitor and relay values|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/macro.svg" width="100%">|macro|group other modules by defining more complex states and executing several instructions at once|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/output.svg" width="100%">|output|switch a voltage to control actuators directly or by PWM|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/servo.svg" width="100%">|servo|manage position, speed and power state of a servo motor|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/socket.svg" width="100%">|socket|establish connection to the socket server, send and receive events|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/stepper.svg" width="100%">|stepper|manage position, speed and power state of a stepper motor|
 
 # Installing the Hardware
 

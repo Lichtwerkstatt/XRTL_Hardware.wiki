@@ -9,6 +9,40 @@ Setting up a specific component poses two particular challenges:
 1. installing the necessary hardware including power supplies and wiring
 2. configuring the firmware
 
+```mermaid
+stateDiagram-v2
+    direction LR
+
+    state KM100 {
+        state modules1 {
+            direction LR
+            KM100_stepper1
+            KM100_stepper2
+        }
+    }
+
+    KM100 --> server: status
+    server --> KM100: command
+    
+    state server {
+        direction LR
+        socket.io
+        app
+    }
+
+    state laser {
+        state laser_modules {
+            direction LR
+            laser_stepper1
+            laser_stepper2
+            laser_relay
+        }
+    }
+
+    laser --> server: status
+    server --> laser: command
+```
+
 # Modules
 <div align=center>
 

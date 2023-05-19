@@ -36,11 +36,6 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 }
 ```
 Note that inputState always holds the last converted value, unless `isBinary` is _true_. In that case, _false_ will be reported if the last boundary violation was for the lower boundary instead (and _true_ if it was for the upper boundary).
-* `averageTime` -- unsigned integer, timespan that the voltage values are averaged for in milliseconds 
-* `updateTime` -- unsigned integer, interval between two datapoints being sent to the server
-* `stream` -- boolean, device is currently streaming values to the server if true
-* `inputState` -- boolean, false if the current value subceeds the lower input bound and true if it superceeds the current upper input bound. initilized as true. Only available if `isBinary` is _true_
-* `inputState` -- float, last (converted) value that has been read. Only available if `isBinary` is _false_
 
 # Events
 * `input trigger low` -- issued when a value (after conversion) lower than `loBound` is measured. Event does not occure if `rangeChecking` is _false_, an input event already occured within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was low before 

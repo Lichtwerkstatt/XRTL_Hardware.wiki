@@ -10,39 +10,41 @@ Setting up a specific component poses two particular challenges:
 2. configuring the firmware
 
 ```mermaid
-stateDiagram-v2
-    direction LR
+graph LR
+    hardware(hardware)
+    ESP32(ESP32)
+    server[server]
 
-    state KM100 {
-        state modules1 {
-            direction LR
-            KM100_stepper1
-            KM100_stepper2
-        }
-    }
-
-    KM100 --> server: status
-    server --> KM100: command
-    
-    state server {
-        direction LR
-        socket.io
-        app
-    }
-
-    state laser {
-        state laser_modules {
-            direction LR
-            laser_stepper1
-            laser_stepper2
-            laser_relay
-        }
-    }
-
-    laser --> server: status
-    server --> laser: command
+    ESP32 -- controls --> hardware
+    hardware -- reads --> ESP32
+    ESP32 -- status --> server[server]
+    ESP32 <-- command --> server
 ```
+```mermaid
+graph LR
+    subgraph hardware
+    direction TB
+        voltage((voltage))
+        relay((relay))
+    end 
 
+    subgraph ESP32
+    direction TB
+        module1(input module)
+        module2(output module)
+
+        module1 <--> |internal events| module2
+    end
+
+    module1 .-> |reads| voltage
+    module2 .-> |controls| relay
+
+    subgraph serverGraph [server]
+        server[socket.io]
+    end
+
+    module1 & module2 <-- command/status --> server
+```
 # Modules
 <div align=center>
 

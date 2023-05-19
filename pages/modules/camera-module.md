@@ -5,19 +5,29 @@ Only available with ESP32-cam board with OV2640 camera. Manages the camera setti
 No permanent settings, camera settings can be adjusted during operation.
 
 # Command Keys
-* `gray` -- boolean, if true the image will become RGB grayscale
-* `brigthness` -- integer in (-2,2). Adjust brightness slightly
-* `exposure` -- integer in (0,1200). Adjust brightness setting
-* `contrast` -- integer in (-2,2). Adjust contrast slightly
-* `stream` -- boolean, camera starts sending pictures if set to true
-* `virtualPan` -- integer, increase virtual pan stage if > 0 and decrease if < 0
-* `virtualTilt` -- integer, increase virtual tilt stage if > 0 and decrease if < 0
-* `virtualZoom` -- integer, increase virtual zoom stage if > 0 and decrease if < 0
-* `frameSize`<a id="frameSize"></a> -- integer, adjust the frame size to one of the following options:
 <div align="center">
 
-| option  |   name  |frame size |
-| :---:   |   :---: |  :---:    |
+|    key    | type  |range|description|
+|:---------:|:-----:|:---:|:-------------------|
+|   gray    |boolean|   --    |convert image to RGB grayscale if true|
+|brightness |integer| (-2, 2) |adjust brightness of the image|
+|  exposure |integer|(0, 1200)|set exposure to adjust image brightness manually|
+|  contrast |integer| (-2, 2) |adjust contrast|
+|  stream   |boolean|   --    |continuously send images to server if true, stop sending if false|
+|virtualPan |integer|   --    |increase virtual pan stage if > 0 and decrease if < 0|
+|virtualTilt|integer|   --    |increase virtual tilt stage if > 0 and decrease if < 0|
+|virtualZoom|integer|   --    |increase virtual zoom stage if > 0 and decrease if < 0|
+|frame rate | float | (0, 30) |set the frame rate to the specified number of frames per second|
+| frameSize |integer| (5, 13) |set the frame size to the specified value<a href="#frameSize" id="frameKey"><sup>[1]</sup></a> 
+
+</div>
+
+**1.**<a href="#frameKey" id="frameSize">↑</a> available options for the frame size and the meaning -- note that 7 and 11 are not permitted and will throw an error
+
+<div align="center">
+
+|  value  |  name   |frame size |
+|:-------:|:-------:|:---------:|
 |   5     |   QVGA  |320 x 140  |
 |   6     |   CIF   |400 x 296  |
 |   8     |   VGA   |640 x 480  |

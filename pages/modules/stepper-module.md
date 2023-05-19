@@ -9,7 +9,7 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 |position|integer|  -- | current position of the motor in steps|
 | minimum|integer|  -- | lower end of the step range, the motor will not go lower than this<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 | maximum|integer|  -- | upper end of the step range, the motor will not go higher than this<a href="#note1"><sup>[1]</sup></a>|
-| initial|integer|  -- | integer, number of steps driven on initialization. Does **not** respect step range limits. Sets position to minimum if < 0 and to maximum if > 0|
+| initial|integer|  -- | number of steps driven on initialization. Does **not** respect step range limits. Sets position to minimum if < 0 and to maximum if > 0. No effect if = 0.|
 | infoLED| String|  -- | controlId of a led module. Module will instruct led to indicate if a user made changes<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
 | pin[4] |integer| > 0 | output pins used to control the stepper motor <a href="#note3" id="note3ref"><sup>[3]</sup></a>|
 

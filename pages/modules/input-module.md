@@ -20,6 +20,7 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 
 |    key    |  type |range|description|
 |:---------:|:-----:|:---:|:----------|
+| getStatus |boolean| --  | send the current status if _true_|
 |averageTime|integer| > 0 | set the averaging time to the specified value (in ms)|
 | updateTime|integer| > 0 | set the update interval to the specified value (in ms)|
 |   stream  |boolean|  -- | start streaming value to the server if _true_ or stop when _false_|

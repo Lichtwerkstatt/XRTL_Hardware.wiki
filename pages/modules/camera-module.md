@@ -39,8 +39,15 @@ No permanent settings, camera settings can be adjusted during operation.
 </div>
 
 # Status
-* `stream` -- boolean, camera is continuously sending images to the server if true
-* `frameSize` -- integer, represents frame size (see <a href="#frameSize">↑above</a>)
-* `gray` -- boolean, images are sent as grayscale if true
-* `exposure` -- integer, current setting for the exposure of the camera
-* `contrast` -- integer, current setting for the contrast of the camera
+```json
+"controlId":"screen",
+"status":
+{
+    "stream":true,
+    "frameSize":10,
+    "gray":false,
+    "exposure":500,
+    "contrast":0
+}
+```
+Meaning of status fields identical to [Command Keys](#Command-Keys), see there for description

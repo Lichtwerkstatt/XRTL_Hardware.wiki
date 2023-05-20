@@ -2,6 +2,14 @@
 Manages the state and operation of an output pin and reports changes to the server. Can be used to drive relays or MOSFETs, output power can be adjusted via PWM. Output is automatically turned off if connection is lost or a boundary violation is reported from a specified input module.
 
 # Settings
+| setting |  type | range |description|
+|:-------:|:-----:|:-----:|:----------|
+|   pin   |integer|  > 0  | number of the pin to apply the output voltage to ADD NOTE: not all available|
+|   pwm   |boolean|   --  | if _false_ the output will be binary (relay), if _true_ the output power can be adjusted using an 8 bit unsigned integer (0 to 255)|
+| channel |integer|  > 0  | PWM channel of the ESP32 to use|
+|frequency|integer|  > 0  | frequency (in Hz) to use for the PWM|
+| infoLED | String|   --  | controlId of a LED, module will instruct LED to indicate if changes were made by a user|
+
 * `pin` -- pin number that the output will be controlled by
 * `pwm` -- boolean, if false the output will be binary (relay), if true power output can be adjustet on an 8 bit scale (0 to 255)
 * `channel` -- unsigned integer, PWM channel of the ESP32 if pwm is used<a href="#note1" id="note1ref"><sup>[1]</sup></a>

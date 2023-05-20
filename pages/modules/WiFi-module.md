@@ -7,8 +7,10 @@ The WiFi module handles the connection of the ESP32 to the WiFi network, making 
 |   ssid   | String|  -- | SSID of the network the device will try to connect to|
 | password | String|  -- | password to connect to the network
 |enterprise|boolean|  -- | set to true if the network is an enterprise level WiFi, making additional options available|
-| username | String|  -- | username used for the login of the network (only available with enterprise level WiFi)|
-| anonymous| String|  -- | anonymous identity used within the network (only available with enterprise level WiFi)|
+| username | String|  -- | username used for the login of the network<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
+| anonymous| String|  -- | anonymous identity used within the network<a href="#note1"><sup>[1]</sup></a>|
+
+**1.**<a href="#note1ref" id="note1">↑</a> only available if `enterprise` is _true_
 
 # Command Keys
 This module is passive and does not accept commands, only reacts to internal events.

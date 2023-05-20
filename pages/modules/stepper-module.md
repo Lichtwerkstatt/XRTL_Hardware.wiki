@@ -37,6 +37,15 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 |   hold   |boolean|  -- | keep motor coils powered after movement if _true_|
 
 # Status
+```json
+"controlId":"top",
+"status":
+{
+    "busy":"true",
+    "absolute":0,
+    "relative":50
+}
+```
 * `busy` -- boolean, true if the motor is currently moving to a new position
 * `absolute` -- integer, current position of the motor in steps
 * `relative` -- float, current position of the motor as percentage of the total range

@@ -2,13 +2,13 @@
 Based on a Neopixel LED or LED chain a basic feedback element is created, making simple information like connection status or motor states accessible to users by color and sequence of the LEDs.
 
 # Settings
-| name|  type |range|               description               |
-|:---:|:-----:|:---:|:----------------------------------------|
-| pin |integer| > 0 |number of the pin the LED is connected to|
-|pixel|integer| > 0 |number of pixels the LED chain holds     |
+|setting|  type |range|               description               |
+|:-----:|:-----:|:---:|:----------------------------------------|
+|  pin  |integer| > 0 |number of the pin the LED is connected to|
+| pixel |integer| > 0 |number of pixels the LED chain holds     |
 
 # Command Keys
-| name|  type |range|description|
+| key |  type |range|description|
 |:---:|:------|:---:|:----------|
 | hold|boolean| --  |keep the LEDs on after a timed pattern has expired if set to _true_; _false_ will instantly turn off all LEDs|
 |color| String| --  |specify the color to be displayed<a href="#note1" id="note1ref"><sup>[1]</sup></a>|

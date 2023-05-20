@@ -21,10 +21,10 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 
 |pin  | 1<sup>st</sup> | 2<sup>nd</sup> |
 |:---:|      :---:     |      :---:     |
-|[0]  |       19       |        4       |
-|[1]  |       22       |       17       |
-|[2]  |       21       |       16       |
-|[3]  |       23       |       18       |
+|[1]  |       19       |        4       |
+|[2]  |       22       |       17       |
+|[3]  |       21       |       16       |
+|[4]  |       23       |       18       |
 
 </div>
 

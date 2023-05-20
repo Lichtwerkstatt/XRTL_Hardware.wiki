@@ -19,11 +19,11 @@ No permanent settings, camera settings can be adjusted during operation.
 |virtualTilt|integer|   --    |increase virtual tilt stage if > 0 and decrease if < 0|
 |virtualZoom|integer|   --    |increase virtual zoom stage if > 0 and decrease if < 0|
 |frame rate | float | (0, 30) |set the frame rate to the specified number of frames per second|
-| frameSize |integer| (5, 13) |set the frame size to the specified value<a href="#frameSize" id="frameKey"><sup>[1]</sup></a> 
+| frameSize |integer| (5, 13) |set the frame size to the specified value| 
 
 </div>
 
-**1.**<a href="#frameKey" id="frameSize">↑</a> available options for the frame size and the meaning -- note that 7 and 11 are not permitted and will throw an error
+details of the available options for the frame size -- note that 7 and 11 are not permitted and will throw an error
 
 <div align="center">
 

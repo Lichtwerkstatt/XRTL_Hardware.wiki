@@ -3,12 +3,6 @@ Welcome to the XR Twin Lab wiki, where you can find everything concerning the ph
 # General
 XRTL strives to make standard optical lab equipment like mirrors and lasers remote controllable by adding cheap electronics including actuators, sensors and cameras. We provide 3D-printable attachments that allow to secure the electronics to the equipment without permanently altering it. The components are capable to communicate their current state and any changes with a remote server using `socket.io`.
 
-We chose espressifs `ESP32` family to act as the bridge between the physical and virtual world in our setups, as those microcontrollers are comparably cheap, powerful and easy to use due to the widespread availability of dev boards. The dev boards are very flexible and offer a large number of input and output pins, a variable number of different actuators and sensors might therefore be connected to each individual microcontroller depending on the setup. To accomodate this variability, this project is organized in modules that can be dynamically added to an individual dev board.
-
-Setting up a specific component poses two particular challenges: 
-1. installing the necessary hardware including power supplies and wiring
-2. configuring the firmware
-
 ```mermaid
 graph LR
     hardware(hardware)
@@ -20,6 +14,12 @@ graph LR
     ESP32 -- status --> server[server]
     ESP32 <-- command --> server
 ```
+
+We chose espressifs `ESP32` family to act as the bridge between the physical and virtual world in our setups, as those microcontrollers are comparably cheap, powerful and easy to use due to the widespread availability of dev boards. The dev boards are very flexible and offer a large number of input and output pins, a variable number of different actuators and sensors might therefore be connected to each individual microcontroller depending on the setup. To accomodate this variability, this project is organized in modules that can be dynamically added to an individual dev board.
+
+Setting up a specific component poses two particular challenges: 
+1. installing the necessary hardware including power supplies and wiring
+2. configuring the firmware
 ```mermaid
 graph LR
     subgraph hardware

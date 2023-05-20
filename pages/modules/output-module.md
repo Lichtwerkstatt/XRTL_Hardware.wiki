@@ -26,6 +26,15 @@ Manages the state and operation of an output pin and reports changes to the serv
 * `pulse` -- uint16, turn on output for the specified time in milliseconds. Turns off automatically afterwards.
 
 # Status
+```json
+"controlId":"heater",
+"status":
+{
+    "isOn":true,
+    "pwm":255
+}
+```
+
 * `isOn` -- boolean, true if the output is currently turned on. `pwm` still applies, if available.
 * `pwm` -- uint8, optional, only present for modules that do have PWM. Current power level of the module, only applied if `isOn` is true.
 

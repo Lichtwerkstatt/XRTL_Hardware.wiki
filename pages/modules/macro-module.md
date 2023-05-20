@@ -38,6 +38,15 @@ A command is one single, specific instruction to a module. The possible keys for
 **4.**<a id="note4" href="#note4ref">↑</a> while the module is waiting, it will listen for both internal _ready_ events or status events containing the field `"busy":false`. If one of these occur, it will resume normal operation. As a result the controlId that is waited for does not need to be located on the same hardware, but needs to emmit a status containing the busy field in case it is not (i.e. output, servo motor, stepper motor, macro).
 
 # Status
+```json
+"controlId":"experimentSelection",
+"status":
+{
+    "busy":false,
+    "state":"pinhole"
+}
+```
+
 * `busy` -- boolean, indicates that the module is currently in the process of activating a state when true
 * `xxxx` -- String, identifier of the current state
 

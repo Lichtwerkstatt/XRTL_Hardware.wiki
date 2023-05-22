@@ -49,14 +49,14 @@ graph LR
 <div align=center>
 
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/core.svg" height="30vh">  |  Name |                                    Description                                               |
-|:-------------------------------------------------------------------------------------------:|:-----:|:---------------------------------------------------------------------------------------------|
+|:--------------------------------------------------------------------------------------------:|:-----:|:---------------------------------------------------------------------------------------------|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" height="25vh"> |camera |stream camera images to the server                                                            |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/led.svg" height="30vh">    |infoLED|simple display device indicating information like connection status or active movement        |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/input.svg" height="25vh">  |input  |read and convert voltages, monitor and relay values                                           |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/macro.svg" height="25vh">  |macro  |group other modules by defining more complex states and executing several instructions at once|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/output.svg" height="25vh"> |output |switch a voltage to control actuators directly or by PWM                                      |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/servo.svg" height="25vh">  |servo  |manage position, speed and power state of a servo motor                                       |
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/socket.svg" height="30vh"> |socket |establish connection to the socket server, send and receive events                            |
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/socket.svg" height="30vh"> |socket |establish connection to the socket server, send and receive events                           |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/stepper.svg" height="25vh">|stepper|manage position, speed and power state of a stepper motor                                     |
 
 </div>
@@ -64,7 +64,7 @@ graph LR
 # Installing the Hardware
 
 # Firmware
-A short guide on how to set up an ESP32 with the firmware can be found [here](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/getting-started). Once the Firmware is installed, changes to the configuration can be made via the serial interface. This includes adding, deleting or changing the settings of modules.
+A short guide on how to set up an ESP32 with the firmware can be found in our [guide section](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/getting-started). Once the Firmware is installed, changes to the configuration can be made via the serial interface. This includes adding, deleting or changing the settings of modules.
 
 The firmware is organized in modules that can be dynamically added and removed from the ESP32 using the serial interface. The modules can communicate internally via an event structure and externally via socket.io, organized by a core module handling all interactions.
 Currently the following modules are available:

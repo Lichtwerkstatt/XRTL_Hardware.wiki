@@ -43,7 +43,8 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 * The board stops all operation and goes into setup mode
 <div align=center>
 
-![screenshot starting setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start.png)
+![screenshot starting setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start_arduino.png#gh-light-mode-only)
+![screenshot starting setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start.png#gh-dark-mode-only)
 
 </div>
 
@@ -52,35 +53,40 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 * Send the letter or number of the setting you wish to access over the serial monitor (line must terminate with \n)
 <div align=center>
 
-![screenshot stepper setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper.png)
+![screenshot stepper setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper_arduino.png#gh-light-mode-only)
+![screenshot stepper setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper.png#gh-dark-mode-only)
 
 </div>
 
 * For some modules like `input` and `macro` as well as for `internal events` additional settings are available
 <div align=center>
 
-![screenshot input setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor.png)
+![screenshot input setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor_arduino.png#gh-light-mode-only)
+![screenshot input setup](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor.png#gh-dark-mode-only)
 
 </div>
 
 * After finishing your changes return to the starting menu (where the modules get listed)
 <div align=center>
 
-![screenshot return to menu](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return.png)
+![screenshot return to menu](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_arduino.png#gh-light-mode-only)
+![screenshot return to menu](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return.png#gh-dark-mode-only)
 
 </div>
 
 * type and send `r` to restart the device
 <div align=center>
 
-![screenshot setup restart](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt.png)
+![screenshot setup restart](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt_arduino.png#gh-light-mode-only)
+![screenshot setup restart](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt.png#gh-dark-mode-only)
 
 </div>
 
 * The device restarts and starts sending numerous messages via the serial interface, detailing the function of the modules
 <div align=center>
 
-![screenshot setup success](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success.png)
+![screenshot setup success](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success_arduino.png#gh-light-mode-only)
+![screenshot setup success](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success.png#gh-dark-mode-only)
 
 </div>
 

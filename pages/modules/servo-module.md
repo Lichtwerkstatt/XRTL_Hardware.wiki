@@ -6,7 +6,7 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 |:-------:|:-----:|:------------------:|:----------|
 |   pin   |integer|         > 0        | number of the pin connected to the control input of the servo|
 |frequency|integer|         > 0        | frequency (in Hz) of the PWM signal for the servo -- defaults to 50 Hz|
-| minDuty |integer|         > 0        | minimum duty time (in µs) per PWM cycle|
+| minDuty |integer|         ≥ 0        | minimum duty time (in µs) per PWM cycle|
 | maxDuty |integer|         > 0        | maximum duty time (in µs) per PWM cycle|
 | minAngle|integer|         --         | minimum of the range used to control the servo<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 | maxAngle|integer|         --         | maximum of the range used to control the servo<a href="#note1"><sup>[1]</sup></a>|
@@ -15,7 +15,7 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 | infoLED | String|         --         | ID of an LED, module will attempt to send commands to the LED to indicate when changes have been made by a user<a href="#note3" id="note3ref"><sup>[3]</sup></a>|
 
 **1.**<a href="#note1ref" id="note1">↑</a> The value range (minAngle,maxAngle) can be chosen freely and adjusted to suit the purpose. For example a symmetric 90° range (-45,45) or a percent range (0,100) can be used.  
-**2.**<a href="#note2ref" id="note2">↑</a> Speed limit does **not** apply to first initialization, where the motor moves as fast as possible. Unit of measurement is that of the value range per second.  
+**2.**<a href="#note2ref" id="note2">↑</a> Speed limit does **not** apply to first initialization, where the motor moves as fast as possible. Unit of measurement is that of the value range per second. Value of 0 means as fast as possible.  
 **3.**<a href="#note3ref" id="note3">↑</a> Defaults to an empty String, in which case no attempts to operate the LED will be made.
 
 # Command Keys

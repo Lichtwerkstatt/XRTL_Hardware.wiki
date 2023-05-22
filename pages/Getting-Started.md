@@ -34,7 +34,10 @@ Many times USB communication with an ESP32 dev board out of the box is not possi
 
 </div>
 
-# Enter Settings Using Serial Interface
+# Edit Settings
+Once the Firmware is uploaded, changes can be made either using the [serial interface](#Enter Settings Using Serial Interface) (recommended) or flashing an additional [settings file](#Manually Crate and Upload Settings File).
+
+## Enter Settings Using Serial Interface
 * Open an Instance to the Serial Interface (for example using the Arduino IDE or platformIO)
 * Send the text `setup` over the serial interface (line must terminate with \n)
 * The board stops all operation and goes into setup mode
@@ -46,7 +49,7 @@ Many times USB communication with an ESP32 dev board out of the box is not possi
 * Follow the prompt to save the changes and restart the device
 * The device restarts and starts sending numerous messages via the serial interface, detailing the function of the modules
 
-# Manually Create and Upload Settings File
+## Manually Create and Upload Settings File
 * Download the latest release of [mklittlefs](https://github.com/earlephilhower/mklittlefs)
 * Unzip and transfer the `mklittlefs` executable to the location you want to create the settings file
 * Create a new folder "data" in the same location

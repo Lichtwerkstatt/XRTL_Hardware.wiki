@@ -6,6 +6,7 @@
 # Principle of Operation
 - Module Design
 - Protocol
+  - [Socket Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events)
   - Commands
   - Status
   - [Internal Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Internal-Events)

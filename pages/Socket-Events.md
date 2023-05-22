@@ -6,7 +6,7 @@ The communication of the individual modules with the socket server is entirely e
 * `auth` -- used exlusively by the server to acknowledge a successful negotiation and to signal that the exchanged token was accepted
 
 ## Command
-payload of the command event consists of two parts, the `controlId` and the actual `command`. The former is a string specifying the addressed module; modules will ignore any commands that do not match their preset controlId exactly. The command contains at least one key value pair that specifies the instructions to the module. The command keys available vary depending on the module and can be found on the individual module sites. Multiple different keys can be combined within the same event, but only the first instance of identical keys will be executed.
+payload of the command event consists of two functional parts, the `controlId` and one or more `key value pair`. The former is a string specifying the addressed module; modules will ignore any commands that do not match their preset controlId exactly<a href="#note1" id="note1ref"><sup>[1]</sup></a>. The key value pair carries one specific instruction to the module. The command keys available vary depending on the module and can be found on the individual module sites. Multiple different keys can be combined within the same event, but only the first instance of identical keys will be executed.
 ```json
 [
 "command",
@@ -17,6 +17,7 @@ payload of the command event consists of two parts, the `controlId` and the actu
 ]
 ```
 
+**1.**<a href="#note1ref" id="note1">↑</a> The only excemption is `*`: This wildcard is accepted by _any_ module. This should be used sparsely and only for very specific tasks that need to address all modules simultaneously.
 ## Status
 A module will send a status message whenever a relevant change occurs, when it (re-)connects to the server or when the status is requested from the server. The payload of the status event contains two entries, the `controlId` of the sending module and the current `status` of that module. Contents of the status vary depending on the module type and can be found on the individual sites of the module.
 ```json

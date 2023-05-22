@@ -1,4 +1,5 @@
-[Introduction](https://github.com/Lichtwerkstatt_Hardware/wiki/Home)
+## General
+- [Introduction](https://github.com/Lichtwerkstatt_Hardware/wiki/Home)
 
 ## Guides
 - Hardware

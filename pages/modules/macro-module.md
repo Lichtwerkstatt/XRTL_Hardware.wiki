@@ -5,19 +5,22 @@ Macros allow to script simple tasks like turning motors simultaneously or drive 
 Every state is a collection of commands, instructions to other (or even this) module. A state is identified and referred to by a string. Once activated, all commands are executed in the specified order, one per main loop cycle of the program.
 
 ### State Settings
-* `id` -- String, name of the state that is used both to call (command) and refer to (status) it
-* `commands` -- Command, up to 16 different commands, executed in the order they are entered
-* `infoLED` -- String, controlId of an LED to relay color information to
+|setting| type |range|description|
+|:-----:|:----:|:---:|:----------|
+|   id  |String|  -- |name of the state; used to both call the state in commands and refer to it in status|
+|infoLED|String|  -- |ID of an LED, module will instruct LED to display if changes are made to the module by a user|
 
 ## Commands
 A command is one single, specific instruction to a module. The possible keys for the modules can be found on the pages of the individual modules.
 
 ### Command Settings
-* `controlId` -- String, identifier of the module that should receive the command
-* `controlKey` -- String, key of the action the module is supposed to take
-* `controlVal` -- boolean, integer, float, String; value accompanying the key<a href="#note1" id="note1ref"><sup>[1]</sup></a>
+|  setting |  type |range|description|
+|:--------:|:-----:|:---:|:----------|
+| controlId| String|  -- | ID of the module to receive the command|
+|controlKey| String|  -- | key tha identifies the command action  |
+|controlVal|boolean<br />integer<br />float<br />String| -- | value assigned to the key<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 
-**1.**<a id="note1" href="#note1ref">↑</a> may vary depending on the key. See the specific key of the module to find the permitted types.
+**1.**<a id="note1" href="#note1ref">↑</a> may vary depending on the key. See the specific key of the addressed module to find the permitted types.
 # Settings
 * `controlKey` -- String, key that will be used instead of `xxxx` in the command and status structures to represent states<a href="#note2" id="note2ref"><sup>[2]</sup></a>
 * `initState` -- String, specifies the state that the module will be initialized with<a href="#note3" id="note3ref"><sup>[3]</sup></a>

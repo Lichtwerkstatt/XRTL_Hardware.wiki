@@ -4,13 +4,13 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 # Settings
 |     setting    |  type |range|description|
 |:--------------:|:-----:|:---:|:----------|
-|   averageTime  |integer| > 0 |average interval (in ms) that the voltage will be averaged for|
-|   updateTime   |integer| > 0 |interval (in ms) between datapoints when streaming (converted) values to the server|
-|      pin       |integer| > 0 |number of the pin the voltage is supposed to be measured on<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
+|   averageTime  |integer| ≥ 0 |average interval (in ms) that the voltage will be averaged for|
+|   updateTime   |integer| ≥ 0 |interval (in ms) between datapoints when streaming (converted) values to the server|
+|      pin       |integer| > 0 |number of the pin the voltage is applied to<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 |  rangeChecking |boolean|  -- |module will check for boundary violations of the converted value if _true_|
-|deadMicroSeconds|integer| > 0 |time in microseconds tha a range check will **not** accur for after a boundary violation was detected|
-|     loBound    |integer| > 0 |lower boundary of the value range, lower values will trigger a boundary violation<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
-|     hiBound    |integer| > 0 |higher boundary of the value range, higher values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a>|
+|deadMicroSeconds|integer| ≥ 0 |time in microseconds tha a range check will **not** accur for after a boundary violation was detected|
+|     loBound    |integer|  -- |lower boundary of the value range, lower values will trigger a boundary violation<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
+|     hiBound    |integer|  -- |higher boundary of the value range, higher values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a>|
 |    isBinary    |boolean|  -- |if true a boundary violation will only be detected if the previous violation was of the opposite type|
 
 **1.**<a href="#note1ref" id="note1">↑</a> not available for all pins: ADC2 is cannot be used when WiFi is active. Check for the specific pinout of the board in use.  
@@ -21,8 +21,8 @@ Uses a specified input pin to continually aquire, convert and check the voltage 
 |    key    |  type |range|description|
 |:---------:|:-----:|:---:|:----------|
 | getStatus |boolean| --  | send the current status if _true_|
-|averageTime|integer| > 0 | set the averaging time to the specified value (in ms)|
-| updateTime|integer| > 0 | set the update interval to the specified value (in ms)|
+|averageTime|integer| ≥ 0 | set the averaging time to the specified value (in ms)|
+| updateTime|integer| ≥ 0 | set the update interval to the specified value (in ms)|
 |   stream  |boolean|  -- | start streaming value to the server if _true_ or stop when _false_|
 
 # Status

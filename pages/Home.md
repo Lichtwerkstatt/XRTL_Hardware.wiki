@@ -48,7 +48,7 @@ graph LR
 # Modules
 <div align=center>
 
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/core.svg" height="30vh">  |  Name |                                    Description                                               |
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/core.svg" width="30vw">  |  Name |                                    Description                                               |
 |:-------------------------------------------------------------------------------------------:|:-----:|:---------------------------------------------------------------------------------------------|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" height="25vh"> |camera |stream camera images to the server                                                            |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/led.svg" height="30vh">    |infoLED|simple display device indicating information like connection status or active movement        |

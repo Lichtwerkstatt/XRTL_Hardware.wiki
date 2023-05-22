@@ -6,7 +6,7 @@ Manages the state and operation of an output pin and reports changes to the serv
 |:-------:|:-----:|:-----:|:----------|
 |   pin   |integer|  > 0  | number of the pin to apply the output voltage to ADD NOTE: not all available|
 |   pwm   |boolean|   --  | if _false_ the output will be binary (relay), if _true_ the output power can be adjusted using an 8 bit unsigned integer (0 to 255)|
-| channel |integer|  > 0  | PWM channel of the ESP32 to use|
+| channel |integer|  ≥ 0  | PWM channel of the ESP32 to use|
 |frequency|integer|  > 0  | frequency (in Hz) to use for the PWM|
 | infoLED | String|   --  | controlId of a LED, module will instruct LED to indicate if changes were made by a user|
 

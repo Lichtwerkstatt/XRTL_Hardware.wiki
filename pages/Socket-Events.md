@@ -7,6 +7,8 @@ The communication of the individual modules with the socket server is entirely e
 
 ## Command
 payload of the command event consists of two functional parts, the `controlId` and one or more `key value pair`. The former is a string specifying the addressed module; modules will ignore any commands that do not match their preset controlId exactly<a href="#note1" id="note1ref"><sup>[1]</sup></a>. The key value pair carries one specific instruction to the module. The command keys available vary depending on the module and can be found on the individual module sites. Multiple different keys can be combined within the same event, but only the first instance of identical keys will be executed.
+
+This form of communication does not fully rely on the socket server. If a module or internal event issues a command, it is first checked of the target `controlId` can be found on the same `ESP32`. Only if this check fails the command is send to the socket server which distributes it to every available module.
 ```json
 [
 "command",

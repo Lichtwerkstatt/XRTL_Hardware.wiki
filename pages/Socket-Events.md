@@ -55,8 +55,8 @@ In case a module encounters a command, value or situation outside its defined pa
 |  1  |field is null         |A field in the JSON formatted message was mandatory (e.g. `controlId` in a `command`) but could not be found                               |
 |  2  |wrong type            |A key value pair was found, but the value had an unexpected type for the key (e.g. a string instead of a float) and could not be converted |
 |  3  |out of bounds         |The command was received and accepted, but led to a target state outside of the defined parameter range. It was constrained to an acceptable value|
-|  4  |unknown key           |An unexpected key was encountered and ignored _deprecated_|
-|  5  |disconnected          |An action was requested that the current connection state does not allow for _only internal use_|
+|  4  |unknown key           |An unexpected key was encountered and ignored. _deprecated_|
+|  5  |disconnected          |An action was requested that the current connection state does not allow for. _internal use only_|
 |  6  |busy                  |The module is currently carrying out a task and only accepts certain commands like `stop` (the received command was rejected)|
 
 ```json

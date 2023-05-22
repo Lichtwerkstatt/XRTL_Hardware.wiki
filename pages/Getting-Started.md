@@ -35,7 +35,7 @@ Many times USB communication with an ESP32 dev board out of the box is not possi
 </div>
 
 # Edit Settings
-Once the Firmware is uploaded, changes can be made either using the [serial interface](#Enter Settings Using Serial Interface) (recommended) or flashing an additional [settings file](#Manually Crate and Upload Settings File).
+Once the Firmware is uploaded, changes can be made either using the [serial interface](#enter-settings-using-serial-interface) (recommended) or flashing an additional [settings file](#manually-create-and-upload-settings-file).
 
 ## Enter Settings Using Serial Interface
 * Open an Instance to the Serial Interface (for example using the Arduino IDE or platformIO)

@@ -7,8 +7,6 @@
 - Module Design
 - Protocol
   - [Socket Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events)
-  - Commands
-  - Status
   - [Internal Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Internal-Events)
 
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/core.svg" height="20vh"/>   |[**Modules**](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Modules)|

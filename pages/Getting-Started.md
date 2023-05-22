@@ -41,10 +41,10 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 * Open an Instance to the Serial Interface (for example using the Arduino IDE or platformIO)
 * Send the text `setup` over the serial interface (line must terminate with \n)
 * The board stops all operation and goes into setup mode
-<p align=center><picture align=center>
+<p align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start.png">
-<img alt="screenshot starting setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start.png">
+<img alt="screenshot starting setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start_arduino.png">
 
 </p></picture>
 
@@ -54,12 +54,12 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 <p align=center><picture align=center>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper.png">
-<img alt="screenshot stepper setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper.png">
+<img alt="screenshot stepper setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper_arduino.png">
 
 </p></picture>
 
 * For some modules like `input` and `macro` as well as for `internal events` additional settings are available
-<p align=center><picture align=center>
+<p align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor.png">
 <img alt="screenshot input setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor_arduino.png">
@@ -67,14 +67,14 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 </p></picture>
 
 * After finishing your changes return to the starting menu (where the modules get listed)
-<p align=center><picture align=center>
+<p align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return.png">
 <img alt="screenshot return to menu" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_arduino.png">
 </p></picture>
 
 * type and send `r` to restart the device
-<p align=center><picture align=center>
+<p align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt.png">
 <img alt="screenshot setup restart" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt_arduino.png">
@@ -82,7 +82,7 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 </p></picture>
 
 * The device restarts and starts sending numerous messages via the serial interface, detailing the function of the modules
-<p align=center><picture align=center>
+<p align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success.png">
 <img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success_arduino.png">

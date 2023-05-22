@@ -10,7 +10,7 @@
   - Status
   - [Internal Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Internal-Events)
 
-|                                                                                               |[Modules](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Modules)|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/core.svg" height="15vh"/>   |[Modules](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Modules)|
 |:---------------------------------------------------------------------------------------------:|:------|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" height="15vh"/> |[camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/led.svg" height="20vh"/>    |[infoLED](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/infoLED-module)|

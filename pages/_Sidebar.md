@@ -1,9 +1,9 @@
 ## General
-- [Introduction](https://github.com/Lichtwerkstatt_Hardware/wiki/Home)
+- [Introduction](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Home)
 
 ## Guides
 - Hardware
-- [Firmware](https://github.com/Lichtwerkstatt_Hardware/wiki/Getting-Started)
+- [Firmware](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Getting-Started)
 - Automation
 
 ## Principle of Operation

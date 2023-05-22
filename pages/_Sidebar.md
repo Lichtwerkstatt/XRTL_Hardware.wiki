@@ -3,7 +3,7 @@
 
 ## Guides
 - Hardware
-- [Firmware](https://github.com/Lichtwerkstatt_Hardware/wiki/getting-started)
+- [Firmware](https://github.com/Lichtwerkstatt_Hardware/wiki/Getting-Started)
 - Automation
 
 ## Principle of Operation

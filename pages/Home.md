@@ -20,31 +20,7 @@ We chose espressifs `ESP32` family to act as the bridge between the physical and
 Setting up a specific component poses two particular challenges: 
 1. installing the necessary hardware including power supplies and wiring
 2. configuring the firmware
-```mermaid
-graph LR
-    subgraph hardware
-    direction TB
-        voltage((voltage))
-        relay((relay))
-    end 
 
-    subgraph ESP32
-    direction TB
-        module1(input module)
-        module2(output module)
-
-        module1 <--> |internal events| module2
-    end
-
-    module1 .-> |reads| voltage
-    module2 .-> |controls| relay
-
-    subgraph serverGraph [server]
-        server[socket.io]
-    end
-
-    module1 & module2 <-- command/status --> server
-```
 # Modules
 <div align=center>
 

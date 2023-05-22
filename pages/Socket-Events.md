@@ -57,7 +57,7 @@ In case a module encounters a command, value or situation outside its defined pa
 |  3  |out of bounds         |The command was received and accepted, but led to a target state outside of the defined parameter range. It was constrained to an acceptable value|
 |  4  |unknown key           |An unexpected key was encountered and ignored _deprecated_|
 |  5  |disconnected          |An action was requested that the current connection state does not allow for _only internal use_|
-|  6  |is busy               |The module is currently carrying out a task and only accepts certain commands like `stop` (the received command wasn't accepted)|
+|  6  |busy                  |The module is currently carrying out a task and only accepts certain commands like `stop` (the received command wasn't accepted)|
 
 ```json
 [

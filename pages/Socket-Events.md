@@ -5,7 +5,7 @@ The communication of the individual modules with the socket server is entirely e
 * <a href="#Error">`error`</a> -- reports if something (and whenever possible details what) went wrong
 
 Additionally there are other event types for internal use, currently only one involving the function of the hardware:
-* `auth` -- used exlusively by the server to acknowledge a successful negotiation and to signal that the exchanged token was accepted
+* `Auth` -- used exlusively by the server to acknowledge a successful negotiation and to signal that the exchanged token was accepted
 
 ## Command
 payload of the command event consists of two functional parts, the `controlId` and one or more `key value pair`. The former is a string specifying the addressed module; modules will ignore any commands that do not match their preset controlId exactly<a href="#note1" id="note1ref"><sup>[1]</sup></a>. The key value pair carries one specific instruction to the module. The command keys available vary depending on the module and can be found on the individual module sites. Multiple different keys can be combined within the same event, but only the first instance of identical keys will be executed.

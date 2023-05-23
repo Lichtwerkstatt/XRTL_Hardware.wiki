@@ -17,16 +17,12 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 **2.**<a id="note2" href="#note2ref"><b>↑</b></a> Defaults to an empty String, in which case no attempts to operate the LED will be made.  
 **3.**<a id ="note3" href="#note3ref">↑</a> For a 28BYJ-48 stepper one of the following two pin configurations are recommended:
 
-<div align="center">
-
 | pin#| 1<sup>st</sup> | 2<sup>nd</sup> |
 |:---:|      :---:     |      :---:     |
 |  1  |       19       |        4       |
 |  2  |       22       |       17       |
 |  3  |       21       |       16       |
 |  4  |       23       |       18       |
-
-</div>
 
 # Command Keys
 |    key   |  type |range|description|

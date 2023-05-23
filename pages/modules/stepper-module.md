@@ -13,9 +13,10 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 | infoLED| String|  -- | controlId of a led module. Module will instruct led to indicate if a user made changes<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
 | pin[4] |integer| > 0 | output pins used to control the stepper motor <a href="#note3" id="note3ref"><sup>[3]</sup></a>|
 
-**1.**<a id="note1" href="#note1ref">↑</a> The only excemption to this is the initialization of the motor, where the limits are ignored. This can be used to drive the motor against a physical barrier for a quick and dirty "calibration"  
-**2.**<a id="note2" href="#note2ref"><b>↑</b></a> Defaults to an empty String, in which case no attempts to operate the LED will be made.  
-**3.**<a id ="note3" href="#note3ref">↑</a> For a 28BYJ-48 stepper one of the following two pin configurations are recommended:
+1. <a id="note1" href="#note1ref">↑</a>The only excemption to this is the initialization of the motor, where the limits are ignored. This can be used to drive the motor against a physical barrier for a quick and dirty "calibration"  
+2. <a id="note2" href="#note2ref"><b>↑</b></a>Defaults to an empty String, in which case no attempts to operate the LED will be made.  
+3. <a id ="note3" href="#note3ref">↑</a>For a 28BYJ-48 stepper one of the following two pin configurations are recommended:
+<div align=center>
 
 | pin#| 1<sup>st</sup> | 2<sup>nd</sup> |
 |:---:|      :---:     |      :---:     |
@@ -23,6 +24,8 @@ Manages, drives and tracks the position of a 4 phase stepper motor.
 |  2  |       22       |       17       |
 |  3  |       21       |       16       |
 |  4  |       23       |       18       |
+
+</div>
 
 # Command Keys
 |    key   |  type |range|description|

@@ -6,24 +6,22 @@ Manages the state and operation of an output pin and reports changes to the serv
 |:-------:|:-----:|:-----:|:----------|
 |   pin   |integer|  > 0  | number of the pin to apply the output voltage to ADD NOTE: not all available|
 |   pwm   |boolean|   --  | if _false_ the output will be binary (relay), if _true_ the output power can be adjusted using an 8 bit unsigned integer (0 to 255)|
-| channel |integer|  ≥ 0  | PWM channel of the ESP32 to use|
-|frequency|integer|  > 0  | frequency (in Hz) to use for the PWM|
-| infoLED | String|   --  | controlId of a LED, module will instruct LED to indicate if changes were made by a user|
+| channel |integer|  ≥ 0  | PWM channel<a href="#note1" id="note1ref"><sup>[1]</sup></a> of the ESP32 to use|
+|frequency|integer|  > 0  | frequency (in Hz)<a href="#note2" id="note2ref"><sup>[2]</sup></a> to use for the PWM|
+| infoLED | String|   --  | controlId of a LED, module will instruct LED to indicate if changes were made by a user<a href="#note3" id="note3ref"><sup>[3]</sup></a>|
 
-* `pin` -- pin number that the output will be controlled by
-* `pwm` -- boolean, if false the output will be binary (relay), if true power output can be adjustet on an 8 bit scale (0 to 255)
-* `channel` -- unsigned integer, PWM channel of the ESP32 if pwm is used<a href="#note1" id="note1ref"><sup>[1]</sup></a>
-* `frequency` -- unsigned integer, PWM frequency in Hz used for power control if pwm is used<a href="#note2" id="note2ref"><sup>[2]</sup></a>
-* `infoLED` -- String, ID of a specific led module that will then indicate if a user made changes<a href="#note3" id="note3ref"><sup>[3]</sup></a>
-
-**1.**<a href="#note1ref" id="note1">↑</a> PWM channel 0 and 1 must not be used if a camera module is present, otherwhise the camera will not function properly.  
-**2.**<a href="#note2ref" id="note2">↑</a> Only 1000, 5000, 8000 and 10000 Hz are permitted values. Make sure your output can follow the specified frequency.  
-**3.**<a href="#note3ref" id="note3">↑</a> Defaults to an empty String, in which case no attempts to operate the LED will be made.
+1. <a href="#note1ref" id="note1">↑</a>PWM channel 0 and 1 must not be used if a camera module is present, otherwhise the camera will not function properly.  
+2. <a href="#note2ref" id="note2">↑</a>Might not work with all frequencies and is highly dependend on a fast switching output (hardware). Make sure your output can follow the specified frequency.  
+3. <a href="#note3ref" id="note3">↑</a>Defaults to an empty String, in which case no attempts to operate the LED will be made.
 
 # Command Keys
-* `pwm` -- uint8, adjust powerlevel to the specified value. Output will only be switched on if switch is specified
-* `switch` -- boolean, switch output on (true) or off (false). If PWM is active and set to 0, there still will be no active current.
-* `pulse` -- uint16, turn on output for the specified time in milliseconds. Turns off automatically afterwards.
+|key|type|range|description|
+|:----:|:-----:|:---:|:----------|
+|pwm   |integer|(0, 255)  |adjust power level to the specified value<a href="#note4" id="note4ref"><sup>[4]</sup></a>|
+|switch|boolean|    --    |switch output on if _true_ and off if _false_<a href="#note4"><sup>[4]</sup></a>|
+|pulse |integer|(0, 65535)|turn on output for the specified time (in ms) -- turns off automatically after the time expired|
+
+4. <a href="note4ref" id="note4">↑</a>if the output is specified for `pwm`, `switch` still takes effect: if a non-zero _pwm_ is set but the output is _switched off_, there will still be no live voltage on the output. Likewise, if the output is _switched on_ and a pwm of 0 is set, no live voltage will be applied to the output. 
 
 # Status
 ```json

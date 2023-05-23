@@ -4,7 +4,7 @@ The communication of the individual modules with the socket server is entirely e
 * <a href="#Binary">`binary`</a> -- used to stream binary input data to the server (e.g. images or voltage values)
 * <a href="#Error">`error`</a> -- reports if something (and whenever possible details what) went wrong
 
-Additionally there are other event types for internal use, currently only one involving the function of the hardware:
+Additionally there are other event types for internal use, currently only one concerning the function of the hardware:
 * `Auth` -- used exlusively by the server to acknowledge a successful negotiation and to signal that the exchanged token was accepted
 
 ## Command

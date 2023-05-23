@@ -5,8 +5,6 @@ Only available with ESP32-cam board with OV2640 camera. Manages the camera setti
 No permanent settings, camera settings can be adjusted during operation.
 
 # Command Keys
-<div align="center">
-
 |    key    | type  |range|description|
 |:---------:|:-----:|:---:|:-------------------|
 | getStatus |boolean|   --    |send current status if _true_|
@@ -19,14 +17,9 @@ No permanent settings, camera settings can be adjusted during operation.
 |virtualTilt|integer|   --    |increase virtual tilt stage if > 0 and decrease if < 0|
 |virtualZoom|integer|   --    |increase virtual zoom stage if > 0 and decrease if < 0|
 |frame rate | float | (0, 30) |set the frame rate to the specified number of frames per second|
-| frameSize |integer| (5, 13) |set the frame size to the specified value| 
-
-</div>
+| frameSize |integer| (5, 13) |set the frame size to the specified value|
 
 details of the available options for the frame size -- note that 7 and 11 are not permitted and will throw an error
-
-<div align="center">
-
 |  value  |  name   |frame size |
 |:-------:|:-------:|:---------:|
 |   5     |   QVGA  |320 x 140  |
@@ -36,8 +29,6 @@ details of the available options for the frame size -- note that 7 and 11 are no
 |  10     |   XGA   |1024 x 768 |
 |  12     |   SXGA  |1280 x 1024|
 |  13     |   UXGA  |1600 x 1200|
-
-</div>
 
 # Status
 ```json

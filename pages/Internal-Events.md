@@ -28,8 +28,8 @@ Internal events do not get forwarded to the socket server and are therefore only
 
 </div>
 
-**1.**<a id="note1" href="#note1ref">↑</a> modules can signal `busy` on timed actions or while moving to indicate they are not ready to receive the next command. Followed by `ready` once the modul is available again.  
-**2.**<a id="note2" href="#note2ref">↑</a> used by the module manager to sync the debug state accross all modules
+1. <a id="note1" href="#note1ref">↑</a>modules can signal `busy` on timed actions or while moving to indicate they are not ready to receive the next command. Followed by `ready` once the modul is available again.  
+2. <a id="note2" href="#note2ref">↑</a>used by the module manager to sync the debug state accross all modules
 
 # Custom Event Hooks
 In order to automate tasks on certain conditions, every `ESP32` can hold up to 16 custom event hooks that each hold a single [command](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events#Command). In order for a command to be activated, 2 conditions that constitute the event hook must be met:

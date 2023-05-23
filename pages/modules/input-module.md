@@ -13,8 +13,8 @@ Uses a specified input pin to continually aquire, convert and monitor the voltag
 |     hiBound    |integer|  -- |higher boundary of the value range, higher values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a>|
 |    isBinary    |boolean|  -- |if true a boundary violation will only be detected if the previous violation was of the opposite type|
 
-**1.**<a href="#note1ref" id="note1">↑</a> not available for all pins: ADC2 is cannot be used when WiFi is active. Check for the specific pinout of the board in use.  
-**2.**<a href="#note2ref" id="note2">↑</a> boundary violations will not occur if `rangeChecking` is _false_ or if a violation already occured within the time frame of `deadMicroSeconds`. Additionally, if `isBinary` is _true_, a violation will not occur if the same boundary was violated last (i.e. a high boundary will only be recognized if the last violation was a low boundary and vice versa) -- it will effectively turn the input into a binary.
+1. <a href="#note1ref" id="note1">↑</a>not available for all pins: ADC2 is cannot be used when WiFi is active. Check for the specific pinout of the board in use.  
+2. <a href="#note2ref" id="note2">↑</a>boundary violations will not occur if `rangeChecking` is _false_ or if a violation already occured within the time frame of `deadMicroSeconds`. Additionally, if `isBinary` is _true_, a violation will not occur if the same boundary was violated last (i.e. a high boundary will only be recognized if the last violation was a low boundary and vice versa) -- it will effectively turn the input into a binary.
 
 # Command Keys
 

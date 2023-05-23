@@ -10,7 +10,7 @@ The WiFi module handles the connection of the ESP32 to the WiFi network, making 
 | username | String|  -- | username used for the login of the network<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 | anonymous| String|  -- | anonymous identity used within the network<a href="#note1"><sup>[1]</sup></a>|
 
-**1.**<a href="#note1ref" id="note1">↑</a> only available if `enterprise` is _true_
+1. <a href="#note1ref" id="note1">↑</a>only available if `enterprise` is _true_
 
 # Command Keys
 This module is passive and does not accept commands, only reacts to internal events.

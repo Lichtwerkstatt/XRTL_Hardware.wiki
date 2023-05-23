@@ -12,7 +12,7 @@
   - [Socket Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events)
   - [Internal Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Internal-Events)
 
-## 
+## Modules
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/core.svg" height="20vh"/>   |Software|Hardware|
 |:---------------------------------------------------------------------------------------------:|:-------|:-------|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" height="15vh"/> |[camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)|camera|

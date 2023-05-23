@@ -19,7 +19,7 @@ Each key value pair in the highest hierarchy of the JSON file represents one mod
 </div>
 
 All other settings are stored within the same hierarchy, although the number and names of the setting parameters vary based on the module type. If a necessary parameter can not be found within the file, it will be initialized with a default parameter.
-A valid settings file thus might look like this:
+A settings file thus might look like this:
 ```json
 {
     "wifi":
@@ -75,7 +75,7 @@ Since the input module might contain type conversions that may be added dynamica
 }
 ```
 # Macro Module
-Another module type that can be appended dynamically is the macro module. States are are stored under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another command, which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse that can switch an infoLED between continous cycle and pulse.
+Another module type that can be appended dynamically is the macro module. States are are stored under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another command, which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse_ that can switch an infoLED between continous cycle and pulse.
 ```json
 {
     "type": 8,

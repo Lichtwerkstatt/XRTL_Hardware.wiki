@@ -2,12 +2,17 @@
 Aims to establish and maintain a connection to a specified socket.io server, tries to recover if a connection attempt is unsuccessful. Handles further steps needed for the socket.io connection, including time synchronization and creation of JWT tokens.
 
 # Settings
-* `ip` -- IP the module will try to connect to (example: "192.168.0.1")
-* `port` -- port of the socket.io server
-* `url` -- url containing further parameters for the socket connection (example: "/socket.io/?EIO=4")
-* `key` -- shared secret used for creation of a JWT token to connect to server
-* `component` -- unique componentId identifying the hardware
-* `useSSL` -- set to true if server uses SSL connection
+| setting |  type |range|description|
+|:-------:|:-----:|:---:|:----------|
+|    ip   | String|  -- | IP address of the socket.io server the module will try to connect to|
+|   port  |integer| > 0 | port of the socket.io server|
+|   url   | String|  -- | URL to establish the socket connection, may contain further parameters. Default: "/socket.io/EIO=4"|
+|   key   | String|  -- | shared secret between the socket server and the client, used to authentify connection|
+|component| String|  -- | ID to identify the hardware, will be used as hostname for the WiFi|
+|  useSSL |boolean|  -- | will try to establish an SSL connection if _true_, no encryption if _false_|
+
+# Command Keys
+This module is passive and does not accept commands, only reacts to internal events.
 
 # Status
 This module provides no status information.

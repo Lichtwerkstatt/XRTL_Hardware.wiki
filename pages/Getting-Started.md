@@ -34,19 +34,62 @@ Many times USB communication with an ESP32 dev board out of the box is not possi
 
 </div>
 
-# Enter Settings Using Serial Interface
+# Edit Settings
+Once the Firmware is uploaded, changes can be made either using the [serial interface](#enter-settings-using-serial-interface) (recommended) or flashing an additional [settings file](#manually-create-and-upload-settings-file).
+
+## Enter Settings Using Serial Interface
 * Open an Instance to the Serial Interface (for example using the Arduino IDE or platformIO)
 * Send the text `setup` over the serial interface (line must terminate with \n)
 * The board stops all operation and goes into setup mode
-* Follow the instructions to add, delete, swap or edit modules
-  * Each action comes with a set of available options that are always printed on the serial monitor
-  * Send the letter or number of the setting you wish to access over the serial monitor (line must terminate with \n)
-  * For some modules like `input` and `macro` as well as for `internal events` additional settings are available
-  * After finishing your changes return to the starting menu
-* Follow the prompt to save the changes and restart the device
-* The device restarts and starts sending numerous messages via the serial interface, detailing the function of the modules
+<p align=center><picture>
 
-# Manually Create and Upload Settings File
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start.png">
+<img alt="screenshot starting setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start_arduino.png">
+
+</p></picture>
+
+* Follow the instructions to add, delete, swap or edit modules
+* Each action comes with a set of available options that are always printed on the serial monitor
+* Send the letter or number of the setting you wish to access over the serial monitor (line must terminate with \n)
+<p align=center><picture align=center>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper.png">
+<img alt="screenshot stepper setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper_arduino.png">
+
+</p></picture>
+
+* For some modules like `input` and `macro` as well as for `internal events` additional settings are available
+<p align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor.png">
+<img alt="screenshot input setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor_arduino.png">
+
+</p></picture>
+
+* After finishing your changes return to the starting menu (where the modules get listed)
+<p align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return.png">
+<img alt="screenshot return to menu" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_arduino.png">
+</p></picture>
+
+* type and send `r` to restart the device
+<p align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt.png">
+<img alt="screenshot setup restart" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt_arduino.png">
+
+</p></picture>
+
+* The device restarts and starts sending numerous messages via the serial interface, detailing the function of the modules
+<p align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success.png">
+<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success_arduino.png">
+
+</p></picture>
+
+## Manually Create and Upload Settings File
 * Download the latest release of [mklittlefs](https://github.com/earlephilhower/mklittlefs)
 * Unzip and transfer the `mklittlefs` executable to the location you want to create the settings file
 * Create a new folder "data" in the same location

@@ -2,15 +2,19 @@
 Based on a Neopixel LED or LED chain a basic feedback element is created, making simple information like connection status or motor states accessible to users by color and sequence of the LEDs.
 
 # Settings
-* `pin` -- integer, pin number that the LED is connected to
-* `pixel` -- integer, number of pixels on the chain
+|setting|  type |range|               description               |
+|:-----:|:-----:|:---:|:----------------------------------------|
+|  pin  |integer| > 0 |number of the pin the LED is connected to|
+| pixel |integer| > 0 |number of pixels the LED chain holds     |
 
 # Command Keys
-* `hold` -- boolean, keep the LEDs on after a timed pattern has expired, turning off hold after expiration will instantly turn off all LEDs
-* `color` -- String, specify the color to be displayed<a href="#note1" id="note1ref"><sup>[1]</sup></a>
-* `const` -- integer, all LEDs light up for the specified time (in ms)
-* `pulse` -- integer, all LEDs will be pulsing in intensity for specified time (in ms)
-* `cycle` -- integer, turn on the LEDs successively, all LEDs will be on after the specified time (in ms)
+| key |  type |range|description|
+|:---:|:------|:---:|:----------|
+| hold|boolean| --  |keep the LEDs on after a timed pattern has expired if set to _true_; _false_ will instantly turn off all LEDs|
+|color| String| --  |specify the color to be displayed<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
+|const|integer| ≥ 0 |turn on all LEDs for the specified time (in ms)|
+|pulse|integer| ≥ 0 |all LEDs pulse in intensity for the specified time (in ms)|
+|cycle|integer| ≥ 0 |successively turn on all LEDs; all LEDs are on after the specified time (in ms)|
 
 **1.**<a id="note1" href="#note1ref">↑</a> formated as HTML color string (e.g. `#FF00FF` represents magenta). Colors are converted to [HSV color space](https://en.wikipedia.org/wiki/HSL_and_HSV). Note that the value (brightness) is discarded and replaced with a default to obtain a uniform look and avoid overly bright LEDs
 

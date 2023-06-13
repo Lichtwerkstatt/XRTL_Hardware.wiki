@@ -123,7 +123,7 @@ Another module type that can be appended dynamically is the macro module. States
 }
 ```
 # Event Hooks
-Command hooks reacting on internal events also can be added dynamically and are stored under the reserved key `internal`, which holds a JSON array. Each element of the array represents one custom event hook including the `type` of the internal event, the controlId of the module the event is `listen`ing for and the `command` that gets send in case the event occurs. In the following example two custom event hooks get defined which listen for high and low input events of a module and tell the module to send a status to the server if they occur, effectively mirroring the input state to the server. 
+Command hooks reacting on internal events also can be added dynamically and are stored under the reserved key `internal`, which holds a JSON array. Each element of the array represents one custom event hook including the `type` of the internal event, the controlId of the module the event is `listen`ing for and the `command` that gets send in case the event occurs. In the following example two custom event hooks get defined which listen for high and low input events of a module. They tell the module to send a status to the server if this occurs, effectively mirroring the input state to the server. 
 ```json
 ...,
 "internal":

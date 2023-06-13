@@ -1,6 +1,6 @@
 Internal Events are used to propagate state changes of a module to other modules on the same hardware. Every event includes the following 2 pieces of information:
 1. `eventId` -- integer, identifies category of the condition that occured
-2. `sourceId` -- String, ID of the module issueing the event
+2. `sourceId` -- String, ID of the module issueing the event.
 Internal events do not get forwarded to the socket server and are therefore only available to modules that share the same ESP32. However, Custom event Hooks can be created to execute commands when events occur.
 
 # Event IDs

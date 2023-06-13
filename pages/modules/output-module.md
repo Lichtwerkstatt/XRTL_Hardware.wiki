@@ -19,9 +19,11 @@ Manages the state and operation of an output pin and reports changes to the serv
 |:----:|:-----:|:---:|:----------|
 |pwm   |integer|(0, 255)  |adjust power level to the specified value<a href="#note4" id="note4ref"><sup>[4]</sup></a>|
 |switch|boolean|    --    |switch output on if _true_ and off if _false_<a href="#note4"><sup>[4]</sup></a>|
-|pulse |integer|(0, 65535)|turn on output for the specified time (in ms) -- turns off automatically after the time expired|
+|pulse |integer|(0, 65535)|turn on output for the specified time (in ms) -- turns off automatically after the time expired|^
+|identify|integer|   > 0 |highlight the hardware by its LED<a href="#note5" id="note5ref"><sup>[5]</sup></a> for the specified time (in ms)|
 
-4. <a href="note4ref" id="note4">↑</a>if the output is specified for `pwm`, `switch` still takes effect: if a _non-zero pwm_ is set but the output is _switched off_, still no voltage is applied to the output. Likewise, if the output is _switched on_ and a _pwm of 0_ is set, no live voltage will be applied to the output. 
+4. <a href="#note4ref" id="note4">↑</a>if the output is specified for `pwm`, `switch` still takes effect: if a _non-zero pwm_ is set but the output is _switched off_, still no voltage is applied to the output. Likewise, if the output is _switched on_ and a _pwm of 0_ is set, no live voltage will be applied to the output.
+5. <a href="#note5ref" id="note5">↑</a> `infoLED` must be assigned, otherwise no LED will light up
 
 # Status
 ```json

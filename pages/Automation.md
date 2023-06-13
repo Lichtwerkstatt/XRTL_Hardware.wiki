@@ -38,6 +38,17 @@ Now that all necessary information are gathered and we can define a macro module
 
 Note that after each movement command the macro module instructs itself to wait for the completion of the last command, i.e. it will wait for the last controlId to give a `ready` signal either by internal events or by emitting a status (the servos do _not_ need to be located on the same hardware). This effectively avoids moving both servos simultaneously. It also means the macro module will only report back to the server with its final state once all motors finished moving.
 
+To activate one of the 4 states it suffices to send a single command to the module:
+```json
+[
+    "command",
+    {
+        "controlId":"lightSource",
+        "state":"red led"
+    }
+]
+```
+
 # Event Usage
 Whenever an action like actuator movements or even just status updates are required on a specific condition like connection or input state of the ESP32, events should be used.
 Here, we will use a simple button to demonstrate the principle:
@@ -54,7 +65,7 @@ First, `input` needs to be configured with suitable thresholds. The lower voltag
 |deadMicroSeconds|10000 |10 ms, avoiding noise                                    |
 |loBound         |500   |0.5 V, fictitious                                        |
 |hiBound         |1500  |1.5 V, fictitious                                        |
-|isBinary        |_true_|only trigger if changes from one to the other bound occur|
+|isBinary        |_true_|set threshold policy to binary                           |
 
 With these settings, the module will only issue an internal event if the voltage changes from `low` to `high` or vice versa, suitable events we can now react on. We define 2 event hooks, one for each state of the the button:
 |listeningId|event type|controlId|control key|control value|
@@ -62,7 +73,23 @@ With these settings, the module will only issue an internal event if the voltage
 |input      |10        |input    |getStatus  |true         |
 |input      |11        |input    |getStatus  |true         |
 
-Now the input module will be instructed to report its status to the server whenever the state changes -- effectively mirroring the button state to the server.
+Now the input module will be instructed to report its status to the server whenever the state changes, for example when the button is pressed:
+```json
+[
+    "status",
+    {
+        "controlId":"input",
+        "status":
+        {
+            "averageTime":500,
+            "updateTime":2000,
+            "stream":false,
+            "inputState":true
+        }
+    }
+]
+```
+This effectively synchronizes the button state with the socket server.
 
 # Mixing Events and Macros
 In some situations it is advisable to mix events and macros to reach a goal. This is for example advantageous if a condition requires more than a single command (although this can also be achieved by multiple event hooks) and mandatory if a waiting period is required.

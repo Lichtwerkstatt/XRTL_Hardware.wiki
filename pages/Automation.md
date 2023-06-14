@@ -48,7 +48,19 @@ To activate one of the 4 states it suffices to send a single command to the modu
     }
 ]
 ```
-
+The macro module will send the commands to the motors and wait for them to finish movement, after which it will update its status to the server:
+```json
+[
+    "status",
+    {
+        "controlId":"lightSource",
+        "status":
+        {
+            "state":"red led"
+        }
+    }
+]
+```
 # Event Usage
 Whenever an action like actuator movements or even just status updates are required on a specific condition like connection or input state of the ESP32, events should be used.
 Here, we will use a simple button to demonstrate the principle:
@@ -93,3 +105,5 @@ This effectively synchronizes the button state with the socket server.
 
 # Mixing Events and Macros
 In some situations it is advisable to mix events and macros to reach a goal. This is for example advantageous if a condition requires more than a single command (although this can also be achieved by multiple event hooks) and mandatory if a waiting period is required.
+
+One usecase is if several actuators should move into a neutral position whenever the hardware connects to the server, and remain in a safety position whenever the hardware is disconnected. This can be done by placing all necessary actions in a macro with two states, `neutral` and `safety`. These states can then be activated by placing event hooks for both `socket authenticated` and `socket disconnected` events. This will ensure that all components are only in a potentially unsafe position if a stable connection to the server is established.

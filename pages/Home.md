@@ -24,7 +24,7 @@ Setting up a specific component poses two particular challenges:
 # Firmware
 The firmware is the software that gets installed on the ESP32 and handles all interactions with the server and the hardware. It comes as a pre-compiled binary file that needs to be flashed onto the ESP32 prior to use. The firmware is hardware specific only in the way that different versions are needed for a specific types of dev board to accomodate major board differences like pin configurations. Otherwise it is universal, so any specific type of module can be added to or deleted from an ESP32 after the firmware has been flashed.
 
-You can find a [short guide](Lichtwerkstatt/XRTL_Hardware/wiki/pages/Getting-Started) guide to flash a pre-compiled binary in our guide section or you can compile the binary yourself using platform.io (recommended for experienced users only).
+You can find a [short guide](getting-started) guide to flash a pre-compiled binary in our guide section or you can compile the binary yourself using platform.io (recommended for experienced users only).
 
 Once the firmware is installed, the hardware can be initialized by editing the settings.
 

@@ -21,6 +21,13 @@ Setting up a specific component poses two particular challenges:
 1. installing the necessary hardware including power supplies and wiring
 2. configuring the firmware
 
+# Firmware
+The firmware is the software that gets installed on the ESP32 and handles all interactions with the server and the hardware. It comes as a pre-compiled binary file that needs to be flashed onto the ESP32 prior to use. The firmware is hardware specific only in the way that different versions are needed for a specific types of dev board to accomodate major board differences like pin configurations. Otherwise it is universal, so any specific type of module can be added to or deleted from an ESP32 after the firmware has been flashed.
+
+You can find a [short guide](/pages/Getting-Started) guide to flash a pre-compiled binary in our guide section or you can compile the binary yourself using platform.io (recommended for experienced users only).
+
+Once the firmware is installed, the hardware can be initialized by editing the settings.
+
 # Modules
 <div align=center>
 
@@ -33,23 +40,8 @@ Setting up a specific component poses two particular challenges:
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/output.svg" height="25vh"> |output |switch a voltage to control actuators directly or by PWM                                      |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/servo.svg" height="25vh">  |servo  |manage position, speed and power state of a servo motor                                       |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/socket.svg" height="30vh"> |socket |establish connection to the socket server, send and receive events                           |
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/stepper.svg" height="25vh">|stepper|manage position, speed and power state of a stepper motor                                     |
+|<img src="/svg/stepper.svg" height="25vh">|stepper|manage position, speed and power state of a stepper motor                                     |
 
 </div>
 
 # Installing the Hardware
-
-# Firmware
-A short guide on how to set up an ESP32 with the firmware can be found in our [guide section](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/getting-started). Once the Firmware is installed, changes to the configuration can be made via the serial interface. This includes adding, deleting or changing the settings of modules.
-
-The firmware is organized in modules that can be dynamically added and removed from the ESP32 using the serial interface. The modules can communicate internally via an event structure and externally via socket.io, organized by a core module handling all interactions.
-Currently the following modules are available:
-* [wifi](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/WiFi-module)
-* [socket.io](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/socket.io-module)
-* [infoLED](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/infoLED-module)
-* [input](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module)
-* [output](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/output-module)
-* [camera](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/camera-module)
-* [stepper motor](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/stepper-module)
-* [servo motor](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/servo-module)
-* [macro](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/macro-module)

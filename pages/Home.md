@@ -40,7 +40,8 @@ Once the firmware is installed, the hardware can be initialized by editing the s
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/output.svg" height="25vh"> |output |switch a voltage to control actuators directly or by PWM                                      |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/servo.svg" height="25vh">  |servo  |manage position, speed and power state of a servo motor                                       |
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/socket.svg" height="30vh"> |socket |establish connection to the socket server, send and receive events                           |
-|<img src="Lichtwerkstatt/XRTL_Hardware/wiki/svg/stepper.svg" height="25vh">|stepper|manage position, speed and power state of a stepper motor                                     |
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/stepper.svg" height="25vh">|stepper|manage position, speed and power state of a stepper motor                                     |
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/wifi.svg" height="25vh">|wifi|establish and maintain connection to a wireless network
 
 </div>
 

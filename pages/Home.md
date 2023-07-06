@@ -4,7 +4,7 @@ Welcome to the XR Twin Lab wiki, where you can find everything concerning the ph
 XRTL strives to make standard optical lab equipment like mirrors and lasers remote controllable by adding cheap electronics including actuators, sensors and cameras. We provide 3D-printable attachments that allow to secure the electronics to the equipment without permanently altering it. The components are capable to communicate their current state and any changes with a remote server using `socket.io`.
 
 ```mermaid
-graph LR
+graph TB
     hardware(hardware)
     ESP32(ESP32)
     server[server]
@@ -17,16 +17,17 @@ graph LR
 
 We chose espressifs `ESP32` family to act as the bridge between the physical and virtual world in our setups, as those microcontrollers are comparably cheap, powerful and easy to use due to the widespread availability of dev boards. The dev boards are very flexible and offer a large number of input and output pins, a variable number of different actuators and sensors might therefore be connected to each individual microcontroller depending on the setup. To accomodate this variability, this project is organized in modules that can be dynamically added to an individual dev board.
 
-Setting up a specific component poses two particular challenges: 
+Each module is independent and encapsulates a specific task, e.g. driving a motor, by keeping track of all necessary parameters and handling events (including instructions by external sources). The currently available modules along a short description can be found [below](#Modules). Details about the communication protocol are described on the [module design page](Module-Design). 
+
+Setting up a specific component poses three particular challenges: 
 1. installing the necessary hardware including power supplies and wiring
-2. configuring the firmware
+2. flash the firmware
+3. configure modules
 
 # Firmware
-The firmware is the software that gets installed on the ESP32 and handles all interactions with the server and the hardware. It comes as a pre-compiled binary file that needs to be flashed onto the ESP32 prior to use. The firmware is hardware specific only in the way that different versions are needed for a specific types of dev board to accomodate major board differences like pin configurations. Otherwise it is universal, so any specific type of module can be added to or deleted from an ESP32 after the firmware has been flashed.
+The firmware is the software that gets installed on the ESP32 and handles all interactions with the server and the hardware. It comes as a pre-compiled binary file that needs to be flashed onto the ESP32 prior to use. The firmware is hardware specific only in the way that different versions are needed for a specific types of dev board to accomodate major board differences like pin configurations. Other than the board type no further adjustment to the firmware have to be made, every other adjustment to fit the experiment is done by configuring the settings of the ESP32. Essentially, after the firmware has been flashed, modules can be added, deleted or edited by simply changing the settings.
 
-You can find a [short guide](getting-started) guide to flash a pre-compiled binary in our guide section or you can compile the binary yourself using platform.io (recommended for experienced users only).
-
-Once the firmware is installed, the hardware can be initialized by editing the settings.
+You can find a [short guide](getting-started) guide to flash a pre-compiled binary in our guide section or you can compile the binary yourself using platform.io (_recommended for experienced users only_).
 
 # Modules
 <div align=center>

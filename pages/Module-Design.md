@@ -32,3 +32,20 @@ graph LR
 
     module1 & module2 <-- command/status --> server
 ```
+
+
+```mermaid
+graph LR
+    subgraph ESP32
+        manager(module manager)
+
+        subgraph modules
+            wifi(WiFi module)
+            socket(socket.io module)
+            input(input module)
+            output(output module)
+        end
+
+        manager --> |distributes events| modules --> |issue events| manager
+    end
+```

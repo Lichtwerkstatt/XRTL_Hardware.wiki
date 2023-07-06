@@ -13,11 +13,11 @@ payload of the command event consists of two functional parts, the `controlId` a
 This form of communication does not fully rely on the socket server. If a module or internal event issues a command, it is first checked if the target `controlId` can be found on the same `ESP32`. Only if this check fails the command is send to the socket server which distributes it to every available module.
 ```json
 [
-"command",
-{
-    "controlId":"moduleId",
-    "key":"val"
-}
+    "command",
+    {
+        "controlId":"moduleId",
+        "key":"val"
+    }
 ]
 ```
 
@@ -27,15 +27,15 @@ A module will send a status message whenever a relevant change occurs, when it (
 ```json
 [
 "status",
-{
-    "controlId":"moduleId",
-    "status":
     {
-        "busy":true,
-        "absolute":0,
-        "relative":50
+        "controlId":"moduleId",
+        "status":
+        {
+            "busy":true,
+            "absolute":0,
+            "relative":50
+        }
     }
-}
 ]
 ```
 
@@ -43,12 +43,12 @@ A module will send a status message whenever a relevant change occurs, when it (
 Binary events are used to stream data from modules that continuously generate data from the module to the server. Because some events use the binary attachment methode of the socket.io protocole, the payload structure is slightly more complex. It contains the `controlId` of the module sending the data, a string `type` specifying the data type and the `data` itself.
 ```json
 [
-"data",
-{
-    "controlId":"moduleId",
-    "type":"data",
-    "data":"_placeholder",
-}
+    "data",
+    {
+        "controlId":"moduleId",
+        "type":"data",
+        "data":"_placeholder",
+    }
 ]
 ```
 
@@ -66,10 +66,10 @@ In case a module encounters a command, value or situation outside its defined pa
 
 ```json
 [
-"error",
-{
-    "errnr":,
-    "errmsg":"[moduleId] I encountered something I did not expect"
-}
+    "error",
+    {
+        "errnr":,
+        "errmsg":"[moduleId] I encountered something I did not expect"
+    }
 ]
 ```

@@ -56,7 +56,7 @@ A simple voltage divider is used to calculate the (variable) resistance connecte
 * `refResistor` -- resistance of the reference resistor. Unit of measurement determines output unit (example: 10 kΩ -> output in kΩ)
 
 ## Thermistor
-A measured resistance of a Thermistor (NTC) is converted into a temperature. Known parameters of the NTC need to be provided.
+A measured resistance of a [Thermistor (NTC)](https://en.wikipedia.org/wiki/Thermistor) is converted into a temperature. Known parameters of the NTC need to be provided.
 * `tempNormal` -- normal temperature at which the normal resistance of the NTC was measured. Unit of measurement must be same as for beta and relative to absolute zero. Output unit is determined by this (use Kelvin or Rankine).
 * `resNormal` -- normal resistance of the NTC at normal temperature. Unit of measurement must be same as for the input resistance.
 * `beta` -- beta value of the NTC. Unit of measurement must match that of the normal temperature.

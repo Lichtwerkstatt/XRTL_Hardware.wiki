@@ -20,7 +20,5 @@ This module provides no status information.
 # Events
 * `socket disconnected` -- occurs when the socket was disconnected or a connection could not be established within the timeout window (5 s)
 * `socket connected` -- occurs when a connection to the socket server was established succesfully
-* `time synced` -- occurs when the current system time passes a sanity check and therefore likely synced to an NTP server<a href="#note1" id="note1ref"><sup>[1]</sup></a>
+* `time synced` -- occurs when the time has been synced to an NTP or socket server
 * `socket authed` -- occurs when the client was successfully authenticated by the server as acknowledged by an `Auth` event
-
-**1.**<a id="note1" href="#note1ref">↑</a> the socket client will only be started once this event occured because the time is needed for the authentication

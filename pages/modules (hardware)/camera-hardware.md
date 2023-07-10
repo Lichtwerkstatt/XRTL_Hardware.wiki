@@ -1,4 +1,5 @@
 * buy esp32cam dev board with ov2640 camera
+* get power supply
 * [FTDI programmer](https://randomnerdtutorials.com/program-upload-code-esp32-cam/)
 * [external antenna](https://randomnerdtutorials.com/esp32-cam-connect-external-antenna/)
 * free focus

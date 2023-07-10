@@ -4,7 +4,7 @@ Different pieces of hardware like servo motors, stepper motors or relays are han
 
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/core.svg" height="30vh">  |  Name |                                    Pay Attention to                                               |
 |:--------------------------------------------------------------------------------------------:|:-----:|:---------------------------------------------------------------------------------------------|
-|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" height="25vh"> |camera |specific dev board, power supply, antenna, modification of focal plane|
+|<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/camera.svg" height="25vh"> |camera |specific dev board, additional hardware for programming needed, power supply, antenna, modification of focal plane|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/led.svg" height="30vh">    |infoLED|NeoPixel LED(s), power supply, pin limitations|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/input.svg" height="25vh">  |input  |voltage levels, measurement requirements, pin limitations|
 |<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/svg/macro.svg" height="25vh">  |macro  |--|

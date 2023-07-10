@@ -2,7 +2,7 @@
 - [Introduction](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Home)
 
 ## Guides
-- Hardware
+- [Hardware](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Hardware)
 - [Firmware](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Getting-Started)
 - [Automation](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Automation)
 

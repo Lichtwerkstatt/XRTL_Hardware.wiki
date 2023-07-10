@@ -5,9 +5,29 @@ In certain cases an action or a series of actions might be required whenever a c
 Using this basic principles, most simple and common automation usecases are covered. Below are 3 examples showing how to approach using either events, macros or a combination of both.
 # Macro Usage
 Whenever several actuators work together to achieve a certain state of the experiment, macros are the way to go. Imagine the following situation:  
+``` mermaid
+graph LR
+    subgraph source
+        direction LR
+        rLED[red LED]
+        bLED[blue LED]
+        broadband[broadband lightsource]
+    end
+
+    subgraph filter
+        direction LR
+        on[on]
+        off[off]
+    end
+
+    experiment
+
+    source --> filter --> experiment
+```
 * An experiment can be used with 3 different light sources that need to be placed into the beam path
 * 2 of these are simple LEDs
-* the third is a broad band light source that can be used with or without a filter
+* the third is a broad band light source
+* a filter can be placed in the beam path but should not be used for the LEDs
 * light sources are placed by a single servo rotating into the corresponding angle
 * filter is placed by a second servo
 * servos should not move simultaneously to avoid blocking each other
@@ -56,14 +76,22 @@ The macro module will send the commands to the motors and wait for them to finis
         "controlId":"lightSource",
         "status":
         {
+            "busy":"false",
             "state":"red led"
         }
     }
 ]
 ```
 # Event Usage
-Whenever an action like actuator movements or even just status updates are required on a specific condition like connection or input state of the ESP32, events should be used.
+Whenever an action like actuator movements or even just status updates are required on a specific condition like connection state or input state of the ESP32, events should be used.
 Here, we will use a simple button to demonstrate the principle:
+```
+   3.3 V  o
+  button  x
+          ├----o input pin
+resistor  █
+     GND  ⏚
+```
 * the voltage on a button is monitored by a module `input`
 * once the button is pushed, the voltage rises considerably
 * current state of the button should be relayed to the server robustly
@@ -75,8 +103,8 @@ First, `input` needs to be configured with suitable thresholds. The lower voltag
 |averageTime     |500   |avoid excessive noise                                    |
 |rangeChecking   |_true_|enable thresholds                                        |
 |deadMicroSeconds|10000 |10 ms, avoiding noise                                    |
-|loBound         |500   |0.5 V, fictitious                                        |
-|hiBound         |1500  |1.5 V, fictitious                                        |
+|loBound         |500   |0.5 V                                                    |
+|hiBound         |1500  |1.5 V                                                    |
 |isBinary        |_true_|set threshold policy to binary                           |
 
 With these settings, the module will only issue an internal event if the voltage changes from `low` to `high` or vice versa, suitable events we can now react on. We define 2 event hooks, one for each state of the the button:
@@ -106,4 +134,4 @@ This effectively synchronizes the button state with the socket server.
 # Mixing Events and Macros
 In some situations it is advisable to mix events and macros to reach a goal. This is for example advantageous if a condition requires more than a single command (although this can also be achieved by multiple event hooks) and mandatory if a waiting period is required.
 
-One usecase is if several actuators should move into a neutral position whenever the hardware connects to the server, and remain in a safety position whenever the hardware is disconnected. This can be done by placing all necessary actions in a macro with two states, `neutral` and `safety`. These states can then be activated by placing event hooks for both `socket authenticated` and `socket disconnected` events. This will ensure that all components are only in a potentially unsafe position if a stable connection to the server is established.
+One usecase is if several actuators should move into a neutral position whenever the hardware connects to the server, and remain in a safety position whenever the hardware is disconnected. This can be done by placing all necessary actions in a macro with two states, `neutral` and `safe`. These states can then be activated by placing event hooks for both `socket authenticated` and `socket disconnected` events. This will ensure that all components are only in a potentially unsafe position if a stable connection to the server is established.

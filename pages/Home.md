@@ -47,3 +47,11 @@ You can find a short guide to [flash a pre-compiled binary](getting-started) in 
 </div>
 
 # Installing the Hardware
+Depending on the task at hand, requirements of how to connect the hardware elements to the ESP32 microcontrollers vary. Though connecting all actuators and sensors "by hand" is the fastest way to get started, using a [connection PCB](https://github.com/Lichtwerkstatt/XRTL_Hardware/tree/main/PCB) is highly recommended:
+* supply voltage and ground are routed to the connectors automatically
+* common USB power supplies can be used to power equipment
+* routing errors are much less likely
+* easier to maintain, modify and re-use than soldered connections
+* low cost even for small numbers of PCBs
+
+Details on how to connect a certain module to the existing hardware can be found on the individual module hardware pages.

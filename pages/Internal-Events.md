@@ -3,6 +3,8 @@ Internal Events are used to propagate state changes of a module to other modules
 2. `sourceId` -- String, ID of the module issueing the event.
 Internal events do not get forwarded to the socket server and are therefore only available to modules that share the same ESP32. However, Custom event Hooks can be created to execute commands when events occur.
 
+Due to the `eventId` being somewhat limited in the information it can carry, internal events are used for syncing major information with other modules on the same hardware. For more structured/verbose information [socket events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events) should be used.
+
 # Event IDs
 <div align="center">
 

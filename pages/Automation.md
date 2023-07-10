@@ -7,7 +7,7 @@ Using this basic principles, most simple and common automation usecases are cove
 Whenever several actuators work together to achieve a certain state of the experiment, macros are the way to go. Imagine the following situation:  
 ``` mermaid
 graph LR
-    subgraph source
+    subgraph source[light source]
         direction LR
         rLED[red LED]
         bLED[blue LED]

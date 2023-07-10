@@ -14,7 +14,7 @@ $U_0$ can then be calculated via $U_0 = \frac{R_1 + R_2}{R_2} U = \left( 1 + \fr
      R2  █
     GND  ⏚
 ```
-It is a good idea to limit the current to about 10 mA and the maximum pin voltage measured to 3 V, which yields a value of about 300 Ω for $R_2$. $R_1$ can then be chosen using the maximum expected voltage $U_{\mathrm{max}}$ via $R_1 = \frac{U_\mathrm{max} - 3\,\mathrm{V}}{10\,\mathrm{mA}}$
+It is a good idea to limit the current to about 10 mA and the maximum pin voltage measured to 3 V, which yields a value of about 300 Ω for $R_2$. $R_1$ can then be chosen using the maximum expected voltage $U_{\mathrm{max}}$ via $R_1 = \frac{U_\mathrm{max} - 3\mathrm{V}}{10\mathrm{mA}}$
 ## Measuring Resistance
 As the input is limited to measuring voltages, a variable resistance can only be evaluated indirectly, by using both a reference voltage and a reference resistor.
 * U_0 = 3.3V

@@ -48,7 +48,7 @@ Additionally, the servo position of the light sources (servo1) and the filter (s
 |red led   |30             |0              |
 |blue led  |60             |0              |
 
-Now that all necessary information are gathered and we can define a macro module named `lightSource` containing 4 states, one for each experimental state. For each state 4 commands are needed to achieve the positions defined above. All states only differ by the servo position, here by the example of the first state "unfiltered":
+Now that all necessary information are gathered, we can define a macro module named `lightSource` containing 4 states, one for each experimental state. For each state 4 commands are needed to achieve the positions defined above. All states only differ by the servo position, here by the example of the first state `unfiltered`:
 |controlId  |control key|control value|purpose|
 |:---------:|:---------:|:-----------:|:------|
 |servo1     |moveTo     |0            |bring broad band light source in position|

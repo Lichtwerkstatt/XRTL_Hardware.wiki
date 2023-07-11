@@ -59,7 +59,7 @@ graph RL
     server --> |command/status| socket --> |forwards| manager --> |distributes| modules
 ```
 
-For outgoing messages the sending module first hands the message to the module manager, which first checks if the target module is located on the same hardware. If that is the case, the message only gets forwarded to that module. If not, it instead is handed to the socket module, which forwards it to the server.
+For outgoing messages the sending module hands the message to the module manager, which first checks if the target module is located on the same hardware. If that is the case, the message only gets forwarded to that module. If not, it instead is handed to the socket module, which forwards it to the server.
 
 ``` mermaid
 graph LR
@@ -81,7 +81,7 @@ graph LR
     input --> |event| manager --> |forward| socket --> |send| server
 ```
 
-For example the following diagram shows the communication pathways of an ESP32 holding an `input` and an `output` module; `socket.io` and `wifi` modules as well as the module manager omitted for clarity.
+For example the following diagram shows the communication pathways of an ESP32 holding an `input` and an `output` module. The `socket.io` and `wifi` modules as well as the module manager are omitted for clarity.
 
 ```mermaid
 graph TB

@@ -100,7 +100,7 @@ resistor  █
 First, `input` needs to be configured with suitable thresholds. The lower voltage treshold should be low enough to reliably detect the button push, while high enough to avoid noise triggering it. Same applies to the upper treshold with the added condition that there should be enough distance between lower and upper treshold to avoid jumping from low to high frequently (robust against noise). The following configuration was tested and determined to work:
 |setting         |value |comment                                                  |
 |:-----:         |:----:|:--------------------------------------------------------|
-|averageTime     |500   |avoid excessive noise                                    |
+|averageTime     |100   |avoid noise while within typical human reaction time     |
 |rangeChecking   |_true_|enable thresholds                                        |
 |deadMicroSeconds|10000 |10 ms, avoiding noise                                    |
 |loBound         |500   |0.5 V                                                    |

@@ -53,7 +53,7 @@ Binary events are used to stream data from modules that continuously generate da
 ```
 
 ## Error
-In case a module encounters a command, value or situation outside its defined parameters, it will issue a report to the server containing the error type `errnr` and a short description `errmsg`. Furthermore, every error message starts with [`controlId`] to identify the module throwing the error. Note that some modules may have IDs that are not unique globally if they are not supposed to react on command events (e.g. socket and WiFi modules).
+In case a module encounters a command, value or situation outside its defined parameters, it will issue a report to the server containing the error type `errnr` and a short description `errmsg`. Furthermore, every error message starts with `[controlId]` to identify the module throwing the error. Note that some modules may have IDs that are not unique globally if they are not supposed to react on command events (e.g. socket and WiFi modules).
 |errnr|         name         |description/cause|
 |:---:|:--------------------:|:----------------|
 |  0  |deserialization failed|The ESP received a message that it could not interprete. Either the transport does not work properly or there is noise on the USB interface|

@@ -7,15 +7,15 @@ No permanent settings, camera settings can be adjusted during operation.
 # Command Keys
 |    key    | type  |range|description|
 |:---------:|:-----:|:---:|:-------------------|
-| getStatus |boolean|   $-$   |send current status if _true_|
-|   gray    |boolean|   $-$   |convert image to RGB grayscale if true|
+| getStatus |boolean|   —   |send current status if _true_|
+|   gray    |boolean|   —   |convert image to RGB grayscale if true|
 |brightness |integer| (-2, 2) |adjust brightness of the image|
 |  exposure |integer|(0, 1200)|set exposure to adjust image brightness manually|
 |  contrast |integer| (-2, 2) |adjust contrast|
-|  stream   |boolean|   $-$   |continuously send images to server if true, stop sending if false|
-|virtualPan |integer|   $-$   |increase virtual pan stage if > 0 and decrease if < 0|
-|virtualTilt|integer|   $-$   |increase virtual tilt stage if > 0 and decrease if < 0|
-|virtualZoom|integer|   $-$   |increase virtual zoom stage if > 0 and decrease if < 0|
+|  stream   |boolean|   —   |continuously send images to server if true, stop sending if false|
+|virtualPan |integer|   —   |increase virtual pan stage if > 0 and decrease if < 0|
+|virtualTilt|integer|   —   |increase virtual tilt stage if > 0 and decrease if < 0|
+|virtualZoom|integer|   —   |increase virtual zoom stage if > 0 and decrease if < 0|
 |frame rate | float | (0, 30) |set the frame rate to the specified number of frames per second|
 | frameSize |integer| (5, 13) |set the frame size to the specified value|
 

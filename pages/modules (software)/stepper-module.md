@@ -6,11 +6,11 @@ Manages, drives and tracks the position of a 4 phase stepper motor. Essentially 
 |:------:|:-----:|:---:|:----------|
 | accell |integer| > 0 | accelleration of the motor in steps/s<sup>2</sup>|
 |  speed |integer| > 0 | maximum speed of the motor in steps/s|
-|position|integer| $-$ | current position of the motor in steps|
-| minimum|integer| $-$ | lower end of the step range, the motor will not go lower than this<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
-| maximum|integer| $-$ | upper end of the step range, the motor will not go higher than this<a href="#note1"><sup>[1]</sup></a>|
-| initial|integer| $-$ | number of steps driven on initialization. Does **not** respect step range limits. Sets position to minimum if < 0 and to maximum if > 0. No effect if = 0.|
-| infoLED| String| $-$ | controlId of a led module. Module will instruct led to indicate if a user made changes<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
+|position|integer| — | current position of the motor in steps|
+| minimum|integer| — | lower end of the step range, the motor will not go lower than this<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
+| maximum|integer| — | upper end of the step range, the motor will not go higher than this<a href="#note1"><sup>[1]</sup></a>|
+| initial|integer| — | number of steps driven on initialization. Does **not** respect step range limits. Sets position to minimum if < 0 and to maximum if > 0. No effect if = 0.|
+| infoLED| String| — | controlId of a led module. Module will instruct led to indicate if a user made changes<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
 | pin[4] |integer| > 0 | output pins used to control the stepper motor <a href="#note3" id="note3ref"><sup>[3]</sup></a>|
 
 1. <a id="note1" href="#note1ref">↑</a>The only excemption to this is the initialization of the motor, where the limits are ignored. This can be used to drive the motor against a physical barrier for a quick and dirty "calibration"  
@@ -30,10 +30,10 @@ Manages, drives and tracks the position of a 4 phase stepper motor. Essentially 
 # Command Keys
 |    key   |  type |range|description|
 |:--------:|:-----:|:---:|:----------|
-|   move   |integer| $-$ | drive the specified amount of steps relative from the current position|
-|  moveTo  |integer| $-$ | drive to the specified position on the step range (absolute position)|
-|binaryCtrl|boolean| $-$ | move minimum of step range if _false_ and to maximum if _true_|
-|   hold   |boolean| $-$ | keep motor coils powered after movement if _true_|
+|   move   |integer| — | drive the specified amount of steps relative from the current position|
+|  moveTo  |integer| — | drive to the specified position on the step range (absolute position)|
+|binaryCtrl|boolean| — | move minimum of step range if _false_ and to maximum if _true_|
+|   hold   |boolean| — | keep motor coils powered after movement if _true_|
 |identify|integer| > 0 |highlight the hardware by its LED<a href="#note4" id="note4ref"><sup>[4]</sup></a> for the specified time (in ms)|
 
 4. <a href="#note4ref" id="note4">↑</a> `infoLED` must be assigned, otherwise no LED will light up
@@ -48,10 +48,10 @@ Manages, drives and tracks the position of a 4 phase stepper motor. Essentially 
     "relative":50
 }
 ```
-* `busy` $-$ boolean, true if the motor is currently moving to a new position
-* `absolute` $-$ integer, current position of the motor in steps
-* `relative` $-$ float, current position of the motor as percentage of the total range
+* `busy` — boolean, true if the motor is currently moving to a new position
+* `absolute` — integer, current position of the motor in steps
+* `relative` — float, current position of the motor as percentage of the total range
 
 # Events
-* `busy` $-$ emitted when the module is starting to move a motor
-* `ready` $-$ emmitted when the target position has been reached
+* `busy` — emitted when the module is starting to move a motor
+* `ready` — emmitted when the target position has been reached

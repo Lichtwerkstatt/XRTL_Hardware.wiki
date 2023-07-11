@@ -4,7 +4,7 @@ The input module offers extensive support for measuring and converting voltages.
 
 # Conversions
 ## Voltage Divider
-The input pins of the ESP32 can only measure up `3.3 V`, which means that higher voltages need to be "broken down" before they can be measured correctly. For this purpose a voltage divider with two resistors of known resistance, $R_1$ and $R_2$, can be used to bring down the wanted voltage $U_0$ to the actually measured voltage $U$.  
+The input pins of the ESP32 can only measure up 3.3 V, which means that higher voltages need to be "broken down" before they can be measured correctly. For this purpose a voltage divider with two resistors of known resistance, $R_1$ and $R_2$, can be used to bring down the wanted voltage $U_0$ to the actually measured voltage $U$.  
 $U_0$ can then be calculated via $U_0 = \frac{R_1 + R_2}{R_2} U = \left( 1 + \frac{R_1}{R_2} \right) U$.
 ```
      U0  o

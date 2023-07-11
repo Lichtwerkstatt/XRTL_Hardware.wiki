@@ -30,10 +30,10 @@ Manages, drives and tracks the position of a 4 phase stepper motor. Essentially 
 # Command Keys
 |    key   |  type |range|description|
 |:--------:|:-----:|:---:|:----------|
-|   move   |integer|  -- | drive the specified amount of steps relative from the current position|
-|  moveTo  |integer|  -- | drive to the specified position on the step range (absolute position)|
-|binaryCtrl|boolean|  -- | move minimum of step range if _false_ and to maximum if _true_|
-|   hold   |boolean|  -- | keep motor coils powered after movement if _true_|
+|   move   |integer| $-$ | drive the specified amount of steps relative from the current position|
+|  moveTo  |integer| $-$ | drive to the specified position on the step range (absolute position)|
+|binaryCtrl|boolean| $-$ | move minimum of step range if _false_ and to maximum if _true_|
+|   hold   |boolean| $-$ | keep motor coils powered after movement if _true_|
 |identify|integer| > 0 |highlight the hardware by its LED<a href="#note4" id="note4ref"><sup>[4]</sup></a> for the specified time (in ms)|
 
 4. <a href="#note4ref" id="note4">↑</a> `infoLED` must be assigned, otherwise no LED will light up

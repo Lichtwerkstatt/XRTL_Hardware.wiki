@@ -8,7 +8,7 @@ No permanent settings, camera settings can be adjusted during operation.
 |    key    | type  |range|description|
 |:---------:|:-----:|:---:|:-------------------|
 | getStatus |boolean|   $-$   |send current status if _true_|
-|   gray    |boolean|   --    |convert image to RGB grayscale if true|
+|   gray    |boolean|   $-$   |convert image to RGB grayscale if true|
 |brightness |integer| (-2, 2) |adjust brightness of the image|
 |  exposure |integer|(0, 1200)|set exposure to adjust image brightness manually|
 |  contrast |integer| (-2, 2) |adjust contrast|

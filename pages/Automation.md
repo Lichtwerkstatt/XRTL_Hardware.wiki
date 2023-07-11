@@ -135,3 +135,9 @@ This effectively synchronizes the button state with the socket server.
 In some situations it is advisable to mix events and macros to reach a goal. This is for example advantageous if a condition requires more than a single command (although this can also be achieved by multiple event hooks) and mandatory if a waiting period is required.
 
 One usecase is if several actuators should move into a neutral position whenever the hardware connects to the server, and remain in a safety position whenever the hardware is disconnected. This can be done by placing all necessary actions in a macro with two states, `neutral` and `safe`. These states can then be activated by placing event hooks for both `socket authenticated` and `socket disconnected` events. This will ensure that all components are only in a potentially unsafe position if a stable connection to the server is established.
+
+Another example is a combination of the previously described [macros](#macro-usage) and [events](#event-usage) by moving the light source into the `unfiltered` position whenever the button is pressed. This only requires one event hook:
+|listeningId|event type|controlId      |control key|control value|
+|:---------:|:--------:|:-------------:|:---------:|:-----------:|
+|input      |11        |lightSource    |state      |unfiltered   |
+

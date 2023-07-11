@@ -1,5 +1,5 @@
 # Description
-Manages, drives and tracks the position of a 4 phase stepper motor.
+Manages, drives and tracks the position of a 4 phase stepper motor. Essentially a wrapper for [AccelStepper](https://github.com/waspinator/AccelStepper), but so far only supporting 4 phase motors.
 
 # Settings
 |  name  |  type |range|description|

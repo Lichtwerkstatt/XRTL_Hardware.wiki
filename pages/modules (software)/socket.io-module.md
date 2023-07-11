@@ -6,7 +6,7 @@ Aims to establish and maintain a connection to a specified socket.io server, tri
 |:-------:|:-----:|:---:|:----------|
 |    ip   | String|  -- | IP address of the socket.io server the module will try to connect to|
 |   port  |integer| > 0 | port of the socket.io server|
-|   url   | String|  -- | URL to establish the socket connection, may contain further parameters. Default: `/socket.io/EIO=4`|
+|   url   | String|  -- | URL to establish the socket connection, may contain further parameters. Default: `/socket.io/?EIO=4`|
 |   key   | String|  -- | shared secret between the socket server and the client, used to authentify connection|
 |component| String|  -- | ID to identify the hardware, will be used as hostname for the WiFi|
 |  useSSL |boolean|  -- | will try to establish an SSL connection if _true_, no encryption if _false_|

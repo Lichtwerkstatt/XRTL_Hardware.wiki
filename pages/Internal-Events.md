@@ -41,14 +41,14 @@ In order to automate tasks on certain conditions, every `ESP32` can hold up to 1
 # Managing Event Hooks
 In order to edit, add or delete event hooks, connect the ESP32 via serial interface and start the setup routine by sending the text `setup` over the interface. The firmware will then list the currently initialized modules and some managment options. Choose the option to manage internal events by sending `i` over the interface. The listed event hooks can then be edited or remoded or entirely new ones created. The following information is needed for every event hook:
 
-|Name        |Type                                   |Description                                                                          |
-|:----------:|:-------------------------------------:|:------------------------------------------------------------------------------------|
-|eventId     |integer                                |specifies what [type](#event-ids) of event to listen for                             |
-|listeningId |String                                 |`controlId` of the event issuing module to listen for                                |
-|controlId   |String                                 |`controlId` of the module to receive the attached command                            |
-|controlKey  |String                                 |command key of the receiving module<a id="note3ref" href="#note3"><sup>[3]</sup></a> |
-|valueType   |integer                                |defines what type the value can take<a id="note3ref" href="#note3"><sup>[3]</sup></a>|
-|controlValue|  --                                   |value accompanying the `controlKey`<a href="#note4"><sup>[4]</sup></a>               |
+|Name        |Type                                       |Description                                                                          |
+|:----------:|:-----------------------------------------:|:------------------------------------------------------------------------------------|
+|eventId     |integer                                    |specifies what [type](#event-ids) of event to listen for                             |
+|listeningId |String                                     |`controlId` of the event issuing module to listen for                                |
+|controlId   |String                                     |`controlId` of the module to receive the attached command                            |
+|controlKey  |String                                     |command key of the receiving module<a id="note3ref" href="#note3"><sup>[3]</sup></a> |
+|valueType   |integer                                    |defines what type the value can take<a id="note3ref" href="#note3"><sup>[3]</sup></a>|
+|controlValue|boolean<br />integer<br />float<br />String|value accompanying the `controlKey`<a href="#note4"><sup>[4]</sup></a>               |
 
 3. <a id="note3" href="#note3ref">↑</a>both the available `controlKey`s and the corresponding type of `controlValue` depend on the type of module addressed, see the individual modules for further information
 4. <a id="note4" href="#note4ref">↑</a>only 4 types of controlValue are available (check module in question for permitted type), identified by number:

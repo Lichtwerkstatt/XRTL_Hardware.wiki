@@ -1,6 +1,6 @@
 In certain cases an action or a series of actions might be required whenever a condition or a certain command occurs, which would result in a lot of micromanagement if handled by the server. In those cases the firmware allows for a limited amount of _automation_ in one of two forms:
-1. Macro: define a state consisting of several commands. All commands get executed whenver the state is activated.
-2. Events: wait for a predifined condition to occur and execute a single command whenever it does.
+1. `Macro`: define a state consisting of several commands. All commands get executed whenver the state is activated.
+2. `Events`: wait for a predifined condition to occur and execute a single command whenever it does.
 
 Using this basic principles, most simple and common automation usecases are covered. Below are 3 examples showing how to approach using either events, macros or a combination of both.
 # Macro Usage

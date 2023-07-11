@@ -27,7 +27,7 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 |   hold   |  hold |         --         | keep motor powered after movement if _true_|
 |identify|integer|> 0| highlight the hardware by its LED<a href="#note4" id="note4ref"><sup>[4]</sup></a> for the specified time (in ms)|
 
-5. <a href="#note4ref" id="note4">↑</a> `infoLED` must be assigned, otherwise no LED will light up
+4. <a href="#note4ref" id="note4">↑</a> `infoLED` must be assigned, otherwise no LED will light up
 
 # Status
 ```json

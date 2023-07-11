@@ -18,7 +18,7 @@ A [command](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events#c
 |:--------:|:-----:|:---:|:----------|
 | controlId| String| $-$ | ID of the module to receive the command|
 |controlKey| String| $-$ | key tha identifies the command action  |
-|controlVal|boolean<br />integer<br />float<br />String| -- | value assigned to the key<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
+|controlVal|boolean<br />integer<br />float<br />String| $-$ | value assigned to the key<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 
 1. <a id="note1" href="#note1ref">↑</a>may vary depending on the key. See the specific key of the addressed module to find the permitted types.
 # Settings

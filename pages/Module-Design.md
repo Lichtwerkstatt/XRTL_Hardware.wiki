@@ -130,6 +130,7 @@ public:
 
     void handleInternal(internvalEvent eventId, String &sourceId);
     bool handleCommand(String &controlId, JsonObject &command);
+    bool getStatus(JsonObject &status);
 };
 ```
 
@@ -243,6 +244,16 @@ void NewModule::handleCommand(String &controlId, JsonObject &command)
     {
         // define action on the command key here
     }
+}
+```
+If the module is supposed to communicate its current status to the server, `getStatus` needs to be defined to return `true` to tell the manager the status should actually be emitted. Since the necessary status messages depend on the application, the status fields need to be filled manually.
+```c++
+bool NewModule::getStatus(JsonObject &status)
+{
+    status["busy"] = false;
+    status["foo"] = bar;
+
+    return true;
 }
 ```
 ## Making the Module Available

@@ -53,43 +53,43 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 * Follow the instructions to add, delete, swap or edit modules
 * Each action comes with a set of available options that are always printed on the serial monitor
 * Send the letter or number of the setting you wish to access over the serial monitor (line must terminate with \n)
-<p align=center><picture align=center>
+<div align=center><picture align=center>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper.png">
 <img alt="screenshot stepper setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper_arduino.png">
 
-</p></picture>
+</div></picture>
 
 * For some modules like `input` and `macro` as well as for `internal events` additional settings are available
-<p align=center><picture>
+<div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor.png">
 <img alt="screenshot input setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_thermistor_arduino.png">
 
-</p></picture>
+</div></picture>
 
 * After finishing your changes return to the starting menu (where the modules get listed)
-<p align=center><picture>
+<div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return.png">
 <img alt="screenshot return to menu" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_arduino.png">
-</p></picture>
+</div></picture>
 
 * type and send `r` to restart the device
-<p align=center><picture>
+<div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt.png">
 <img alt="screenshot setup restart" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt_arduino.png">
 
-</p></picture>
+</div></picture>
 
 * The device restarts and starts sending numerous messages via the serial interface, detailing the function of the modules
-<p align=center><picture>
+<div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success.png">
 <img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success_arduino.png">
 
-</p></picture>
+</div></picture>
 
 ## Manually Create and Upload Settings File
 * Download the latest release of [mklittlefs](https://github.com/earlephilhower/mklittlefs)

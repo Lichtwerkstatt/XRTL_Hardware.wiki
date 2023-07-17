@@ -43,12 +43,12 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
     * set BAUD rate to 115200
 * Send the text `setup` over the serial interface (line must terminate with \n)
 * The board stops all operation and goes into setup mode
-<p align=center><picture>
+<div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start.png">
 <img alt="screenshot starting setup" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_start_arduino.png">
 
-</p></picture>
+</div></picture>
 
 * Follow the instructions to add, delete, swap or edit modules
 * Each action comes with a set of available options that are always printed on the serial monitor

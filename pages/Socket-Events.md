@@ -4,8 +4,8 @@ The communication of the individual modules with the socket server is entirely e
 * <a href="#Binary">`binary`</a> -- used to stream binary input data to the server (e.g. images or voltage values)
 * <a href="#Error">`error`</a> -- reports if something (and whenever possible details what) went wrong
 
-Additionally there are other event types for internal use, currently only one concerning the function of the hardware:
-* `Auth` -- used exlusively by the server to acknowledge a successful negotiation and to signal that the exchanged token was accepted
+Additionally, there are other event types for internal use, currently only one concerning the function of the hardware:
+* `Auth` -- used exclusively by the server to acknowledge a successful negotiation and to signal that the exchanged token was accepted
 
 ## Command
 payload of the command event consists of two functional parts, the `controlId` and one or more `key value pair`. The former is a string specifying the addressed module; modules will ignore any commands that do not match their preset controlId exactly<a href="#note1" id="note1ref"><sup>[1]</sup></a>. The key value pair carries one specific instruction to the module. The command keys available vary depending on the module and can be found on the individual module sites. Multiple different keys can be combined within the same event, but only the first instance of identical keys will be executed.
@@ -40,7 +40,7 @@ A module will send a status message whenever a relevant change occurs, when it (
 ```
 
 ## Binary
-Binary events are used to stream data from modules that continuously generate data from the module to the server. Because some events use the binary attachment methode of the socket.io protocole, the payload structure is slightly more complex. It contains the `controlId` of the module sending the data, a string `type` specifying the data type and the `data` itself.
+Binary events are used to stream data from modules that continuously generate data from the module to the server. Because some events use the binary attachment method of the socket.io protocol, the payload structure is slightly more complex. It contains the `controlId` of the module sending the data, a string `type` specifying the data type and the `data` itself.
 ```json
 [
     "data",
@@ -56,10 +56,10 @@ Binary events are used to stream data from modules that continuously generate da
 In case a module encounters a command, value or situation outside its defined parameters, it will issue a report to the server containing the error type `errnr` and a short description `errmsg`. Furthermore, every error message starts with `[controlId]` to identify the module throwing the error. Note that some modules may have IDs that are not unique globally if they are not supposed to react on command events (e.g. socket and WiFi modules).
 |errnr|         name              |description/cause|
 |:---:|:-------------------------:|:----------------|
-|  0  |deserialization failed     |The ESP received a message that it could not interprete. Either the transport does not work properly or there is noise on the USB interface|
+|  0  |deserialization failed     |The ESP received a message that it could not interpret. Either the transport does not work properly or there is noise on the USB interface|
 |  1  |field is null              |A field in the JSON formatted message was mandatory (e.g. `controlId` in a `command`) but could not be found                               |
 |  2  |wrong type                 |A key value pair was found, but the value had an unexpected type for the key (e.g. a string instead of a float) and could not be converted |
-|  3  |out of bounds              |The command was received and accepted, but led to a target state outside of the defined parameter range. It was constrained to the valid parameter range.|
+|  3  |out of bounds              |The command was received and accepted, but led to a target state outside the defined parameter range. It was constrained to the valid parameter range.|
 |  4  |hardware failure           |Hardware not working as expected. Might be a settings problem (wrong pin) or connection/hardware communication failing (e.g. camera not connected properly).|
 |  5  |disconnected               |An action was requested that the current connection state does not allow for. _internal use only_|
 |  6  |busy                       |The module is currently carrying out a task and only accepts certain commands like `stop` (the received command was rejected)|

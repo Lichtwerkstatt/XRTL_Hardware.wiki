@@ -1,6 +1,6 @@
 Due to the highly variable number of inputs/outputs that might be connected to a single `ESP32`, the software should reflect this variability and be able to adapt to changes in the setup. Additionally, the communication protocol must allow for the exchange of data and instructions in a flexible way.
 
-This is achieved by organizing every function in modules, that can be dynamically added to the system. Each module encapsulates a single specific function or task, offering methodes to control and reflect the current state of that function. Each module is independent and assumes as little prior information as possible about the outside world, the functioning of other modules or the state of itself and other modules.
+This is achieved by organizing every function in modules, that can be dynamically added to the system. Each module encapsulates a single specific function or task, offering methods to control and reflect the current state of that function. Each module is independent and assumes as little prior information as possible about the outside world, the functioning of other modules or the state of itself and other modules.
 
 ``` mermaid
 graph TB
@@ -110,7 +110,7 @@ graph TB
 ```
 
 # Adding New Modules
-New modules should always build on the existing base class `XRTLmodule`, which implements most of the basic functions and handles the interaction with the module manager. Additionally, new class variables and methodes can be defined. As bare minimum, the following methodes should be defined:
+New modules should always build on the existing base class `XRTLmodule`, which implements most of the basic functions and handles the interaction with the module manager. Additionally, new class variables and methods can be defined. As bare minimum, the following methods should be defined:
 ```c++
 class NewModule : public XRTLmodule
 {
@@ -171,7 +171,7 @@ void NewModule::loadSettings(JsonObject &settings)
     }
 }
 ```
-To edit paramaters during operation, the `setViaSerial` function can be used. it gets called during the setup process and for most cases can be left to the paramater objects implemented function.
+To edit parameters during operation, the `setViaSerial` function can be used. It gets called during the setup process and for most cases can be left to the parameter objects implemented function.
 ```c++
 void setViaSerial()
 {
@@ -189,14 +189,14 @@ void NewModule::setup()
     // take care of everything that needs to be done _before_ normal operation
 }
 ```
-Next is the `loop` function that gets called continuously and as often as possible. The code should be non blocking and have as little impact on the processor load as possible to allow other modules to function normally. **Blocking code will cause other modules like the socket connection to fail.**
+Next is the `loop` function that gets called continuously and as often as possible. The code should be non-blocking and have as little impact on the processor load as possible to allow other modules to function normally. **Blocking code will cause other modules like the socket connection to fail.**
 ```c++
 void NewModule::loop()
 {
     // put continous tasks in here
 }
 ```
-Furthermore it is a good idea to define a `stop` function that allows the device to go into a safe state when a restart is imminent or an unexpected condition ocured. This function is for example called whenever the setup routine is started.
+Furthermore, it is a good idea to define a `stop` function that allows the device to go into a safe state when a restart is imminent or an unexpected condition occurred. This function is for example called whenever the setup routine is started.
 ```c++
 void NewModule::stop()
 {
@@ -206,7 +206,7 @@ void NewModule::stop()
 ```
 
 ## Handle Module Interaction
-Lastly the two main interaction pathways of the modules via the module manager need to be defined if the module is supposed to react on them. If internal events are expected to be relevant, `handleInternal` should be defined featuring the actions for the differernt `eventId`s. To notify other modules via internal events, the function `notify` can be used.
+Lastly the two main interaction pathways of the modules via the module manager need to be defined if the module is supposed to react on them. If internal events are expected to be relevant, `handleInternal` should be defined featuring the actions for the different `eventId`s. To notify other modules via internal events, the function `notify` can be used.
 ```c++
 void NewModule::handleInternal(internalEvent eventId, String &sourceId)
 {
@@ -226,7 +226,7 @@ void NewModule::handleInternal(internalEvent eventId, String &sourceId)
     }
 }
 ```
-For adding interaction via `commands`, the function `handleCommand` needs to be implemented. The methode `getValue` is used for checking whether a command key is present and the value type matches the expected type. Only if this function returns true the corresponding code should be exectuewd.
+For adding interaction via `commands`, the function `handleCommand` needs to be implemented. The method `getValue` is used for checking whether a command key is present and the value type matches the expected type. Only if this function returns true the corresponding code should be executed.
 ```c++
 void NewModule::handleCommand(String &controlId, JsonObject &command)
 {

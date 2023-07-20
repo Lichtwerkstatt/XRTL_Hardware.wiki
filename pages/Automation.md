@@ -1,6 +1,6 @@
 In certain cases an action or a series of actions might be required whenever a condition or a certain command occurs, which would result in a lot of micromanagement if handled by the server. In those cases the firmware allows for a limited amount of _automation_ in one of two forms:
-1. `Macro`: define a state consisting of several commands. All commands get executed whenver the state is activated.
-2. `Events`: wait for a predifined condition to occur and execute a single command whenever it does.
+1. `Macro`: define a state consisting of several commands. All commands get executed whenever the state is activated.
+2. `Events`: wait for a predefined condition to occur and execute a single command whenever it does.
 
 Using this basic principles, most simple and common automation usecases are covered. Below are 3 examples showing how to approach using either events, macros or a combination of both.
 # Macro Usage
@@ -97,7 +97,7 @@ resistor  █
 * current state of the button should be relayed to the server robustly
 * state of the button should either be `low` or `high`
 
-First, `input` needs to be configured with suitable thresholds. The lower voltage treshold should be low enough to reliably detect the button push, while high enough to avoid noise triggering it. Same applies to the upper treshold with the added condition that there should be enough distance between lower and upper treshold to avoid jumping from low to high frequently (robust against noise). The following configuration was tested and determined to work:
+First, `input` needs to be configured with suitable thresholds. The lower voltage threshold should be low enough to reliably detect the button push, while high enough to avoid noise triggering it. The same applies to the upper threshold with the added condition that there should be enough distance between lower and upper threshold to avoid jumping from low to high frequently (robust against noise). The following configuration was tested and determined to work:
 |setting         |value |comment                                                  |
 |:-----:         |:----:|:--------------------------------------------------------|
 |averageTime     |100   |avoid noise while within typical human reaction time     |
@@ -107,7 +107,7 @@ First, `input` needs to be configured with suitable thresholds. The lower voltag
 |hiBound         |1500  |1.5 V                                                    |
 |isBinary        |_true_|set threshold policy to binary                           |
 
-With these settings, the module will only issue an internal event if the voltage changes from `low` to `high` or vice versa, suitable events we can now react on. We define 2 event hooks, one for each state of the the button:
+With these settings, the module will only issue an internal event if the voltage changes from `low` to `high` or vice versa, suitable events we can now react on. We define 2 event hooks, one for each state of the button:
 |listeningId|event type|controlId|control key|control value|
 |:---------:|:--------:|:-------:|:---------:|:-----------:|
 |input      |10        |input    |getStatus  |true         |

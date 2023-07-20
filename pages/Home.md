@@ -15,7 +15,7 @@ graph TB
     ESP32 <-- command --> server
 ```
 
-We chose espressifs `ESP32` family to act as the bridge between the physical and virtual world in our setups, as those microcontrollers are comparably cheap, powerful and easy to use due to the widespread availability of dev boards. The dev boards are very flexible and offer a large number of input and output pins, a variable number of different actuators and sensors might therefore be connected to each individual microcontroller depending on the setup. To accomodate this variability, this project is organized in modules that can be dynamically added to an individual dev board.
+We chose espressifs `ESP32` family to act as the bridge between the physical and virtual world in our setups, as those microcontrollers are comparably cheap, powerful and easy to use due to the widespread availability of dev boards. The dev boards are very flexible and offer numerous input and output pins, a variable number of different actuators and sensors might therefore be connected to each individual microcontroller depending on the setup. To accommodate this variability, this project is organized in modules that can be dynamically added to an individual dev board.
 
 Each module is independent and encapsulates a specific task, e.g. driving a motor, by keeping track of all necessary parameters and handling events (including instructions by external sources). The currently available modules along a short description can be found [below](#Modules). Details about the communication protocol are described on the [module design page](Module-Design). 
 
@@ -25,7 +25,7 @@ Setting up a specific component poses three particular challenges:
 3. configure modules
 
 # Firmware
-The firmware is the software that gets installed on the ESP32 and handles all interactions with the server and the hardware. It comes as a pre-compiled binary file that needs to be flashed onto the ESP32 prior to use. The firmware is hardware specific only in the way that different versions are needed for a specific types of dev board to accomodate major board differences like pin configurations. Other than the board type no further adjustment to the firmware have to be made, every other adjustment to fit the experiment is done by configuring the settings of the ESP32. Essentially, after the firmware has been flashed, modules can be added, deleted or edited by simply changing the settings.
+The firmware is the software that gets installed on the ESP32 and handles all interactions with the server and the hardware. It comes as a pre-compiled binary file that needs to be flashed onto the ESP32 prior to use. The firmware is hardware specific only in the way that different versions are needed for a specific types of dev board to accommodate major board differences like pin configurations. Other than the board type no further adjustment to the firmware have to be made, every other adjustment to fit the experiment is done by configuring the settings of the ESP32. Essentially, after the firmware has been flashed, modules can be added, deleted or edited by simply changing the settings.
 
 You can find a short guide to [flash a pre-compiled binary](getting-started) in our guide section or you can compile the binary yourself using platform.io by cloning this repository (_recommended for experienced users only_).
 

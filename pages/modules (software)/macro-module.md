@@ -37,10 +37,10 @@ A [command](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events#c
 |   xxxx  | String| –  |activate the specified state|
 |   wait  |integer| ≥ -1 |wait for the specified time (in ms) before resuming to execute commands; -1 means stop waiting; 0 means waiting indefinetly|
 | listen  | String| –  |set a controlId to listen for, interrupting a wait when the specified module signals _ready_<a href="#note4" id="note4ref"><sup>[4]</sup></a>|
-| complete<a href="#note5" id="note5ref"><sup>[5]</sup></a>|integer| ≥ 0  |wait for the _ready_<a href="#note4"><sup>[4]</sup></a> signal of the last controlId or for the specified timeout (in ms), whatever occurs first; 0 means waiting indefinetly|
+| complete<a href="#note5" id="note5ref"><sup>[5]</sup></a>|integer| ≥ 0  |wait for the _ready_<a href="#note4"><sup>[4]</sup></a> signal of the last controlId or for the specified timeout (in ms), whatever occurs first; 0 means waiting indefinitely|
 
-4. <a id="note4" href="#note4ref">↑</a>while the module is waiting, it will listen for both internal _ready_ events or status events containing the field `"busy":false`. If one of these occur, it will resume normal operation. As a result the controlId that is waited for does not need to be located on the same hardware, but needs to emmit a status containing the busy field in case it is not (i.e. output, servo motor, stepper motor, macro).  
-5. <a id="note4" href="#note4ref">↑</a>this command should only be used from the module itself, calling it from outside will lead to undefined behavior. Essentially a shorthand for the combination of `"listen":lastId` with `"wait":duration` -- currently the only methode that determines _lastId_ automatically.
+4. <a id="note4" href="#note4ref">↑</a>while the module is waiting, it will listen for both internal _ready_ events or status events containing the field `"busy":false`. If one of these occur, it will resume normal operation. As a result the controlId that is waited for does not need to be located on the same hardware, but needs to emit a status containing the busy field in case it is not (i.e. output, servo motor, stepper motor, macro).  
+5. <a id="note4" href="#note4ref">↑</a>this command should only be used from the module itself, calling it from outside will lead to undefined behavior. Essentially a shorthand for the combination of `"listen":lastId` with `"wait":duration` -- currently the only method that determines _lastId_ automatically.
 
 # Status
 ```json

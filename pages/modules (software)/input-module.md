@@ -1,20 +1,20 @@
 # Description
-Uses a specified input pin to continually aquire, convert and monitor the voltage applied. The input is averaged by default, with 500 to 1000 ms usually sufficient to cancel out noise on the ADC. Voltage values are delivered as double, this datatype is maintained through all conversions. Several conversion options are available, up to 16 conversions can be applied sequentially. The converted input can be checked for boundary violations, which will trigger an internal event that other modules can react on.
+Uses a specified input pin to continually acquire, convert and monitor the voltage applied. The input is averaged by default, with 500 to 1000 ms usually sufficient to cancel out noise on the ADC. Voltage values are delivered as double, this datatype is maintained through all conversions. Several conversion options are available, up to 16 conversions can be applied sequentially. The converted input can be checked for boundary violations, which will trigger an internal event that other modules can react on.
 
 # Settings
 |     setting    |  type |range|description|
 |:--------------:|:-----:|:---:|:----------|
 |   averageTime  |integer| ≥ 0 |average interval (in ms) that the voltage will be averaged for|
-|   updateTime   |integer| ≥ 0 |interval (in ms) between datapoints when streaming (converted) values to the server|
+|   updateTime   |integer| ≥ 0 |interval (in ms) between data points when streaming (converted) values to the server|
 |      pin       |integer| > 0 |number of the pin the voltage is applied to<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 |  rangeChecking |boolean| – |module will check for boundary violations of the converted value if _true_|
-|deadMicroSeconds|integer| ≥ 0 |time in microseconds tha a range check will **not** accur for after a boundary violation was detected|
+|deadMicroSeconds|integer| ≥ 0 |time in microseconds that a range check will **not** occur for after a boundary violation was detected|
 |     loBound    |integer| – |lower boundary of the value range, lower values will trigger a boundary violation<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
 |     hiBound    |integer| – |higher boundary of the value range, higher values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a>|
 |    isBinary    |boolean| – |if true a boundary violation will only be detected if the previous violation was of the opposite type|
 
 1. <a href="#note1ref" id="note1">↑</a>not available for all pins: ADC2 is cannot be used when WiFi is active. Check for the specific pinout of the board in use.  
-2. <a href="#note2ref" id="note2">↑</a>boundary violations will not occur if `rangeChecking` is _false_ or if a violation already occured within the time frame of `deadMicroSeconds`. Additionally, if `isBinary` is _true_, a violation will not occur if the same boundary was violated last (i.e. a high boundary will only be recognized if the last violation was a low boundary and vice versa) -- it will effectively turn the input into a binary.
+2. <a href="#note2ref" id="note2">↑</a>boundary violations will not occur if `rangeChecking` is _false_ or if a violation already occurred within the time frame of `deadMicroSeconds`. Additionally, if `isBinary` is _true_, a violation will not occur if the same boundary was violated last (i.e. a high boundary will only be recognized if the last violation was a low boundary and vice versa) -- it will effectively turn the input into a binary.
 
 # Command Keys
 
@@ -39,8 +39,8 @@ Uses a specified input pin to continually aquire, convert and monitor the voltag
 Note that inputState always holds the last converted value, unless `isBinary` is _true_. In that case, _false_ will be reported if the last boundary violation was for the lower boundary instead (and _true_ if it was for the upper boundary).
 
 # Events
-* `input trigger low` – issued when a value (after conversion) lower than `loBound` is measured. Event does not occure if `rangeChecking` is _false_, an input event already occured within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was low before 
-* `input trigger high` – issued when a value (after conversion) lower than `hiBound` is measured. Event does not occure if `rangeChecking` is _false_, an input event already occured within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was high before
+* `input trigger low` – issued when a value (after conversion) lower than `loBound` is measured. Event does not occur if `rangeChecking` is _false_, an input event already occurred within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was low before 
+* `input trigger high` – issued when a value (after conversion) lower than `hiBound` is measured. Event does not occur if `rangeChecking` is _false_, an input event already occurred within the time defined by `deadMicroSeconds` or if `isBinary` is _true_ and the output was high before
 
 # Conversions
 Several conversion modules to convert the voltage to a different value are available. Conversions will be carried out in the order they are entered. Available conversions:

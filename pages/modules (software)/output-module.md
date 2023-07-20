@@ -10,8 +10,8 @@ Manages the state and operation of an output pin and reports changes to the serv
 |frequency|integer|  > 0  | frequency (in Hz)<a href="#note2" id="note2ref"><sup>[2]</sup></a> to use for the PWM|
 | infoLED | String|  –  | controlId of a LED, module will instruct LED to indicate if changes were made by a user<a href="#note3" id="note3ref"><sup>[3]</sup></a>|
 
-1. <a href="#note1ref" id="note1">↑</a>PWM channel 0 and 1 must not be used if a camera module is present, otherwhise the camera will not function properly.  
-2. <a href="#note2ref" id="note2">↑</a>Might not work with all frequencies and is highly dependend on a fast switching output (hardware). Make sure your output can follow the specified frequency.  
+1. <a href="#note1ref" id="note1">↑</a>PWM channel 0 and 1 must not be used if a camera module is present, otherwise the camera will not function properly.  
+2. <a href="#note2ref" id="note2">↑</a>Might not work with all frequencies and is highly dependent on a fast switching output (hardware). Make sure your output can follow the specified frequency.  
 3. <a href="#note3ref" id="note3">↑</a>Defaults to an empty String, in which case no attempts to operate the LED will be made.
 
 # Command Keys

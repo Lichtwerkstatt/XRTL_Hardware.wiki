@@ -1,4 +1,4 @@
-Because the firmware is entirely modular, the ESP32 needs to be told which hardware to initialize by reading the settings from flash memory. Settings are stored and read using LittleFS. It is formated as a single JSON file in which all necessary information is contained.
+Because the firmware is entirely modular, the ESP32 needs to be told which hardware to initialize by reading the settings from flash memory. Settings are stored and read using LittleFS. It is formatted as a single JSON file in which all necessary information is contained.
 
 # Module Type and Initialization
 Each key value pair in the highest hierarchy of the JSON file represents one module, with the key being the controlId of the module and the value being a nested JSON object containing the specific module settings. The module type is stored therein attached to the key `type` and formatted as an integer value. The integer represents the module type:
@@ -75,7 +75,7 @@ Since the input module might contain type conversions that may be added dynamica
 }
 ```
 # Macro Module
-Another module type that can be appended dynamically is the macro module. States are are stored under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another command, which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse_ that can switch an infoLED between continous cycle and pulse.
+Another module type that can be appended dynamically is the macro module. States are stored under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another command, which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse_ that can switch an infoLED between continuous cycle and pulse.
 ```json
 {
     "type": 8,

@@ -20,6 +20,8 @@ No permanent settings, camera settings can be adjusted during operation.
 | frameSize |integer| (5, 13) |set the frame size to the specified value|
 
 details of the available options for the frame size -- note that 7 and 11 are not permitted and will throw an error
+<div align=center>
+
 |  value  |  name   |frame size |
 |:-------:|:-------:|:---------:|
 |   5     |   QVGA  |320 x 140  |
@@ -29,6 +31,8 @@ details of the available options for the frame size -- note that 7 and 11 are no
 |  10     |   XGA   |1024 x 768 |
 |  12     |   SXGA  |1280 x 1024|
 |  13     |   UXGA  |1600 x 1200|
+
+</div>
 
 # Status
 ```json

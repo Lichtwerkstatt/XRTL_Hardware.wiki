@@ -4,7 +4,7 @@ Manages, drives and tracks the position of a 4 phase stepper motor. Essentially 
 # Settings
 |  name  |  type |range|description|
 |:------:|:-----:|:---:|:----------|
-| accell |integer| > 0 | accelleration of the motor in steps/s<sup>2</sup>|
+| accell |integer| > 0 | acceleration of the motor in steps/s<sup>2</sup>|
 |  speed |integer| > 0 | maximum speed of the motor in steps/s|
 |position|integer| – | current position of the motor in steps|
 | minimum|integer| – | lower end of the step range, the motor will not go lower than this<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
@@ -13,7 +13,7 @@ Manages, drives and tracks the position of a 4 phase stepper motor. Essentially 
 | infoLED| String| – | controlId of a led module. Module will instruct led to indicate if a user made changes<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
 | pin[4] |integer| > 0 | output pins used to control the stepper motor <a href="#note3" id="note3ref"><sup>[3]</sup></a>|
 
-1. <a id="note1" href="#note1ref">↑</a>The only excemption to this is the initialization of the motor, where the limits are ignored. This can be used to drive the motor against a physical barrier for a quick and dirty "calibration"  
+1. <a id="note1" href="#note1ref">↑</a>The only exemption to this is the initialization of the motor, where the limits are ignored. This can be used to drive the motor against a physical barrier for a quick and dirty "calibration"  
 2. <a id="note2" href="#note2ref"><b>↑</b></a>Defaults to an empty String, in which case no attempts to operate the LED will be made.  
 3. <a id ="note3" href="#note3ref">↑</a>For a 28BYJ-48 stepper one of the following two pin configurations are recommended:
 <div align=center>
@@ -54,4 +54,4 @@ Manages, drives and tracks the position of a 4 phase stepper motor. Essentially 
 
 # Events
 * `busy` – emitted when the module is starting to move a motor
-* `ready` – emmitted when the target position has been reached
+* `ready` – emitted when the target position has been reached

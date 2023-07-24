@@ -1,6 +1,6 @@
 Internal Events are used to propagate state changes of a module to other modules on the same hardware. Every event includes the following 2 pieces of information:
-1. `eventId` -- integer, identifies category of the condition that occured
-2. `sourceId` -- String, ID of the module issueing the event.
+1. `eventId` -- integer, identifies category of the condition that occurred
+2. `sourceId` -- String, ID of the module issuing the event.
 Internal events do not get forwarded to the socket server and are therefore only available to modules that share the same ESP32. However, Custom event Hooks can be created to execute commands when events occur.
 
 Due to the `eventId` being somewhat limited in the information it can carry, internal events are used for syncing major information with other modules on the same hardware. For more structured/verbose information [socket events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events) should be used.
@@ -30,16 +30,16 @@ Due to the `eventId` being somewhat limited in the information it can carry, int
 
 </div>
 
-1. <a id="note1" href="#note1ref">↑</a>modules can signal `busy` on timed actions or while moving to indicate they are not ready to receive the next command. Followed by `ready` once the modul is available again.  
-2. <a id="note2" href="#note2ref">↑</a>used by the module manager to sync the debug state accross all modules
+1. <a id="note1" href="#note1ref">↑</a>modules can signal `busy` on timed actions or while moving to indicate they are not ready to receive the next command. Followed by `ready` once the module is available again.  
+2. <a id="note2" href="#note2ref">↑</a>used by the module manager to sync the debug state across all modules
 
 # Custom Event Hooks
 In order to automate tasks on certain conditions, every `ESP32` can hold up to 16 custom event hooks that each hold a single [command](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events#Command). In order for a command to be activated, 2 conditions that constitute the event hook must be met:
 1. `listeningId`: the event hook only reacts if the module issuing the event matches this exactly (wildcard `*` allows for any `sourceId` to satisfy this check)
-2. `eventId`: the event type of the occuring event
+2. `eventId`: the event type of the occurring event
 
 # Managing Event Hooks
-In order to edit, add or delete event hooks, connect the ESP32 via serial interface and start the setup routine by sending the text `setup` over the interface. The firmware will then list the currently initialized modules and some managment options. Choose the option to manage internal events by sending `i` over the interface. The listed event hooks can then be edited or remoded or entirely new ones created. The following information is needed for every event hook:
+In order to edit, add or delete event hooks, connect the ESP32 via serial interface and start the setup routine by sending the text `setup` over the interface. The firmware will then list the currently initialized modules and some management options. Choose the option to manage internal events by sending `i` over the interface. The listed event hooks can then be edited or removed or entirely new ones created. The following information is needed for every event hook:
 
 |Name        |Type                                       |Description                                                                          |
 |:----------:|:-----------------------------------------:|:------------------------------------------------------------------------------------|

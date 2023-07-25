@@ -3,7 +3,8 @@
 
 ## Guides
 - [Hardware](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Hardware)
-- [Firmware](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Getting-Started)
+- [Firmware](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Flashing-Firmware)
+- [Settings](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Edit-Settings)
 - [Automation](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Automation)
 
 ## Principle of Operation

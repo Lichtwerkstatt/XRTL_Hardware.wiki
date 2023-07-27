@@ -16,7 +16,7 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 
 * Follow the instructions to add, delete, swap or edit modules
 * Each action comes with a set of available options that are always printed on the serial monitor
-* Send the letter or number of the setting you wish to access over the serial monitor (line must terminate with \n)
+* Send the letter or number of the setting you wish to access over the serial monitor (line must terminate with `\n`)
 <div align=center><picture align=center>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_stepper.png">

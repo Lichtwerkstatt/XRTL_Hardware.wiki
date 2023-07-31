@@ -21,7 +21,7 @@ This form of communication does not fully rely on the socket server. If a module
 ]
 ```
 
-**1.**<a href="#note1ref" id="note1">↑</a> The only exception is `*`: This wildcard is accepted by _any_ module. This should be used sparsely and only for very specific tasks that need to address all modules simultaneously.
+1. <a href="#note1ref" id="note1">↑</a> The only exception is `*`: This wildcard is accepted by _any_ module. This should be used sparsely and only for very specific tasks that need to address all modules simultaneously.
 ## Status
 A module will send a status message whenever a relevant change occurs, when it (re-)connects to the server or when the status is requested from the server. The payload of the status event contains two entries, the `controlId` of the sending module and the current `status` of that module. Contents of the status vary depending on the module type and can be found on the individual sites of the module.
 ```json

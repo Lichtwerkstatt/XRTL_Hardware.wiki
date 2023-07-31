@@ -47,7 +47,7 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 
 </div></picture>
 
-* The device restarts and starts sending numerous messages via the serial interface, detailing the function of the modules
+* The device restarts and sends numerous messages via the serial interface, detailing the function of the modules
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success.png">

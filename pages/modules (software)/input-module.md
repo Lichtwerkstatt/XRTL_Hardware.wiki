@@ -57,7 +57,7 @@ A simple voltage divider is used to calculate the (variable) resistance connecte
 
 ## Thermistor
 A measured resistance of a [Thermistor (NTC)](https://en.wikipedia.org/wiki/Thermistor) is converted into a temperature. Known parameters of the NTC need to be provided.
-* `tempNormal` – normal temperature at which the normal resistance of the NTC was measured. Unit of measurement must be same as for beta and relative to absolute zero. Output unit is determined by this (use Kelvin or Rankine).
+* `tempNormal` – normal temperature at which the normal resistance of the NTC was measured. Unit of measurement must be same as for beta and relative to absolute zero. Output unit is determined by this (use Kelvin ... or Rankine if you absolutely must use Fahrenheit).
 * `resNormal` – normal resistance of the NTC at normal temperature. Unit of measurement must be same as for the input resistance.
 * `beta` – beta value of the NTC. Unit of measurement must match that of the normal temperature.
 

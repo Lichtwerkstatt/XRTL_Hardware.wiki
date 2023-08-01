@@ -20,7 +20,8 @@ Often the USB communication with an ESP32 dev board out of the box is not possib
 * Press `...`, navigate to and select the downloaded binary
 * Select the binary for upload and use `0x0` as target offset
 * Check `DoNotChgBin`
-* Select correct COM port and set BAUD rate to 460800
+* Select the appropriate COM port (depends on System/USB port)
+* set BAUD rate to 460800
 <div align = center>
 
 ![screenshot flash settings](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/FlashFirmware.png)

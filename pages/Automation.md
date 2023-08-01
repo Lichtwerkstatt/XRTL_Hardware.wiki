@@ -56,7 +56,7 @@ Now that all necessary information are gathered, we can define a macro module na
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_lightSource.png">
-<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_lightSource.png">
+<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_lightSource_arduino.png">
 
 </div></picture>
 
@@ -74,7 +74,7 @@ Start by creating the state
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_state_unfiltered.png">
-<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_state_unfiltered.png">
+<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_state_unfiltered_arduino.png">
 
 </div></picture>
 
@@ -83,7 +83,7 @@ Add all commands one by one
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_command.png">
-<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_command.png">
+<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_command_arduino.png">
 
 </div></picture>
 

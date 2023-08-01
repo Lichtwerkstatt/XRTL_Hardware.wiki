@@ -56,7 +56,7 @@ Now that all necessary information is gathered, we can define a macro module nam
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_lightSource.png">
-<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_lightSource_arduino.png">
+<img alt="screenshot adding macro module" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_lightSource_arduino.png">
 
 </div></picture>
 
@@ -74,7 +74,7 @@ Start by creating the state
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_state_unfiltered.png">
-<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_state_unfiltered_arduino.png">
+<img alt="screenshot adding macro state" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_state_unfiltered_arduino.png">
 
 </div></picture>
 
@@ -83,12 +83,12 @@ Add all commands one by one
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_command.png">
-<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_command_arduino.png">
+<img alt="screenshot adding command to state" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_command_arduino.png">
 
 </div></picture>
 
 
-Note that after each movement command the macro module instructs itself to wait for the completion of the last command, i.e. it will wait for the last controlId to give a `ready` signal either by internal events or by emitting a status (the servos do _not_ need to be located on the same hardware). This effectively avoids moving both servos simultaneously. It also means the macro module will only report back to the server with its final state once all motors finished moving or timed out.
+Note that after each movement command the macro module instructs itself to wait for the completion of the last command, i.e. it will wait for the last controlId to give a `ready` signal either by internal events or by emitting a status (as a result the servos do _not_ need to be located on the same hardware). This effectively avoids moving both servos simultaneously. It also means the macro module will only report back to the server with its final state once all motors finished moving or timed out.
 
 ## Macro Activation
 To activate one of the 4 states it suffices to send a single command to the module:
@@ -146,6 +146,37 @@ With these settings, the module will only issue an internal event if the voltage
 |input      |10        |input    |getStatus  |true         |
 |input      |11        |input    |getStatus  |true         |
 
+Do not forget to restart to save the changes you just made!
+
+<div align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_access_internal.png">
+<img alt="screenshot accessing internal events" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_access_internal_arduino.png">
+
+</div></picture>
+
+<div align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_internal.png">
+<img alt="screenshot adding internal event" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_internal_arduino.png">
+
+</div></picture>
+
+<div align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_internal_command.png">
+<img alt="screenshot adding command to internal event" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_internal_command_arduino.png">
+
+</div></picture>
+
+<div align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt.png">
+<img alt="screenshot setup restart" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_prompt_arduino.png">
+
+</div></picture>
+
+
 Now the input module will be instructed to report its status to the server whenever the state changes, for example when the button is pressed:
 ```json
 [
@@ -173,4 +204,3 @@ Another example is a combination of the previously described [macros](#macro-usa
 |listeningId|event type|controlId      |control key|control value|
 |:---------:|:--------:|:-------------:|:---------:|:-----------:|
 |input      |11        |lightSource    |state      |unfiltered   |
-

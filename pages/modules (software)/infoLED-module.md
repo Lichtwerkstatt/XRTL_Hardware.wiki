@@ -30,11 +30,11 @@ While the ESP32 is still establishing the connection to the server, all infoLED 
 
 <div align=center>
 
-|color pattern             |meaning                                        |
-|:------------------------:|:----------------------------------------------|
-|constant red              |WiFi disconnected                              |
-|constant yellow           |WiFi connected, socket.io disconnected         |
-|flashing yellow           |socket.io connected, waiting for authentication|
-|constant green, then off  |socket.io authenticated                        |
+|color pattern                                  |meaning                                        |
+|:---------------------------------------------:|:----------------------------------------------|
+|constant red $\color{red}\bullet$              |WiFi disconnected                              |
+|constant yellow $\color{orange}\bullet$        |WiFi connected, socket.io disconnected         |
+|flashing yellow $\color{orange}\bullet$        |socket.io connected, waiting for authentication|
+|constant green $\color{green}\bullet$, then off|socket.io authenticated                        |
 
 </div>

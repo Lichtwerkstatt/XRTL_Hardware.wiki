@@ -146,8 +146,7 @@ With these settings, the module will only issue an internal event if the voltage
 |input      |10        |input    |getStatus  |true         |
 |input      |11        |input    |getStatus  |true         |
 
-Do not forget to restart to save the changes you just made!
-
+Access the internal events:
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_access_internal.png">
@@ -155,6 +154,7 @@ Do not forget to restart to save the changes you just made!
 
 </div></picture>
 
+Add a new event hook:
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_internal.png">
@@ -162,12 +162,15 @@ Do not forget to restart to save the changes you just made!
 
 </div></picture>
 
+Define the command connected to the event:
 <div align=center><picture>
 
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_internal_command.png">
 <img alt="screenshot adding command to internal event" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_internal_command_arduino.png">
 
 </div></picture>
+
+Do not forget to restart to save the changes you just made!
 
 <div align=center><picture>
 

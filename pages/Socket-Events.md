@@ -56,13 +56,13 @@ Binary events are used to stream data from modules that continuously generate da
 In case a module encounters a command, value or situation outside its defined parameters, it will issue a report to the server containing the error type `errnr` and a short description `errmsg`. Furthermore, every error message starts with `[controlId]` to identify the module throwing the error. Note that some modules may have IDs that are not unique globally if they are not supposed to react on command events (e.g. socket and WiFi modules).
 |errnr|         name              |description/cause|
 |:---:|:-------------------------:|:----------------|
-|  0  |deserialization failed     |The ESP received a message that it could not interpret. Either the transport does not work properly or there is noise on the USB interface|
+|  0  |deserialization failed     |The ESP received a message that it could not interpret. Either the transport does not work as intended or there is noise on the USB interface|
 |  1  |field is null              |A field in the JSON formatted message was mandatory (e.g. `controlId` in a `command`) but could not be found                               |
 |  2  |wrong type                 |A key value pair was found, but the value had an unexpected type for the key (e.g. a string instead of a float) and could not be converted |
 |  3  |out of bounds              |The command was received and accepted, but led to a target state outside the defined parameter range. It was constrained to the valid parameter range.|
 |  4  |hardware failure           |Hardware not working as expected. Might be a settings problem (wrong pin) or connection/hardware communication failing (e.g. camera not connected properly).|
 |  5  |disconnected               |An action was requested that the current connection state does not allow for. _internal use only_|
-|  6  |busy                       |The module is currently carrying out a task and only accepts certain commands like `stop` (the received command was rejected)|
+|  6  |busy                       |The module is currently carrying out a task and only accepts high priority commands like `stop` (the received command was rejected)|
 
 ```json
 [

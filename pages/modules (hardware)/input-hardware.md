@@ -22,4 +22,4 @@ As the input is limited to measuring voltages, a variable resistance can only be
 
 ## Thermistor
 [Thermistors](https://en.wikipedia.org/wiki/Thermistor) are cheap components and therefore quite common ways to measure temperatures. Their resistance significantly depends on the temperature, which is why it can be used as a proxy to measure temperature.  
-To carry out a measurement, first the [resistance](#measuring-resistance) needs to be evaluated. This resitance can then be converted to a temperature.
+To carry out a measurement, first the [resistance](#measuring-resistance) needs to be evaluated. This resitance can then be converted to a temperature, if the normal temperature, normal resistance and temperature coefficient are provided.

@@ -51,7 +51,7 @@ Additionally, the servo position of the light sources (servo1) and the filter (s
 |blue led  |60             |0              |
 
 ## Adding A Macro Module
-Now that all necessary information are gathered, we can define a macro module named `lightSource` containing 4 states, one for each experimental state. For each state 4 commands are needed to achieve the positions defined above.
+Now that all necessary information is gathered, we can define a macro module named `lightSource` containing 4 states, one for each experimental state. For each state 4 commands are needed to achieve the positions defined above.
 
 <div align=center><picture>
 

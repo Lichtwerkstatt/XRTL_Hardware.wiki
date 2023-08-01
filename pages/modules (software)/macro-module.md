@@ -40,7 +40,7 @@ A [command](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events#c
 | complete<a href="#note5" id="note5ref"><sup>[5]</sup></a>|integer| ≥ 0  |wait for the _ready_<a href="#note4"><sup>[4]</sup></a> signal of the last controlId or for the specified timeout (in ms), whatever occurs first; 0 means waiting indefinitely|
 
 4. <a id="note4" href="#note4ref">↑</a>while the module is waiting, it will listen for both internal _ready_ events or status events containing the field `"busy":false`. If one of these occur, it will resume normal operation. As a result the controlId that is waited for does not need to be located on the same hardware, but needs to emit a status containing the busy field in case it is not (i.e. output, servo motor, stepper motor, macro).  
-5. <a id="note4" href="#note4ref">↑</a>this command should only be used from the module itself, calling it from outside will lead to undefined behavior. Essentially a shorthand for the combination of `"listen":lastId` with `"wait":duration` -- currently the only method that determines _lastId_ automatically.
+5. <a id="note5" href="#note5ref">↑</a>this command should only be used from the module itself, calling it from outside will lead to undefined behavior. Essentially a shorthand for the combination of `"listen":lastId` with `"wait":duration` -- currently the only method that determines _lastId_ automatically.
 
 # Status
 ```json
@@ -53,7 +53,9 @@ A [command](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events#c
 ```
 
 * `busy` – boolean, indicates that the module is currently in the process of activating a state when true
-* `xxxx` – String, identifier of the current state
+* `xxxx` – String, identifier of the current state<a href="#note6" id="note6ref"><sup>[6]</sup></a>
+
+6. <a id="note6" href="#note6ref">↑</a> reads `aborted` if the state execution was stopped before completion
 
 # Events
 * `busy` – occurs when a state is activating and the module is currently in the process of executing commands or waiting for a timed condition

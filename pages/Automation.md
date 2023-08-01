@@ -56,7 +56,7 @@ Now that all necessary information are gathered, we can define a macro module na
 |servo2     |moveTo     |0            |remove filter                            |
 |lightSource|complete   |5000         |wait for servo, 5 s timeout              |
 
-Note that after each movement command the macro module instructs itself to wait for the completion of the last command, i.e. it will wait for the last controlId to give a `ready` signal either by internal events or by emitting a status (the servos do _not_ need to be located on the same hardware). This effectively avoids moving both servos simultaneously. It also means the macro module will only report back to the server with its final state once all motors finished moving.
+Note that after each movement command the macro module instructs itself to wait for the completion of the last command, i.e. it will wait for the last controlId to give a `ready` signal either by internal events or by emitting a status (the servos do _not_ need to be located on the same hardware). This effectively avoids moving both servos simultaneously. It also means the macro module will only report back to the server with its final state once all motors finished moving or timed out.
 
 To activate one of the 4 states it suffices to send a single command to the module:
 ```json

@@ -4,7 +4,9 @@ In certain cases an action or a series of actions might be required whenever a c
 
 Using this basic principles, most simple and common automation usecases are covered. Below are 3 examples showing how to approach using either events, macros or a combination of both.
 # Macro Usage
-Whenever several actuators work together to achieve a certain state of the experiment, macros are the way to go. Imagine the following situation:  
+Whenever several actuators work together to achieve a certain state of the experiment, macros are the way to go.
+## Example: Light Source Selection
+Imagine the following situation:  
 ``` mermaid
 graph LR
     subgraph source[light source]
@@ -48,7 +50,20 @@ Additionally, the servo position of the light sources (servo1) and the filter (s
 |red led   |30             |0              |
 |blue led  |60             |0              |
 
-Now that all necessary information are gathered, we can define a macro module named `lightSource` containing 4 states, one for each experimental state. For each state 4 commands are needed to achieve the positions defined above. All states only differ by the servo position, here by the example of the first state `unfiltered`:
+## Adding A Macro Module
+Now that all necessary information are gathered, we can define a macro module named `lightSource` containing 4 states, one for each experimental state. For each state 4 commands are needed to achieve the positions defined above.
+
+<div align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_lightSource.png">
+<!--
+<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success_arduino.png">
+-->
+
+</div></picture>
+
+## Adding States to the Macro
+All states only differ by the servo position, here by the example of the first state `unfiltered`:
 |controlId  |control key|control value|purpose|
 |:---------:|:---------:|:-----------:|:------|
 |servo1     |moveTo     |0            |bring broad band light source in position|
@@ -56,8 +71,32 @@ Now that all necessary information are gathered, we can define a macro module na
 |servo2     |moveTo     |0            |remove filter                            |
 |lightSource|complete   |5000         |wait for servo, 5 s timeout              |
 
+Start by creating the state
+
+<div align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_state_unfiltered.png">
+<!--
+<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success_arduino.png">
+-->
+
+</div></picture>
+
+Add all commands one by one
+
+<div align=center><picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/automation_add_command.png">
+<!--
+<img alt="screenshot setup success" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/setup_return_success_arduino.png">
+-->
+
+</div></picture>
+
+
 Note that after each movement command the macro module instructs itself to wait for the completion of the last command, i.e. it will wait for the last controlId to give a `ready` signal either by internal events or by emitting a status (the servos do _not_ need to be located on the same hardware). This effectively avoids moving both servos simultaneously. It also means the macro module will only report back to the server with its final state once all motors finished moving or timed out.
 
+## Macro Activation
 To activate one of the 4 states it suffices to send a single command to the module:
 ```json
 [

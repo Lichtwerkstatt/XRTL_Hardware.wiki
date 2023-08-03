@@ -143,8 +143,8 @@ First, `input` needs to be configured with suitable thresholds. The lower voltag
 With these settings, the module will only issue an internal event if the voltage changes from `low` to `high` or vice versa, suitable events we can now react on. We define 2 event hooks, one for each state of the button:
 |listeningId|event type|controlId|control key|control value|
 |:---------:|:--------:|:-------:|:---------:|:-----------:|
-|input      |10        |input    |getStatus  |true         |
-|input      |11        |input    |getStatus  |true         |
+|input      |8         |input    |getStatus  |true         |
+|input      |9         |input    |getStatus  |true         |
 
 Access the internal events:
 <div align=center><picture>
@@ -206,4 +206,4 @@ One usecase is if several actuators should move into a neutral position whenever
 Another example is a combination of the previously described [macros](#macro-usage) and [events](#event-usage) by moving the light source into the `unfiltered` position whenever the button is pressed. This only requires one event hook:
 |listeningId|event type|controlId      |control key|control value|
 |:---------:|:--------:|:-------------:|:---------:|:-----------:|
-|input      |11        |lightSource    |state      |unfiltered   |
+|input      |9         |lightSource    |state      |unfiltered   |

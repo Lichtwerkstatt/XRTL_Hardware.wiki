@@ -88,7 +88,7 @@ Add all commands one by one
 </div></picture>
 
 
-Note that after each movement command the macro module instructs itself to wait for the completion of the last command, i.e. it will wait for the last controlId to give a `ready` signal either by internal events or by emitting a status (as a result the servos do _not_ need to be located on the same hardware). This effectively avoids moving both servos simultaneously. It also means the macro module will only report back to the server with its final state once all motors finished moving or timed out.
+Note that after each movement command the macro module instructs itself to wait for the completion of the last command, i.e. it will wait for the last controlId to give a `ready` signal either by internal events or by emitting a status (the servos are not necessarily located on the same ESP32). This effectively avoids moving both servos simultaneously. It also means the macro module will only report back to the server with its final state once all motors finished moving or timed out.
 
 ## Macro Activation
 To activate one of the 4 states it suffices to send a single command to the module:

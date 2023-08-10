@@ -41,7 +41,7 @@ An electrical current cannot be measured directly, instead the voltage drop acro
 ```math
        I = U \cdot \frac{1}{R_\mathrm{ref}}
 ```
-simply [multiply](input-module#multiplication) the voltage with $1 / R_\mathrm{ref}$, i.e. use the _inverse_ resistance as multiplicator.
+simply [multiply](input-module#multiplication) the voltage with $1 / R_\mathrm{ref}$, i.e. use the _inverse_ resistance as multiplicator. Note that the expected value for $U$ should not exceed $3\,\mathrm{V}$.
 
 ## Thermistor
 [Thermistors](https://en.wikipedia.org/wiki/Thermistor) are cheap components and therefore quite common ways to measure temperatures. Their resistance significantly depends on the temperature, which is why it can be used as a proxy to measure temperature.  

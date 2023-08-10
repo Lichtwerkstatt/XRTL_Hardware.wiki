@@ -20,6 +20,13 @@ It is a good idea to limit the current to about $`10 \, \mathrm{mA}`$ and the ma
 ## Measuring Resistance
 As the input is limited to measuring voltages, a variable resistance can only be evaluated indirectly, by using both a reference voltage and a reference resistor. Up to a few $\mathrm{k\Omega}$ this can be done conveniently using a [voltage divider](#voltage-divider) with the reference voltage $`U_0 = 3.3 \, \mathrm{V}`$ and the reference resistor $R_1 = R_\mathrm{ref}$. By using the resistor to measure/evaluate instead of $R_2$, the resistance can be calculated as $R = \frac{U_0 - U}{U} R_\mathrm{ref} = \left(\frac{U_0}{U} - 1 \right) R_\mathrm{ref}$. For maximum accuracy the reference resistor should be chosen considering the maximum expected resistance $R_\mathrm{max}$ and minimum expected resistance $R_\mathrm{min}$ so that $R_\mathrm{ref} = \sqrt{0.5 \cdot R_\mathrm{max} \cdot R_\mathrm{min}}$. Furthermore the maximum current of $`10 \, \mathrm{mA}`$ should never be exceeded, 
 
+## Measruing Electrical Current
+An electrical current cannot be measured directly, instead the voltage drop across a known resistor $R_\mathrm{ref}$ caused by the current can be measured. Using the relation
+```math
+       I = U \cdot 1/R_\mathrm{ref}
+```
+simply [multiply](input-module#multiplication) the voltage with $1 / R_\mathrm{ref}$, i.e. use the _inverse_ resistance as multiplicator.
+
 ## Thermistor
 [Thermistors](https://en.wikipedia.org/wiki/Thermistor) are cheap components and therefore quite common ways to measure temperatures. Their resistance significantly depends on the temperature, which is why it can be used as a proxy to measure temperature.  
 To carry out a measurement, first the [resistance](#measuring-resistance) needs to be evaluated. This resitance can then be converted to a temperature, if the normal temperature, normal resistance and temperature coefficient are provided.

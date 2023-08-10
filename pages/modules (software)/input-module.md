@@ -47,14 +47,14 @@ Several conversion modules to convert the voltage to a different value are avail
 
 <div align=center>
 
-|# |conversion                   |
-|-:|:----------------------------|
-|0 |Thermistor (NTC)             |
-|1 |Resistance by voltage divider|
-|2 |Voltage by voltage divider   |
-|3 |Map                          |
-|4 |Offset                       |
-|5 |Multiplication               |
+|# |conversion                                                     |
+|-:|:--------------------------------------------------------------|
+|0 |[Thermistor (NTC)](#thermistor)                                |
+|1 |[Resistance by voltage divider](#resistance-by-voltage-divider)|
+|2 |[Voltage by voltage divider](#voltage-by-voltage-divider)      |
+|3 |[Map](#map)                                                    |
+|4 |[Offset](#offset)                                              |
+|5 |[Multiplication](#multiplication)                              |
 
 </div>
 

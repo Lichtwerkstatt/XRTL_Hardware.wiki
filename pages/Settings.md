@@ -75,7 +75,7 @@ Since the input module might contain type conversions that may be added dynamica
 }
 ```
 # Macro Module
-Another module type that can be appended dynamically is the macro module. States are stored under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another command, which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse_ that can switch an infoLED between continuous cycle and pulse.
+Another module type that can be appended dynamically is the macro module. States are stored under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another [command](Socket-Events#command), which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse_ that can switch an infoLED between continuous cycle and pulse.
 ```json
 {
     "type": 8,
@@ -87,6 +87,12 @@ Another module type that can be appended dynamically is the macro module. States
         "off":                       <- no commands
         [
             {
+                "id": "infoLED",
+                "hold": false        <- do not keep LED powered after pattern
+            },
+            {
+                "id": "infoLED",
+                "const": 0           <- immediately end pattern
             }
         ]
         "cycle":                     <- instruct infoLED to show a cycle pattern
@@ -123,7 +129,7 @@ Another module type that can be appended dynamically is the macro module. States
 }
 ```
 # Event Hooks
-Command hooks reacting on internal events also can be added dynamically and are stored under the reserved key `internal`, which holds a JSON array. Each element of the array represents one custom event hook including the `type` of the internal event, the controlId of the module the event is `listen`ing for and the `command` that gets send in case the event occurs. In the following example two custom event hooks get defined which listen for high and low input events of a module. They tell the module to send a status to the server if this occurs, effectively mirroring the input state to the server. See the [automation guide](Automation#event-usage) for details how to set up an event hook.
+Commands that execute automatically on specific [internal events](Internal-Events) also can be added dynamically and are stored under the reserved key `internal`, which holds a JSON array. Each element of the array represents one custom event hook including the `type` of the internal event, the controlId of the module the event is `listen`ing for and the `command` that gets send in case the event occurs. In the following example two custom event hooks get defined which listen for high and low input events of a module. They tell the module to send a status to the server if this occurs, effectively mirroring the input state to the server. See the [automation guide](Automation#event-usage) for details how to set up an event hook.
 ```json
 ...,
 "internal":

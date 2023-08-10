@@ -68,7 +68,7 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 mklittlefs -b 4096 -p 256 -s 16384 -c ./data settings.bin
 ```
 * If successful, a new file `settings.bin` has been created in the same location
-* Open the `flash download tool` as described in <a href="Flashing-Firmware#downloadTool">Flash Firmware</a>
+* Open the `flash download tool` as described in [Flash Firmware](Flashing-Firmware#flash-firmware)
 * Press `...` and navigate to the new `settings.bin`
 * Select the binary for upload and use `0x290000` as target offset
-* Upload the file using the same upload settings as in <a href="Flashing-Firmware#downloadTool">Flash Firmware</a>
+* Upload the file using the same upload settings as in [Flash Firmware](Flashing-Firmware#flash-firmware)

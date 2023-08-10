@@ -68,7 +68,7 @@ Since the input module might contain type conversions that may be added dynamica
             "beta": 3750            <- beta value of the thermistor in K, output now in K
         },
         {
-            "type": 3,              <- offset
+            "type": 4,              <- offset
             "offsetValue": -273.15  <- substract 273.15 K, output now in °C
         }
     ]
@@ -129,7 +129,7 @@ Command hooks reacting on internal events also can be added dynamically and are 
 "internal":
     [
         {
-            "type": 10,             <- if a low input event occurs ...
+            "type": 8,              <- if a low input event occurs ...
             "listen": "input",      <- ... and the issuing module is named "input" ...
             "command":
             {
@@ -138,7 +138,7 @@ Command hooks reacting on internal events also can be added dynamically and are 
             }
         },
         {
-            "type": 11,             <- if a high input event occurs ...
+            "type": 9,              <- if a high input event occurs ...
             "listen": "input",      <- ... and the issuing module is named "input" ...
             "command":
             {

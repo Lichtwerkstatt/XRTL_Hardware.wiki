@@ -44,22 +44,35 @@ Note that inputState always holds the last converted value, unless `isBinary` is
 
 # Conversions
 Several conversion modules to convert the voltage to a different value are available. Conversions will be carried out in the order they are entered. Available conversions:
-* [Resistance by voltage divider](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#resistance-by-voltage-divider)
-* [Thermistor (NTC)](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#thermistor)
-* [Map](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#map)
-* [Offset](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#offset)
-* [Multiplication](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/input-module#multiplication)
 
-## Resistance by voltage divider
-A simple voltage divider is used to calculate the (variable) resistance connected to the input. Reference for applied voltage as well as a known resistor are needed.
-* `refVoltage` – voltage in applied to the voltage divider. Unit of measurement must match input value (without conversion: mV)
-* `refResistor` – resistance of the reference resistor. Unit of measurement determines output unit (example: 10 kΩ -> output in kΩ)
+<div align=center>
+
+|# |conversion                   |
+|-:|:----------------------------|
+|0 |Thermistor (NTC)             |
+|1 |Resistance by voltage divider|
+|2 |Voltage by voltage divider   |
+|3 |Map                          |
+|4 |Offset                       |
+|5 |Multiplication               |
+
+</div>
 
 ## Thermistor
 A measured resistance of a [Thermistor (NTC)](https://en.wikipedia.org/wiki/Thermistor) is converted into a temperature. Known parameters of the NTC need to be provided.
 * `tempNormal` – normal temperature at which the normal resistance of the NTC was measured. Unit of measurement must be same as for beta and relative to absolute zero. Output unit is determined by this (use Kelvin ... or Rankine if you absolutely must use Fahrenheit).
 * `resNormal` – normal resistance of the NTC at normal temperature. Unit of measurement must be same as for the input resistance.
 * `beta` – beta value of the NTC. Unit of measurement must match that of the normal temperature.
+
+## Resistance by voltage divider
+A simple voltage divider is used to calculate the (variable) resistance connected to the input. Reference for applied voltage as well as a known resistor are needed.
+* `refVoltage` – voltage in applied to the voltage divider. Unit of measurement must match input value (without conversion: mV)
+* `refResistor` – resistance of the reference resistor. Unit of measurement determines output unit (example: 10 kΩ -> output in kΩ)
+
+## Voltage by voltage divider
+A simple voltage divider with two known resistors is used to break down a larger voltage to a smaller value. The smaller value is measured and converted to the (reconstructed) original voltage.
+* `refOne` – resistance of the first resistor of the voltage divider. Unit of measurement must match with `refTwo`.
+* `refTwo` – resistance of the second resistor of the voltage divider, measured voltage is the voltage drop over this resistor. Unit of measurement must match `refOne`.
 
 ## Map
 Linear conversion of the input value from a specified input range (inMin,inMax) to a specified output range (outMin,outMax).

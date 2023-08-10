@@ -11,7 +11,7 @@ $U_0$ can then be calculated via $U_0 = \frac{R_1 + R_2}{R_2} U = \left( 1 + \fr
        U_0   \hspace{20pt}   &    \circ                                       \\
                              &     \,     |                                   \\
        R_1   \hspace{20pt}   &            █                                   \\
-       U     \hspace{20pt}   &            ├---\,\circ \mathrm{\:\:\: input \: pin}\\
+       U     \hspace{20pt}   &            ├\text{-}\text{-}\text{-}\,\circ \mathrm{\:\:\: input \: pin}\\
        R_2   \hspace{20pt}   &            █                                   \\
 \mathrm{GND} \hspace{20pt}   &            ⏚
 \end{align}
@@ -36,7 +36,7 @@ For maximum accuracy the reference resistor should be chosen considering the max
 ```
 Furthermore the maximum current of $`10 \, \mathrm{mA}`$ should never be exceeded, 
 
-## Measruing Electrical Current
+## Measuring Electrical Current
 An electrical current cannot be measured directly, instead the voltage drop across a known resistor $R_\mathrm{ref}$ caused by the current can be measured. Using the relation
 ```math
        I = U \cdot \frac{1}{R_\mathrm{ref}}

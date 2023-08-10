@@ -82,7 +82,7 @@ Another module type that can be appended dynamically is the macro module. States
     "initState": "led",
     "controlKey": "state",
     "infoLED": "infoLED",
-    "states":                        <- holds states
+    "states":                        <- turn off LED
     {
         "off":                       <- no commands
         [

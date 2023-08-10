@@ -23,7 +23,7 @@ As the input is limited to measuring voltages, a variable resistance can only be
 ## Measruing Electrical Current
 An electrical current cannot be measured directly, instead the voltage drop across a known resistor $R_\mathrm{ref}$ caused by the current can be measured. Using the relation
 ```math
-       I = U \cdot 1/R_\mathrm{ref}
+       I = U \cdot \frac{1}{R_\mathrm{ref}}
 ```
 simply [multiply](input-module#multiplication) the voltage with $1 / R_\mathrm{ref}$, i.e. use the _inverse_ resistance as multiplicator.
 

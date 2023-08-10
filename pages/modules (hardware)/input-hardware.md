@@ -8,10 +8,10 @@ The input pins of the ESP32 can only measure up $`3.3 \, \mathrm{V}`$, which mea
 $U_0$ can then be calculated via $U_0 = \frac{R_1 + R_2}{R_2} U = \left( 1 + \frac{R_1}{R_2} \right) U$.
 ```math
 \begin{align}
-       U_0   \hspace{20pt}   &    \bullet                                     \\
+       U_0   \hspace{20pt}   &    \circ                                       \\
                              &     \,     |                                   \\
        R_1   \hspace{20pt}   &            █                                   \\
-       U     \hspace{20pt}   &            ├---\,\bullet\mathrm{\:\:\: input \: pin}\\
+       U     \hspace{20pt}   &            ├---\,\circ \mathrm{\:\:\: input \: pin}\\
        R_2   \hspace{20pt}   &            █                                   \\
 \mathrm{GND} \hspace{20pt}   &            ⏚
 \end{align}

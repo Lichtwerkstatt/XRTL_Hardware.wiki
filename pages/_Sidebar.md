@@ -9,7 +9,6 @@
 
 ## Principle of Operation
 - [Module Design](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Module-Design)
-- Protocol
   - [Socket Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events)
   - [Internal Events](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Internal-Events)
 

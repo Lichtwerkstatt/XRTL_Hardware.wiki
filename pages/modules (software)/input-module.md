@@ -8,13 +8,14 @@ Uses a specified input pin to continually acquire, convert and monitor the volta
 |   updateTime   |integer| ≥ 0 |interval (in ms) between data points when streaming (converted) values to the server|
 |      pin       |integer| > 0 |number of the pin the voltage is applied to<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 |  rangeChecking |boolean| – |module will check for boundary violations of the converted value if _true_|
-|deadMicroSeconds|integer| ≥ 0 |time in microseconds that a range check will **not** occur for after a boundary violation was detected|
-|     loBound    |integer| – |lower boundary of the value range, lower values will trigger a boundary violation<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
-|     hiBound    |integer| – |higher boundary of the value range, higher values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a>|
-|    isBinary    |boolean| – |if true a boundary violation will only be detected if the previous violation was of the opposite type|
+|deadMicroSeconds|integer| ≥ 0 |time in microseconds that a range check will **not** occur for after a boundary violation was detected<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
+|     loBound    |integer| – |lower boundary of the value range, lower values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a><sup>,</sup><a href="#note3" id="note3ref"><sup>[3]</sup></a>|
+|     hiBound    |integer| – |higher boundary of the value range, higher values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a><sup>,</sup><a href="#note3"><sup>[3]</sup></a>|
+|    isBinary    |boolean| – |if true a boundary violation will only be detected if the previous violation was of the opposite type<a href="#note2"><sup>[2]</sup></a>|
 
-1. <a href="#note1ref" id="note1">↑</a>not available for all pins: ADC2 is cannot be used when WiFi is active. Check for the specific pinout of the board in use.  
-2. <a href="#note2ref" id="note2">↑</a>boundary violations will not occur if `rangeChecking` is _false_ or if a violation already occurred within the time frame of `deadMicroSeconds`. Additionally, if `isBinary` is _true_, a violation will not occur if the same boundary was violated last (i.e. a high boundary will only be recognized if the last violation was a low boundary and vice versa) -- it will effectively turn the input into a binary.
+1. <a href="#note1ref" id="note1">↑</a>not available for all pins: ADC2 is cannot be used when WiFi is active. Check for the specific pinout of the board in use.
+2. <a href="#note2ref" id="note2">↑</a>only available if `rangeChecking` is _true_. 
+3. <a href="#note3ref" id="note3">↑</a>behavior changes depending on `deadMicroSeconds` and `isBinary`.
 
 # Command Keys
 

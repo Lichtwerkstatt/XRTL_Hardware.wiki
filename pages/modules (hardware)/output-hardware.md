@@ -19,28 +19,28 @@ n_\mathrm{min} = 255 \cdot f \cdot \left( t_\mathrm{ON} + t_\mathrm{OFF} \right)
 ```
 On the other hand, whenever the the control value is higher than $n_\mathrm{max}$, the output will be unable to turn off completely:
 ```math
-n_\mahtrm{max} = 255 - n_\mathrm{min}.
+n_\mathrm{max} = 255 - n_\mathrm{min}.
 ```
-In both cases the actual power output might be nonlinear and the control value does not accurately represent it. The following table shows the control value ranges for an optocoupler with $f_\mathrm{max} = 1 \, \mathrm{kHz}$.
+In both cases the actual power output might be nonlinear and the control value does not accurately represent it. The following table shows the approximate control value ranges for an optocoupler with $`f_\mathrm{max} = 1 \, \mathrm{kHz}`$.
 
 <div align=center>
 
 |$f / (\mathrm{Hz})$|$n_\mathrm{eff}$|$n_\mathrm{min}$|$n_\mathrm{max}$|
-|------------------:|:---------------|:---------------|:---------------|
-|0.1                |254.94          |0.03            |254.97          |
-|10                 |249.9           |2.55            |252.45          |
-|20                 |244.8           |5.1             |249.9           |
-|30                 |239.7           |7.65            |247.35          |
-|40                 |234.6           |10.2            |244.8           |
-|50                 |229.5           |12.75           |242.25          |
-|100                |204             |25.5            |229.5           |
-|150                |178.5           |38.25           |216.75          |
+|------------------:|---------------:|---------------:|---------------:|
+|0.5                |255             |0               |255             |
+|10                 |250             |3               |252             |
+|20                 |245             |5               |250             |
+|30                 |240             |8               |247             |
+|40                 |235             |10              |245             |
+|50                 |230             |13              |242             |
+|100                |204             |26              |230             |
+|150                |179             |38              |217             |
 |200                |153             |51              |204             |
-|250                |127.5           |63.75           |191.25          |
-|300                |102             |76.5            |178.5           |
-|350                |76.5            |89.25           |165.75          |
+|250                |128             |64              |191             |
+|300                |102             |77              |179             |
+|350                |77              |89              |166             |
 |400                |51              |102             |153             |
-|450                |25.5            |114.75          |140.25          |
-|500                |0               |127.5           |127.5           |
+|450                |26              |115             |140             |
+|500                |0               |128             |128             |
 
 </div>

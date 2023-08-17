@@ -47,4 +47,4 @@ simply [multiply](input-module#multiplication) the voltage with $1 / R_\mathrm{r
 [Thermistors](https://en.wikipedia.org/wiki/Thermistor) are cheap components and therefore quite common ways to measure temperatures. Their resistance significantly depends on the temperature, which is why it can be used as a proxy to measure temperature.  
 
 To carry out a measurement, first the [resistance](#measuring-resistance) needs to be evaluated. This resitance can then be converted to a [temperature](#input-module#thermistor), if the normal temperature, normal resistance and temperature coefficient are provided.
-Lastly, if a measurement in an offset temperature scale like Celsius is favored, the absolute temperature can be converted by [subtracting](input-module#offset) the corresponding offset.
+Lastly, if a measurement in an offset temperature scale like Celsius is favored, the absolute temperature can be converted by [subtracting](input-module#offset) the corresponding offset (see [settings](Settings#input-module) for an example).

@@ -2,16 +2,16 @@
 Uses a specified input pin to continually acquire, convert and monitor the voltage applied. The input is averaged by default, with 500 to 1000 ms usually sufficient to cancel out noise on the ADC. Voltage values are delivered as double, this datatype is maintained through all conversions. Several conversion options are available, up to 16 conversions can be applied sequentially. The converted input can be checked for boundary violations, which will trigger an internal event that other modules can react on.
 
 # Settings
-|     setting    |  type |range|description|
-|:--------------:|:-----:|:---:|:----------|
-|   averageTime  |integer| ≥ 0 |average interval (in ms) that the voltage will be averaged for|
-|   updateTime   |integer| ≥ 0 |interval (in ms) between data points when streaming (converted) values to the server|
-|      pin       |integer| > 0 |number of the pin the voltage is applied to<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
-|  rangeChecking |boolean| – |module will check for boundary violations of the converted value if _true_|
-|deadMicroSeconds|integer| ≥ 0 |time in microseconds that a range check will **not** occur for after a boundary violation was detected<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
-|     loBound    |integer| – |lower boundary of the value range, lower values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a><sup>,</sup><a href="#note3" id="note3ref"><sup>[3]</sup></a>|
-|     hiBound    |integer| – |higher boundary of the value range, higher values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a><sup>,</sup><a href="#note3"><sup>[3]</sup></a>|
-|    isBinary    |boolean| – |if true a boundary violation will only be detected if the previous violation was of the opposite type<a href="#note2"><sup>[2]</sup></a>|
+|     setting    |  type |default|range|description|
+|:--------------:|:-----:|:-----:|:---:|:----------|
+|   averageTime  |integer|    100| ≥ 0 |average interval (in ms) that the voltage will be averaged for|
+|   updateTime   |integer|   1000| ≥ 0 |interval (in ms) between data points when streaming (converted) values to the server|
+|      pin       |integer|     35| > 0 |number of the pin the voltage is applied to<a href="#note1" id="note1ref"><sup>[1]</sup></a>|
+|  rangeChecking |boolean|_false_|  –  |module will check for boundary violations of the converted value if _true_|
+|deadMicroSeconds|integer|1000000| ≥ 0 |time in microseconds that a range check will **not** occur for after a boundary violation was detected<a href="#note2" id="note2ref"><sup>[2]</sup></a>|
+|     loBound    |integer|      0| – |lower boundary of the value range, lower values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a><sup>,</sup><a href="#note3" id="note3ref"><sup>[3]</sup></a>|
+|     hiBound    |integer|   3300| – |higher boundary of the value range, higher values will trigger a boundary violation<a href="#note2"><sup>[2]</sup></a><sup>,</sup><a href="#note3"><sup>[3]</sup></a>|
+|    isBinary    |boolean|_false_| – |if true a boundary violation will only be detected if the previous violation was of the opposite type<a href="#note2"><sup>[2]</sup></a>|
 
 1. <a href="#note1ref" id="note1">↑</a>not available for all pins: ADC2 is cannot be used when WiFi is active. Check for the specific pinout of the board in use.
 2. <a href="#note2ref" id="note2">↑</a>only available if `rangeChecking` is _true_. 

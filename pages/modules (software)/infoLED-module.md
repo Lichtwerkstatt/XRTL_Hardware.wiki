@@ -2,10 +2,10 @@
 Based on a Neopixel LED or LED chain a basic feedback element is created, making simple information like connection status or motor states accessible to users by color and sequence of the LEDs. Note that all timed patterns return to an off state by default in order to minimize disruption of optical experiments
 
 # Settings
-|setting|  type |range|               description               |
-|:-----:|:-----:|:---:|:----------------------------------------|
-|  pin  |integer| > 0 |number of the pin the LED is connected to|
-| pixel |integer| > 0 |number of pixels the LED chain holds     |
+|setting|  type |default|range|               description               |
+|:-----:|:-----:|:-----:|:---:|:----------------------------------------|
+|  pin  |integer|  32   | > 0 |number of the pin the LED is connected to|
+| pixel |integer|  12   | > 0 |number of pixels the LED chain holds     |
 
 # Command Keys
 | key |  type |range|description|

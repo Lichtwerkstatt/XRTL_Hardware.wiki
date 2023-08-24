@@ -5,7 +5,7 @@ Once the Firmware is uploaded, changes can be made either using the [serial inte
 * Open an Instance to the Serial Interface (for example using the Arduino IDE or platformIO)
     * make sure the correct `COM`port is selected
     * set BAUD rate to 115200
-* Send the text `setup` over the serial interface (line must terminate with `\n`)
+* Send the text `setup` over the serial interface (for everyone not using the arduino IDE: line must terminate with `\n`)
 * The board stops all operation and goes into setup mode
 <div align=center><picture>
 

@@ -6,7 +6,7 @@ Aims to establish and maintain a connection to a specified socket.io server, tri
 |:-------:|:-----:|:-----------------:|:---:|:----------|
 |    ip   | String|"192.168.178.1"    | – | IP address of the socket.io server the module will try to connect to|
 |   port  |integer|      3000         | > 0 | port of the socket.io server|
-|   url   | String|"/socket.io/?EIO=4"| – | URL to establish the socket connection, may contain further parameters. Default: `/socket.io/?EIO=4`|
+|   url   | String|"/socket.io/?EIO=4"| – | URL to establish the socket connection, may contain further parameters|
 |   key   | String|      "key"        | – | shared secret between the socket server and the client, used to authenticate connection|
 |component| String|    "XRTL_ESP32"   | – | ID to identify the hardware, will be used as hostname for the WiFi|
 |  useSSL |boolean|     _false_       | – | will try to establish an SSL connection if _true_, no encryption if _false_|

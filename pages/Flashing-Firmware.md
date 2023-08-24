@@ -34,3 +34,5 @@ Often the USB communication with an ESP32 dev board out of the box is not possib
 ![screenshot flash finished](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/FlashFinished.png)
 
 </div>
+
+* After the firmware is installed, [modules can be added](Edit-Settings) depending on the connected hardware

@@ -5,10 +5,10 @@ Macros allow to script simple tasks like turning motors simultaneously or drive 
 Every state is a collection of commands, instructions to other (or even this) module. A state is identified and referred to by a string. Once activated, all commands are executed in the order they are entered.
 
 ### State Settings
-|setting| type |range|description|
-|:-----:|:----:|:---:|:----------|
-|   id  |String| – |name of the state; used to both call the state in commands and refer to it in status|
-|infoLED|String| – |ID of an LED, module will instruct LED to display if changes are made to the module by a user|
+|setting   | type |default|range|description|
+|:--------:|:----:|:-----:|:---:|:----------|
+|controlKey|String|"state"| – |name of the state; used to both call the state in commands and refer to it in status|
+|infoLED   |String|  ""   | – |ID of an LED, module will instruct LED to display if changes are made to the module by a user|
 
 ## Commands
 A [command](https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/Socket-Events#command) is one single, specific instruction to a module. The possible keys for the modules can be found on the pages of the individual modules.

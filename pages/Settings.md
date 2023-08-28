@@ -75,7 +75,7 @@ Since the input module might contain type conversions that may be added dynamica
 }
 ```
 # Macro Module
-Another module type that can be appended dynamically is the macro module. States are stored under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another [command](Socket-Events#command), which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse_ that can switch an infoLED between continuous cycle and pulse.
+Another module type that can be appended dynamically is the macro module. States are stored as array under the key `states`. Each entry represents a state, holding a JSON array where each entry represents another [command](Socket-Events#command), which itself holds controlId, command key and command value. The following example shows a macro module holding three states _off_, _cycle_ and _pulse_ that can switch an infoLED between continuous cycle and pulse.
 ```json
 {
     "type": 8,

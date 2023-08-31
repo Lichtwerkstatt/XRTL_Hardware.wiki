@@ -72,6 +72,6 @@ mklittlefs -b 4096 -p 256 -s 16384 -c ./data settings.bin
 * Press `...` and navigate to the new `settings.bin`
 * Select the binary for upload and choose the appropriate offset:
     * standard for a dev board is `0x290000`
-    * standard for a camera board is `0x670000`
+    * standard for a camera board is `0x310000`
     * if you are using other boards or partition schemes, refer to the [partition tables](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions) to find the offset for the `spiffs` section
 * Upload the file using the same upload settings as in [Flash Firmware](Flashing-Firmware#flash-firmware)

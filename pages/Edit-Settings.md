@@ -70,5 +70,8 @@ mklittlefs -b 4096 -p 256 -s 16384 -c ./data settings.bin
 * If successful, a new file `settings.bin` has been created in the same location
 * Open the `flash download tool` as described in [Flash Firmware](Flashing-Firmware#flash-firmware)
 * Press `...` and navigate to the new `settings.bin`
-* Select the binary for upload and use `0x290000` as target offset
+* Select the binary for upload and choose the appropriate offset:
+    * standard for a dev board is `0x290000`
+    * standard for a camera board is `0x670000`
+    * if you are using other boards or partition schemes, refer to the [partition tables](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions) to find the offset for the `spiffs` section
 * Upload the file using the same upload settings as in [Flash Firmware](Flashing-Firmware#flash-firmware)

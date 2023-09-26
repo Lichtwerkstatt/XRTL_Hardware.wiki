@@ -254,7 +254,8 @@ bool NewModule::getStatus(JsonObject &status)
 ```
 ## Making the Module Available
 Finally, to allow the manager to add the modules, it needs to be registered:
-1. in `XRTLmodule.h` add the module to the `moduleType` enumeration
-2. in `XRTLmodule.h` expand the `modulNames[#]` array and add the module description
-3. in `XRTL.cpp` increase the for loop size in `settingsDialog`
-4. in `XRTL.cpp` add a case for the new module in `addModule`
+1. in `XRTLmodule.h` include the new module file
+2. in `XRTLmodule.h` add the module to the `moduleType` enumeration
+3. in `XRTLmodule.h` expand the `modulNames[#]` array and add the module description
+4. in `XRTL.cpp` increase the for loop size in `settingsDialog`
+5. in `XRTL.cpp` add a case for the new module in `addModule`

@@ -212,16 +212,12 @@ void NewModule::handleInternal(internalEvent eventId, String &sourceId)
 {
     switch (eventId)
     {
-        case debug_off:
-        {
-            debugging = false;
-            break;
+        case socket_disconnected: {
+            stop()
+            debug("operation stopped after connection loss");
+            return;
         }
-        case debug_on:
-        {
-            debugging = true;
-            break;
-        }
+
         // add other relevant eventId
     }
 }

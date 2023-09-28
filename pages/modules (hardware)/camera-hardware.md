@@ -2,7 +2,7 @@
 * get power supply
 * [FTDI programmer](https://randomnerdtutorials.com/program-upload-code-esp32-cam/)
 * [external antenna](https://randomnerdtutorials.com/esp32-cam-connect-external-antenna/)
-* free focus
+* [free focus](https://electronics.stackexchange.com/a/581030)
 # Description
 Only available with ESP32-cam board with OV2640 camera. Manages the camera settings and initialization, sends images to the server via socket.io.
 
@@ -13,4 +13,6 @@ Only available with ESP32-cam board with OV2640 camera. Manages the camera setti
 # Preparations
 * install external antenna
 * install usb connector
-* power up 
+* power up
+# Notes
+* only 2 fully functional GPIO are free and exposed: $14$ and $15$

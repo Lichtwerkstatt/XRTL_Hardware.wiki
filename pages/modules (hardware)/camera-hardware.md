@@ -16,3 +16,7 @@ Only available with ESP32-cam board with OV2640 camera. Manages the camera setti
 * power up
 # Notes
 * only 2 fully functional GPIO are free and exposed: $14$ and $15$
+* on some hardware revisions, one of the $GND$ pins is not functional
+<div align="center">
+<img width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/ESPCam description.jpg">
+</div>

@@ -8,25 +8,24 @@ Because the small contacts are too tiny to solder them directly with most solder
 
 If the resistors do not fit the PCB, they can be easily adapted to the different form factor:
 <div align="center">
-<img width="300" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB resistors.jpg">
+<img width="330" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB resistors.jpg">
 </div>
 
-Now that all parts are soldered, it should look something like this:
+When all parts are soldered, it should look something like this:
 <div align="center">
 
 <img height="250" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail USB back soldered.jpg"> <img height="250" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail USB front soldered.jpg">
 
 </div>
 
-However, because the it is easy to miss a contact or to short two neighboring contacts, the connector should be tested by measuring the resistance between several connections.
+However, because the it is easy to miss a contact or to short two neighboring contacts, the connector should be tested by measuring the resistance between several connections.  
+The contact pads of the servo motors are especially suited to test this, as they can easily be measured against the corresponding pads on the USB connector:
+<div align="center">
+<img height="200" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail servo1.jpg"><img height="200" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail USB back soldered marked.jpg">
+</div>
 
-## Testing Connector
+For both the $5\,\mathrm{V}$ and the $\mathrm{GND}$ potential the resistance to the corresponding pads should be as low as possible, ideally at the lower range of the measuring device.  
+<img align="center" width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring short.jpg">
 
-<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail servo1.jpg">
-
-<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail USB back soldered.jpg">
-
-
-<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring short.jpg">
-
-<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring no short.jpg">
+The resistance between the potentials, however, should ideally be $\infty$ or at the upper end of the measurement range of the device.  
+<img align="center" width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring no short.jpg">

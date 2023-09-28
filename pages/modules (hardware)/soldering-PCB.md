@@ -37,5 +37,5 @@ The resistance between the potentials, however, should ideally be $\infty$ or at
 # ESP32 connector
 The chosen `ESP32 Dev Kit C` hast 19 pins per side, while the closest typically available socket connectors has 20. Thus, to solder on the connector, one of the sockets needs to be removed by pulling one of the connector pins from the socket using pliers:
 <div align="center">
-<img width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/ESP connector>
+<img width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/ESP connector.jpg">
 </div>

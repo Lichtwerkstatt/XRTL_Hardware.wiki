@@ -40,6 +40,7 @@ In order to automate tasks on certain conditions, every `ESP32` can hold up to 1
 
 # Managing Event Hooks
 In order to edit, add or delete event hooks, connect the ESP32 via serial interface and start the setup routine by sending the text `setup` over the interface. The firmware will then list the currently initialized modules and some management options. Choose the option to manage internal events by sending `i` over the interface. The listed event hooks can then be edited or removed or entirely new ones created. The following information is needed for every event hook:
+<div align="center">
 
 |Name        |Type                                       |Description                                                                          |
 |:----------:|:-----------------------------------------:|:------------------------------------------------------------------------------------|
@@ -49,6 +50,8 @@ In order to edit, add or delete event hooks, connect the ESP32 via serial interf
 |controlKey  |String                                     |command key of the receiving module<a id="note2ref" href="#note2"><sup>[2]</sup></a> |
 |valueType   |integer                                    |defines what type the value can take<a href="#note2"><sup>[2]</sup></a>              |
 |controlValue|boolean<br />integer<br />float<br />String|value accompanying the `controlKey`<a id="note3ref" href="#note3"><sup>[3]</sup></a> |
+
+</div>
 
 2. <a id="note2" href="#note2ref">↑</a>both the available `controlKey`s and the corresponding type of `controlValue` depend on the type of module addressed, see the individual modules for further information
 3. <a id="note3" href="#note3ref">↑</a>only 4 types of controlValue are available (check module in question for permitted type), identified by number:

@@ -20,8 +20,8 @@
 </div>
 
 <div align="center">
-<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/measuring short.jpg">
+<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring short.jpg">
 </div>
 <div align="center">
-<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/measuring no short.jpg">
+<img src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring no short.jpg">
 </div>

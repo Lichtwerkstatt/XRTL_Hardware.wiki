@@ -24,7 +24,7 @@ The contact pads of the servo motors are especially suited to test this, as they
 <img height="200" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail servo1.jpg"><img height="200" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail USB back soldered marked.jpg">
 </div>
 
-For both the $`5\,\mathrm{V}`$ and the $\mathrm{GND}$ potential the resistance to the corresponding pads should be as low as possible, ideally at the lower range of the measuring device.
+For both the $`5\,\mathrm{V}`$ and the $\mathrm{GND}$ potential the resistance to the corresponding pads should be as low as possible, ideally at the lower range of the measuring device. If no contact can be established, this might be due to a layer of fluxing agent or solder mask covering the contacts. Carefully scrape away that layer to ensure the joint is not faulty.
 <div align="center">
 <img width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring short.jpg">
 </div>

@@ -14,13 +14,17 @@ Due to the `eventId` being somewhat limited in the information it can carry, int
 |  1  |  `socket connected` |     socket    |
 |  2  |   `socket authed`   |     socket    |
 |     |                     |               |
+|     |                     |               |
 |  3  | `wifi disconnected` |      WiFi     |
 |  4  |   `wifi connected`  |      WiFi     |
+|     |                     |               |
 |     |                     |               |
 |  5  |        `busy`       |all<a id="note1ref" href="#note1"><sup>[1]</sup></a>|
 |  6  |       `ready`       |all<a href="#note1"><sup>[1]</sup></a>|
 |     |                     |               |
+|     |                     |               |
 |  7  |    `time synced`    |     socket    |
+|     |                     |               |
 |     |                     |               |
 |  8  | `input trigger low` |     input     |
 |  9  | `input trigger high`|     input     |

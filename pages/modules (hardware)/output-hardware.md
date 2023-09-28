@@ -5,7 +5,7 @@ Two parameters are typically used to characterize a such output components:
 1. The time $t_\mathrm{ON}$ between activation of a control signal and full activation of the corresponding output.
 2. The time $t_\mathrm{OFF}$ between deactivation of a contral signal and full deactivation of the corresponding output.
 
-For most optocouplers and solid state relays those are in the range of $t_\mathrm{ON} + t_\mathrm{OFF} \approx 1 \, \mathrm{ms}$, which corresponds to the maximum frequency
+For most optocouplers and solid state relays those are in the range of $`t_\mathrm{ON} + t_\mathrm{OFF} \approx 1 \, \mathrm{ms}`$, which corresponds to the maximum frequency
 ```math
 f_\mathrm{max} = \frac{1}{t_\mathrm{ON} + t_\mathrm{OFF}} \approx 1 \, \mathrm{kHz}.
 ```

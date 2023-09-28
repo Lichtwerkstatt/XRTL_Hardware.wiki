@@ -13,7 +13,7 @@ f_\mathrm{max} = \frac{1}{t_\mathrm{ON} + t_\mathrm{OFF}} \approx 1 \, \mathrm{k
 However, when the output power is to be controled by PWM, the range of usable frequencies is even more restricted. Using an $8$ bit control value and a PWM frequency of $f$, this results in $255$ different power output levels (excluding $0$ or "off"). To use the full range, a full on/off cycle of the output component must therefore be smaller than $\frac{1}{255}$ of the control signal period or $f_\mathrm{max} \leq 255 f$.
 
 Whenever the output is unable to follow this higher frequency, a reduced number of effective output states $n_\mathrm{eff}$ is the result. 
-Before a minimum control value $n_\mathrm{min}$ is chosen, the output is unable to fully switch on before the control signal is turned off again:
+If a value lower than the minimum control value $n_\mathrm{min}$ is chosen, the output is unable to fully switch on before the control signal is turned off again:
 ```math
 n_\mathrm{min} = 255 \cdot f \cdot \left( t_\mathrm{ON} + t_\mathrm{OFF} \right)
 ```

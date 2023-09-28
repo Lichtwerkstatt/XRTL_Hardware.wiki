@@ -24,8 +24,18 @@ The contact pads of the servo motors are especially suited to test this, as they
 <img height="200" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail servo1.jpg"><img height="200" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/detail USB back soldered marked.jpg">
 </div>
 
-For both the $5\,\mathrm{V}$ and the $\mathrm{GND}$ potential the resistance to the corresponding pads should be as low as possible, ideally at the lower range of the measuring device.  
-<img align="center" width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring short.jpg">
+For both the $`5\,\mathrm{V}`$ and the $\mathrm{GND}$ potential the resistance to the corresponding pads should be as low as possible, ideally at the lower range of the measuring device.
+<div align="center">
+<img width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring short.jpg">
+</div>
 
-The resistance between the potentials, however, should ideally be $\infty$ or at the upper end of the measurement range of the device.  
-<img align="center" width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring no short.jpg">
+The resistance between the potentials, however, should ideally be $\infty$ or at the upper end of the measurement range of the device.
+<div align="center">
+<img width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/USB measuring no short.jpg">
+</div>
+
+# ESP32 connector
+The chosen `ESP32 Dev Kit C` hast 19 pins per side, while the closest typically available socket connectors has 20. Thus, to solder on the connector, one of the sockets needs to be removed by pulling one of the connector pins from the socket using pliers:
+<div align="center">
+<img width="500" src="https://github.com/Lichtwerkstatt/XRTL_Hardware/wiki/images/ESP connector>
+</div>

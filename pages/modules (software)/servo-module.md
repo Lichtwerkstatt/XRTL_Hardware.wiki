@@ -4,7 +4,7 @@ Uses the PWM controler of the ESP32 to drive a servo motor. Handles initializati
 # Settings
 | setting |  type |default|        range       |description|
 |:-------:|:-----:|:-----:|:------------------:|:----------|
-|   pin   |integer|   26  |         > 0        | number of the pin connected to the control input of the servo|
+|   pin   |integer|   25  |         > 0        | number of the pin connected to the control input of the servo|
 |frequency|integer|   50  |         > 0        | frequency (in $\text{Hz}$) of the PWM signal for the servo|
 |channel  |integer|    3  |      (0, 15)       | channel of the `ESP32` pwm controller <a href="#note1" id="note1ref"><sup>[1]</sup></a>|
 | minDuty |integer| 1000  |         ≥ 0        | minimum duty time (in µs) per PWM cycle|

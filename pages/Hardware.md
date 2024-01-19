@@ -3,10 +3,10 @@ Different pieces of hardware like servo motors, stepper motors or relays are han
 # Connection PCB
 The connection PCB provides connectors that the supply voltage and ground are automatically routed to and makes sure suitable pins of the ESP32 are used for the specific tasks. They exclusively use THT components, enabling soldering in most setups.
 
-**Although safety was a core consideration, we do not guarantee suitability in all environments and setups, especially (but not limited to) controling higher voltages or power levels. Supervision by experienced personell is highly recommended.**
+**Although safety was a core consideration, we do not guarantee suitability in all environments and setups, especially (but not limited to) controlling higher voltages or power levels. Supervision by experienced personnel is highly recommended.**
 
 ## Pin Routing
-When attaching the `ESP32` to the connection PCB, several pins connect to the exposed hardware interfaces. Which pin are exposed this way can be seen in the following table:
+When attaching the `ESP32` to the connection PCB, several pins connect to the exposed hardware interfaces. Which pins are exposed this way can be seen in the following table:
 
 <div align="center">
 

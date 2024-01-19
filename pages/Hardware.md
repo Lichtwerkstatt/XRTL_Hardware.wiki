@@ -1,5 +1,17 @@
 Different pieces of hardware like servo motors, stepper motors or relays are handled very differently and therefore need special attention on how to connect them to the ESP32 microcontroller. We recommend using a connection PCB to reduce possible routing/connection errors and improve the adaptability of the setups.
 
+## Hardware components
+The firmware and the 3D printable attachments are designed and tested for the following components
+
+|component    |serial number    |
+|:-----------:|:---------------:|
+|stepper      |28BYJ-48         |
+|servo        |MG90S            |
+|cam          |OV2640           |
+|relay        |HJR-4102-L 5V    |
+|optocoupler  |TLP3553A         |
+|thermistor   |HT10K (Thorlabs) |
+
 # Connection PCB
 The connection PCB provides connectors that the supply voltage and ground are automatically routed to and makes sure suitable pins of the ESP32 are used for the specific tasks. They exclusively use THT components, enabling soldering in most setups.
 

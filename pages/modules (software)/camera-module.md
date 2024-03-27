@@ -34,6 +34,35 @@ details of the available options for the frame size -- note that 7 and 11 are no
 
 </div>
 
+The following keys expose the native settings of the camera driver, use with caution:
+|    key    | type  |range|description|
+|:------------:|:-----:|:-------:|:--------------------------------------------|
+|contrast      |integer| (-2,2)  |                                             |
+|brightness    |integer| (-2,2)  |                                             |
+|saturation    |integer| (-2,2)  |                                             |
+|sharpness     |integer| (-2,2)  |                                             |
+|denoise       |integer| (0,255?)|actual range unknown, uint8                  |
+|gainceiling   |integer| (0,6)   |0=2x, 1=4x, 2=8x, 3=16x, 4=32x, 5=64x, 6=128x|
+|quality       |integer| (0,63)  |                                             |
+|colorbar      |boolean|    –    |                                             |
+|whitebal      |boolean|    –    |                                             |
+|gain_ctrl     |boolean|    –    |                                             |
+|exposure_ctrl |boolean|    –    |                                             |
+|hmirror       |boolean|    –    |                                             |
+|vlip          |boolean|    –    |                                             |
+|aec2          |boolean|    –    |                                             |
+|awb_gain      |boolean|    –    |                                             |
+|agc_gain      |integer| (0,30)  |                                             |
+|aec_value     |integer|(0,1200) |                                             |
+|wb_mode       |integer| (0,4)   |                                             |
+|ae_level      |integer| (-2,2)  |                                             |
+|dcw           |boolean|    –    |                                             |
+|bpc           |boolean|    –    |                                             |
+|wpc           |boolean|    –    |                                             |
+|raw_gamma     |boolean|    –    |                                             |
+|lenc          |boolean|    –    |                                             |
+|special_effect|integer| (0,6)   |                                             |
+
 # Status
 ```json
 "controlId":"screen",
